@@ -1,0 +1,295 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>43/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Fri Apr 03 12:01:52 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>1325 seconds (1325194 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testCases.TC002_LoginDDTTest.verify_loginDDT()'><b>verify_loginDDT</b><br>Test class: testCases.TC002_LoginDDTTest<br>Parameters: super_admin, 12345, Valid</td>
+<td></td>
+<td>9</td>
+<td>testCases.TC002_LoginDDTTest@43aaf813</td></tr>
+<tr>
+<td title='testCases.TC022_VerifyDCBReportTest.verify_DCBULBWisePageExists()'><b>verify_DCBULBWisePageExists</b><br>Test class: testCases.TC022_VerifyDCBReportTest</td>
+<td></td>
+<td>17</td>
+<td>testCases.TC022_VerifyDCBReportTest@7ec3394b</td></tr>
+<tr>
+<td title='testCases.TC017_VerifyWardUpdateTest.verify_PropertyListPageExists()'><b>verify_PropertyListPageExists</b><br>Test class: testCases.TC017_VerifyWardUpdateTest</td>
+<td></td>
+<td>17</td>
+<td>testCases.TC017_VerifyWardUpdateTest@4bc28c33</td></tr>
+<tr>
+<td title='testCases.TC033_VerifyChequeBouncedCollectionReportTest.verify_ChequeBouncedCollectionReportPageExists()'><b>verify_ChequeBouncedCollectionReportPageExists</b><br>Test class: testCases.TC033_VerifyChequeBouncedCollectionReportTest</td>
+<td></td>
+<td>22</td>
+<td>testCases.TC033_VerifyChequeBouncedCollectionReportTest@5c42d2b7</td></tr>
+<tr>
+<td title='testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage()'><b>verify_applySelfAssessmentPage</b><br>Test class: testCases.TC003_ApplySelfAssessmentTest</td>
+<td></td>
+<td>108</td>
+<td>testCases.TC003_ApplySelfAssessmentTest@57ac5227</td></tr>
+<tr>
+<td title='testCases.TC008_VerifyHouseTaxEntryTest.verify_HouseTaxEntryPageIsExists()'><b>verify_HouseTaxEntryPageIsExists</b><br>Test class: testCases.TC008_VerifyHouseTaxEntryTest</td>
+<td></td>
+<td>16</td>
+<td>testCases.TC008_VerifyHouseTaxEntryTest@7c098bb3</td></tr>
+<tr>
+<td title='testCases.TC020_VerifyCounterReportTest.verify_CounterReportPageExists()'><b>verify_CounterReportPageExists</b><br>Test class: testCases.TC020_VerifyCounterReportTest</td>
+<td></td>
+<td>29</td>
+<td>testCases.TC020_VerifyCounterReportTest@2a7686a7</td></tr>
+<tr>
+<td title='testCases.TC035_VerifyApptiListTest.verify_ApptiFormListPageExists()'><b>verify_ApptiFormListPageExists</b><br>Test class: testCases.TC035_VerifyApptiListTest</td>
+<td></td>
+<td>18</td>
+<td>testCases.TC035_VerifyApptiListTest@5b1f29fa</td></tr>
+<tr>
+<td title='testCases.TC025_VerifyPaymentModeWiseCollectionTest.verify_PaymentModeWiseCollectionPageExists()'><b>verify_PaymentModeWiseCollectionPageExists</b><br>Test class: testCases.TC025_VerifyPaymentModeWiseCollectionTest</td>
+<td></td>
+<td>30</td>
+<td>testCases.TC025_VerifyPaymentModeWiseCollectionTest@312ab28e</td></tr>
+<tr>
+<td title='testCases.TC005_VerifyGalleryTest.verify_GalleryPageIsExists()'><b>verify_GalleryPageIsExists</b><br>Test class: testCases.TC005_VerifyGalleryTest</td>
+<td></td>
+<td>6</td>
+<td>testCases.TC005_VerifyGalleryTest@e98770d</td></tr>
+<tr>
+<td title='testCases.TC002_LoginDDTTest.verify_loginDDT()'><b>verify_loginDDT</b><br>Test class: testCases.TC002_LoginDDTTest<br>Parameters: admin, 1234, Invalid</td>
+<td></td>
+<td>13</td>
+<td>testCases.TC002_LoginDDTTest@43aaf813</td></tr>
+<tr>
+<td title='testCases.TC014_VerifyUpdatePropertyDetailsTest.verify_PropertyListPageExists()'><b>verify_PropertyListPageExists</b><br>Test class: testCases.TC014_VerifyUpdatePropertyDetailsTest</td>
+<td></td>
+<td>20</td>
+<td>testCases.TC014_VerifyUpdatePropertyDetailsTest@f001896</td></tr>
+<tr>
+<td title='testCases.TC016_VerifyUpdateOwnerDetailsTest.verify_PropertyListPageExists()'><b>verify_PropertyListPageExists</b><br>Test class: testCases.TC016_VerifyUpdateOwnerDetailsTest</td>
+<td></td>
+<td>17</td>
+<td>testCases.TC016_VerifyUpdateOwnerDetailsTest@1d0d6318</td></tr>
+<tr>
+<td title='testCases.TC019_VerifyHTaxLastPaymentUpdateTest.verify_PropertyListPageExists()'><b>verify_PropertyListPageExists</b><br>Test class: testCases.TC019_VerifyHTaxLastPaymentUpdateTest</td>
+<td></td>
+<td>20</td>
+<td>testCases.TC019_VerifyHTaxLastPaymentUpdateTest@5c153b9e</td></tr>
+<tr>
+<td title='testCases.TC001_LoginTest.verify_login()'><b>verify_login</b><br>Test class: testCases.TC001_LoginTest</td>
+<td></td>
+<td>8</td>
+<td>testCases.TC001_LoginTest@1951b871</td></tr>
+<tr>
+<td title='testCases.TC023_VerifySAFReportTest.verify_SAFReportPageExists()'><b>verify_SAFReportPageExists</b><br>Test class: testCases.TC023_VerifySAFReportTest</td>
+<td></td>
+<td>14</td>
+<td>testCases.TC023_VerifySAFReportTest@bff34c6</td></tr>
+<tr>
+<td title='testCases.TC002_LoginDDTTest.verify_loginDDT()'><b>verify_loginDDT</b><br>Test class: testCases.TC002_LoginDDTTest<br>Parameters: admin, 12345, Invalid</td>
+<td></td>
+<td>13</td>
+<td>testCases.TC002_LoginDDTTest@43aaf813</td></tr>
+<tr>
+<td title='testCases.TC002_LoginDDTTest.verify_loginDDT()'><b>verify_loginDDT</b><br>Test class: testCases.TC002_LoginDDTTest<br>Parameters: super_admin, 1234, Invalid</td>
+<td></td>
+<td>14</td>
+<td>testCases.TC002_LoginDDTTest@43aaf813</td></tr>
+<tr>
+<td title='testCases.TC015_VerifyLastPaymentUpdateTest.verify_PropertyListPageExists()'><b>verify_PropertyListPageExists</b><br>Test class: testCases.TC015_VerifyLastPaymentUpdateTest</td>
+<td></td>
+<td>20</td>
+<td>testCases.TC015_VerifyLastPaymentUpdateTest@13f17eb4</td></tr>
+<tr>
+<td title='testCases.TC002_LoginDDTTest.verify_loginDDT()'><b>verify_loginDDT</b><br>Test class: testCases.TC002_LoginDDTTest<br>Parameters: , 12345, Invalid</td>
+<td></td>
+<td>13</td>
+<td>testCases.TC002_LoginDDTTest@43aaf813</td></tr>
+<tr>
+<td title='testCases.TC002_LoginDDTTest.verify_loginDDT()'><b>verify_loginDDT</b><br>Test class: testCases.TC002_LoginDDTTest<br>Parameters: , , Invalid</td>
+<td></td>
+<td>13</td>
+<td>testCases.TC002_LoginDDTTest@43aaf813</td></tr>
+<tr>
+<td title='testCases.TC026_VerifyULBReportTest.verify_AllModuleReportPageExists()'><b>verify_AllModuleReportPageExists</b><br>Test class: testCases.TC026_VerifyULBReportTest</td>
+<td></td>
+<td>12</td>
+<td>testCases.TC026_VerifyULBReportTest@5644dc81</td></tr>
+<tr>
+<td title='testCases.TC034_VerifyTaxCollectionReportTest.verify_TaxCollectionReportPageExists()'><b>verify_TaxCollectionReportPageExists</b><br>Test class: testCases.TC034_VerifyTaxCollectionReportTest</td>
+<td></td>
+<td>18</td>
+<td>testCases.TC034_VerifyTaxCollectionReportTest@625abb97</td></tr>
+<tr>
+<td title='testCases.TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists()'><b>verify_PrintAllDemandReceiptPageExists</b><br>Test class: testCases.TC031_VerifyPrintAllDemandReceiptTest</td>
+<td></td>
+<td>25</td>
+<td>testCases.TC031_VerifyPrintAllDemandReceiptTest@6bea52d4</td></tr>
+<tr>
+<td title='testCases.TC036_VerifyAppttiPendingReportTest.verify_AppttiPendingReportPageExists()'><b>verify_AppttiPendingReportPageExists</b><br>Test class: testCases.TC036_VerifyAppttiPendingReportTest</td>
+<td></td>
+<td>31</td>
+<td>testCases.TC036_VerifyAppttiPendingReportTest@aeab9a1</td></tr>
+<tr>
+<td title='testCases.TC037_VerifyApptiRejectListTest.verify_ApptiRejectListPageExists()'><b>verify_ApptiRejectListPageExists</b><br>Test class: testCases.TC037_VerifyApptiRejectListTest</td>
+<td></td>
+<td>22</td>
+<td>testCases.TC037_VerifyApptiRejectListTest@40f70521</td></tr>
+<tr>
+<td title='testCases.TC002_LoginDDTTest.verify_loginDDT()'><b>verify_loginDDT</b><br>Test class: testCases.TC002_LoginDDTTest<br>Parameters: , 1234, Invalid</td>
+<td></td>
+<td>12</td>
+<td>testCases.TC002_LoginDDTTest@43aaf813</td></tr>
+<tr>
+<td title='testCases.TC029_VerifyPrintAllPaymentReceiptTest.verify_PrintAllPaymentReceiptPageExists()'><b>verify_PrintAllPaymentReceiptPageExists</b><br>Test class: testCases.TC029_VerifyPrintAllPaymentReceiptTest</td>
+<td></td>
+<td>16</td>
+<td>testCases.TC029_VerifyPrintAllPaymentReceiptTest@4351c8c3</td></tr>
+<tr>
+<td title='testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage()'><b>verify_HouseTaxEntryPage</b><br>Test class: testCases.TC009_HouseTaxEntryTest</td>
+<td></td>
+<td>54</td>
+<td>testCases.TC009_HouseTaxEntryTest@31e4bb20</td></tr>
+<tr>
+<td title='testCases.TC030_VerifyPropertyWiseDCBTest.verify_DCBReportPageExists()'><b>verify_DCBReportPageExists</b><br>Test class: testCases.TC030_VerifyPropertyWiseDCBTest</td>
+<td></td>
+<td>23</td>
+<td>testCases.TC030_VerifyPropertyWiseDCBTest@3381b4fc</td></tr>
+<tr>
+<td title='testCases.TC018_VerifyAdjustmentTest.verify_PropertyListPageExists()'><b>verify_PropertyListPageExists</b><br>Test class: testCases.TC018_VerifyAdjustmentTest</td>
+<td></td>
+<td>20</td>
+<td>testCases.TC018_VerifyAdjustmentTest@4409e975</td></tr>
+<tr>
+<td title='testCases.TC012_VerifySearchPropertyTest.verify_PropertyListPageExists()'><b>verify_PropertyListPageExists</b><br>Test class: testCases.TC012_VerifySearchPropertyTest</td>
+<td></td>
+<td>18</td>
+<td>testCases.TC012_VerifySearchPropertyTest@765f05af</td></tr>
+<tr>
+<td title='testCases.TC032_VerifyReassessmentDiffTest.verify_ReassessmentDiffReportPageExists()'><b>verify_ReassessmentDiffReportPageExists</b><br>Test class: testCases.TC032_VerifyReassessmentDiffTest</td>
+<td></td>
+<td>21</td>
+<td>testCases.TC032_VerifyReassessmentDiffTest@11981797</td></tr>
+<tr>
+<td title='testCases.TC021_VerifyTCCollectionSummaryTest.verify_TCCollectionSummaryPageExists()'><b>verify_TCCollectionSummaryPageExists</b><br>Test class: testCases.TC021_VerifyTCCollectionSummaryTest</td>
+<td></td>
+<td>28</td>
+<td>testCases.TC021_VerifyTCCollectionSummaryTest@758a34ce</td></tr>
+<tr>
+<td title='testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage()'><b>verify_LegacyEntryPage</b><br>Test class: testCases.TC011_LegacyEntryTest</td>
+<td></td>
+<td>32</td>
+<td>testCases.TC011_LegacyEntryTest@463b4ac8</td></tr>
+<tr>
+<td title='testCases.TC007_VerifyFeedbackTest.verify_FeedbackPageIsExists()'><b>verify_FeedbackPageIsExists</b><br>Test class: testCases.TC007_VerifyFeedbackTest</td>
+<td></td>
+<td>5</td>
+<td>testCases.TC007_VerifyFeedbackTest@2f6e28bc</td></tr>
+<tr>
+<td title='testCases.TC010_VerifyLegacyEntryTest.verify_LegacyEntryPageIsExists()'><b>verify_LegacyEntryPageIsExists</b><br>Test class: testCases.TC010_VerifyLegacyEntryTest</td>
+<td></td>
+<td>14</td>
+<td>testCases.TC010_VerifyLegacyEntryTest@18cebaa5</td></tr>
+<tr>
+<td title='testCases.TC013_VerifyDocUploadTest.verify_PropertyListPageExists()'><b>verify_PropertyListPageExists</b><br>Test class: testCases.TC013_VerifyDocUploadTest</td>
+<td></td>
+<td>18</td>
+<td>testCases.TC013_VerifyDocUploadTest@62f68dff</td></tr>
+<tr>
+<td title='testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest.verify_WardWiseCollectionReportPageExists()'><b>verify_WardWiseCollectionReportPageExists</b><br>Test class: testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest</td>
+<td></td>
+<td>27</td>
+<td>testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest@1522d8a0</td></tr>
+<tr>
+<td title='testCases.TC027_VerifyTransactionDeactivateReportTest.verify_TransactionDeactivateReportPageExists()'><b>verify_TransactionDeactivateReportPageExists</b><br>Test class: testCases.TC027_VerifyTransactionDeactivateReportTest</td>
+<td></td>
+<td>25</td>
+<td>testCases.TC027_VerifyTransactionDeactivateReportTest@246f8b8b</td></tr>
+<tr>
+<td title='testCases.TC028_VerifyAllModuleTCSummaryTest.verify_AllModuleOperatorWiseCollectionPageExists()'><b>verify_AllModuleOperatorWiseCollectionPageExists</b><br>Test class: testCases.TC028_VerifyAllModuleTCSummaryTest</td>
+<td></td>
+<td>25</td>
+<td>testCases.TC028_VerifyAllModuleTCSummaryTest@278bb07e</td></tr>
+<tr>
+<td title='testCases.TC004_VerifyActTest.verify_ActPageIsExists()'><b>verify_ActPageIsExists</b><br>Test class: testCases.TC004_VerifyActTest</td>
+<td></td>
+<td>6</td>
+<td>testCases.TC004_VerifyActTest@4ba302e0</td></tr>
+<tr>
+<td title='testCases.TC006_VerifyContactTest.verify_ContactPageIsExists()'><b>verify_ContactPageIsExists</b><br>Test class: testCases.TC006_VerifyContactTest</td>
+<td></td>
+<td>6</td>
+<td>testCases.TC006_VerifyContactTest@1ae67cad</td></tr>
+</table><p>
+</body>
+</html>

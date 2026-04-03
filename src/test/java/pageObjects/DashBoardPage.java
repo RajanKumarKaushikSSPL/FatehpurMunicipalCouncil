@@ -1,0 +1,304 @@
+package pageObjects;
+
+import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.How;
+
+public class DashBoardPage extends BasePage {
+	
+	public DashBoardPage(WebDriver driver) {
+		super(driver);
+	}
+	
+	@FindBy(how=How.XPATH,using="//span[@class='pull-left font-weight-bold']")  
+	WebElement textDashBoard;
+	
+	@FindBy(how=How.XPATH,using="(//div[@id='dropdownMenuLink'])[2]")
+	WebElement logoSuperAdminProfile;
+	
+	@FindBy(how=How.XPATH,using="//span[@class='sign_out_btn']")
+	WebElement btnLogOut;
+	
+	@FindBy(how=How.XPATH,using="(//a[text()='Assessment  '])[2]")
+	WebElement menuAssessment;
+	
+	@FindBy(how=How.XPATH,using="(//a[text()=' House Tax Entry '])[2]")
+	WebElement subMenuHouseTaxEntry;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Legacy Entry']")
+	WebElement subMenuLegacyEntry;
+	
+	@FindBy(how=How.XPATH,using="(//a[text()='UD Tax  '])[2]")
+	WebElement menuUDTax;
+	
+	@FindBy(how=How.XPATH,using="(//a[text()=' Search Property '])[2]")
+	WebElement subMenuSearchProperty;
+	
+	@FindBy(how=How.XPATH,using="(//a[text()=' Document Upload '])[2]")
+	WebElement subMenuDocUpload;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Update Property Details']")
+	WebElement subMenuUpdatePropertyDetails;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Last Payment Update']")
+	WebElement subMenuLastPaymentUpdate;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Update Owner Details']")
+	WebElement subMenuUpdateOwnerDetails;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Ward Update']")
+	WebElement subMenuWardUpdate;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Adjustment']")
+	WebElement subMenuAdjustment;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='House Tax Last Payment Update']")
+	WebElement subMenuHTaxLastPaymentUpdate;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[contains(text(),'UD Tax Report')]")
+	WebElement menuUDTaxReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Counter Report']")
+	WebElement subMenuCounterReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='TC Collection Summary']")
+	WebElement subMenuTCCollectionSummary;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='DCB Report']")
+	WebElement subMenuDCBReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='SAF Report']")
+	WebElement subMenuSAFReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Zone and Ward Wise Collection Report']")
+	WebElement subMenuZoneAndWardWiseCollectionReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Payment Mode Wise Collection']")
+	WebElement subMenuPaymentModeWiseCollection;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='ULB Report']")
+	WebElement subMenuULBReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Transaction Deactivate Report']")
+	WebElement subMenuTransactionDeactivateReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='ALL Module TC Summary']")
+	WebElement subMenuAllModuleTCSummary;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Print All Payment Reciept']")
+	WebElement subMenuPrintAllPaymentReceipt;
+	
+	@FindBy(how=How.XPATH,using="(//a[text()=' PropertyWise DCB '])[2]")
+	WebElement subMenuPropertyWiseDCB;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Print All Demand Reciept']")
+	WebElement subMenuPrintAllDemandReceipt;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Reassesment Diff']")
+	WebElement subMenuReassessmentDiff;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Cheque Bounced Collection Report']")
+	WebElement subMenuchequeBouncedCollectionReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Tax Collection Report']")
+	WebElement subMenuTaxCollectionReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Appti List']")
+	WebElement subMenuApptiList;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Apptti Pending Report']")
+	WebElement subMenuAppttiPendingReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Appti Reject List']")
+	WebElement subMenuApptiRejectList;
+	
+	JavascriptExecutor js;
+	
+	public boolean isDashBoardPageExists() {
+		try {
+		return (textDashBoard.isDisplayed());
+		}catch(Exception e) {
+			return false;
+		}
+	}
+	
+	public void clickLogoSuperAdminProfile() {
+		logoSuperAdminProfile.click();	
+	}
+	
+	public void clickBtnLogOut() {
+		btnLogOut.click();	
+	}
+	
+	public void clickAssessmentMenu() {
+		menuAssessment.click();
+	}
+	
+	public void clickHouseTaxEntrySubMenu() {
+		subMenuHouseTaxEntry.click();
+	}
+	
+	public void clickLegacyEntrySubMenu() {
+		subMenuLegacyEntry.click();
+	}
+	
+	public void clickUDTaxMenu() {
+		menuUDTax.click();
+	}
+	
+	public void clickSearchPropertySubMenu() {
+		subMenuSearchProperty.click();
+	}
+	
+	public void clickDocUploadSubMenu() {
+		subMenuDocUpload.click();
+	}
+	
+	public void clickUpdatePropertyDetailsSubMenu() {
+		subMenuUpdatePropertyDetails.click();
+	}
+	
+	public void clickLastPaymentUpdateSubMenu() {
+		subMenuLastPaymentUpdate.click();
+	}
+	
+	public void clickUpdateOwnerDetailsSubMenu() {
+		subMenuUpdateOwnerDetails.click();
+	}
+	
+	public void clickWardUpdateSubMenu() {
+		subMenuWardUpdate.click();
+	}
+	
+	public void clickAdjustmentSubMenu() {
+		subMenuAdjustment.click();
+	}
+	
+	public void clickHTaxLastPaymentUpdateSubMenu() {
+		subMenuHTaxLastPaymentUpdate.click();
+	}
+	
+	public void clickUDTaxReportMenu() {
+		menuUDTaxReport.click();
+	}
+	
+	public void clickCounterReportSubMenu() {
+		subMenuCounterReport.click();
+	}
+	
+	public void clickTCCollectionSummarySubMenu() {
+		subMenuTCCollectionSummary.click();
+	}
+	
+	public void clickDCBReportSubMenu() {
+		subMenuDCBReport.click();
+	}
+	
+	public void clickSAFReportSubMenu() {
+		subMenuSAFReport.click();
+	}
+	
+	public void clickZoneAndWardWiseCollectionReportSubMenu() {
+		subMenuZoneAndWardWiseCollectionReport.click();
+	}
+	
+	public void clickPaymentModeWiseCollectionSubMenu() {
+		subMenuPaymentModeWiseCollection.click();
+	}
+	
+	public void clickULBReportSubMenu() {
+		subMenuULBReport.click();
+	}
+	
+	public void clickTransactionDeactivateReportSubMenu() {
+		subMenuTransactionDeactivateReport.click();
+	}
+	
+	public void clickAllModuleTCSummarySubMenu() {
+		subMenuAllModuleTCSummary.click();
+	}
+	
+	public void clickPrintAllPaymentReceiptSubMenu() {
+		subMenuPrintAllPaymentReceipt.click();
+	}
+	
+	public void scrollTillPropertyWiseDCBSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuPropertyWiseDCB);
+	}
+	
+	public void scrollTillUpMost() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("window.scrollTo(0, 0)");
+	}
+	
+	public void clickPropertyWiseDCBSubMenu() {
+		subMenuPropertyWiseDCB.click();
+	}
+	
+	public void scrollTillPrintAllDemandReceiptSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuPrintAllDemandReceipt);
+	}
+	
+	public void clickPrintAllDemandReceiptSubMenu() {
+		subMenuPrintAllDemandReceipt.click();
+	}
+	
+	public void scrollTillReassessmentDiffSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuReassessmentDiff);
+	}
+	
+	public void clickReassessmentDiffSubMenu() {
+		subMenuReassessmentDiff.click();
+	}
+	
+	public void scrollTillChequeBouncedCollectionReportSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuchequeBouncedCollectionReport);
+	}
+	
+	public void clickChequeBouncedCollectionReportSubMenu() {
+		subMenuchequeBouncedCollectionReport.click();
+	}
+	
+	public void scrollTillTaxCollectionReportSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuTaxCollectionReport);
+	}
+	
+	public void clickTaxCollectionReportSubMenu() {
+		subMenuTaxCollectionReport.click();
+	}
+	
+	public void scrollTillApptiListSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuApptiList);
+	}
+	
+	public void clickApptiListSubMenu() {
+		subMenuApptiList.click();
+	}
+	
+	public void scrollTillAppttiPendingReportSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuAppttiPendingReport);
+	}
+	
+	public void clickAppttiPendingReportSubMenu() {
+		subMenuAppttiPendingReport.click();
+	}
+	
+	public void scrollTillApptiRejectListSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuApptiRejectList);
+	}
+	
+	public void clickApptiRejectListSubMenu() {
+		subMenuApptiRejectList.click();
+	}
+	
+}
