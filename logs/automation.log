@@ -26996,3 +26996,18 @@
 14:22:16.802 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:71)oggger - Clicked on super admin profile..
 14:22:19.537 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:74)oggger - Clicked on Logout Button..
 14:22:20.058 [main] ERROR testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:97)oggger - Test failed..
+13:12:12.906 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\master.xml
+
+13:12:18.458 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:20)oggger - *****Starting TC038_VerifyTCVisitReportTest*****
+13:12:18.746 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:27)oggger - Clicked on Official Login Button..
+13:12:19.334 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:42)oggger - Entered Valid username..
+13:12:19.434 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:45)oggger - Entered Valid Password..
+13:12:21.627 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:48)oggger - Clicked on Login Button..
+13:12:24.769 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:56)oggger - Clicked on UD Tax report menu..
+13:12:26.852 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:61)oggger - Scrolled till TC visit report submenu..
+13:12:31.842 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:66)oggger - Clicked on TC visit report submenu..
+13:12:33.863 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:71)oggger - Scrolled till upper most of web page..
+13:12:35.958 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:78)oggger - Validating TC visit report page..
+13:12:36.237 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:81)oggger - Clicked on search button..
+13:12:38.263 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:93)oggger - *****Finished TC038_VerifyTCVisitReportTest*****

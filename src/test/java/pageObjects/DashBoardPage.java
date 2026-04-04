@@ -114,6 +114,9 @@ public class DashBoardPage extends BasePage {
 	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Appti Reject List']")
 	WebElement subMenuApptiRejectList;
 	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='TC Visit Report']")
+	WebElement subMenuTCVisitReport;
+	
 	JavascriptExecutor js;
 	
 	public boolean isDashBoardPageExists() {
@@ -299,6 +302,15 @@ public class DashBoardPage extends BasePage {
 	
 	public void clickApptiRejectListSubMenu() {
 		subMenuApptiRejectList.click();
+	}
+	
+	public void scrollTillTCVisitReportSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuTCVisitReport);
+	}
+	
+	public void clickTCVisitReportSubMenu() {
+		subMenuTCVisitReport.click();
 	}
 	
 }
