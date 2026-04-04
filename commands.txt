@@ -84,3 +84,29 @@ git pull "https://github.com/RajanKumarKaushikSSPL/FatehpurMunicipalCouncil.git"
 clone new repository to local system
 ------------------------------------
 git clone "https://github.com/RajanKumarKaushikSSPL/FatehpurMunicipalCouncil.git"
+
+Jenkins
+-------
+To run test cases from jenkins:-
+------------------------------
+1.go to the location of jenkins.war file
+D:\Selenium Training\Automation Files
+2.open cmd propmpt,then fire command
+java -jar jenkins.war
+3.open URL http://localhost:8080/
+login,go to project specific dashboard,click on build now section
+
+Jenkins Password: 20aecbdf980c4846bfd9d3292dddc595
+Jenkins URL: http://localhost:8080/
+
+Jenkins Credential
+------------------
+Username - admin
+Password - admin
+Full name - Admin
+E-mail address - rajankaushik68@gmail.com
+
+Creation of Framework Step by step for FatehpurMunicipalCouncil website
+-------------------------------------------------------------------------------
+
+14) Run Tests using Jenkins.
