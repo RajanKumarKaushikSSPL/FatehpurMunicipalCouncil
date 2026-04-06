@@ -117,6 +117,18 @@ public class DashBoardPage extends BasePage {
 	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='TC Visit Report']")
 	WebElement subMenuTCVisitReport;
 	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='TC Visit Summary']")
+	WebElement subMenuTCVisitSummary;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Property Wise TC Visit']")
+	WebElement subMenuPropertyWiseTCVisit;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='TL Visit Report']")
+	WebElement subMenuTLVisitReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='All Updation Report']")
+	WebElement subMenuAllUpdationReport;
+	
 	JavascriptExecutor js;
 	
 	public boolean isDashBoardPageExists() {
@@ -311,6 +323,42 @@ public class DashBoardPage extends BasePage {
 	
 	public void clickTCVisitReportSubMenu() {
 		subMenuTCVisitReport.click();
+	}
+	
+	public void scrollTillTCVisitSummarySubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuTCVisitSummary);
+	}
+	
+	public void clickTCVisitSummarySubMenu() {
+		subMenuTCVisitSummary.click();
+	}
+	
+	public void scrollTillPropertyWiseTCVisitSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuPropertyWiseTCVisit);
+	}
+	
+	public void clickPropertyWiseTCVisitSubMenu() {
+		subMenuPropertyWiseTCVisit.click();
+	}
+	
+	public void scrollTillTLVisitReportSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuTLVisitReport);
+	}
+	
+	public void clickTLVisitReportSubMenu() {
+		subMenuTLVisitReport.click();
+	}
+	
+	public void scrollTillAllUpdationReportSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuAllUpdationReport);
+	}
+	
+	public void clickAllUpdationReportSubMenu() {
+		subMenuAllUpdationReport.click();
 	}
 	
 }

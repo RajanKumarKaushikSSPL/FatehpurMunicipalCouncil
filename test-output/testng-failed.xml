@@ -8,13 +8,13 @@
     <parameter name="os" value="Windows"/>
     <parameter name="browser" value="Chrome"/>
     <classes>
-      <class name="testCases.TC022_VerifyDCBReportTest">
+      <class name="testCases.TC003_ApplySelfAssessmentTest">
         <methods>
-          <include name="verify_DCBULBWisePageExists"/>
+          <include name="verify_applySelfAssessmentPage"/>
           <include name="tearDown"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- testCases.TC022_VerifyDCBReportTest -->
+      </class> <!-- testCases.TC003_ApplySelfAssessmentTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Master Suite] -->

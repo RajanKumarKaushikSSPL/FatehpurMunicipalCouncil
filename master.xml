@@ -54,10 +54,10 @@
       <class name="testCases.TC036_VerifyAppttiPendingReportTest"/>
       <class name="testCases.TC037_VerifyApptiRejectListTest"/>
       <class name="testCases.TC038_VerifyTCVisitReportTest"/>
-      
-      
-      
-      
+      <class name="testCases.TC039_VerifyTCVisitSummaryTest"/>
+      <class name="testCases.TC040_VerifyPropertyWiseTCVisitTest"/>
+      <class name="testCases.TC041_VerifyTLVisitReportTest"/>
+      <class name="testCases.TC042_VerifyAllUpdationReportTest"/>
       
       
       

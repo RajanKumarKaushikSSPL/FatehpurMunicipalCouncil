@@ -26,12 +26,16 @@ D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\pageObject
 D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\pageObjects\PropertyDetailsPage.java
 D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\pageObjects\PropertyListPage.java
 D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\pageObjects\PropertyTaxPage.java
+D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\pageObjects\PropertyUpdateReportPage.java
+D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\pageObjects\PropertyWiseTCVisitPage.java
 D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\pageObjects\ReassessmentDiffReportPage.java
 D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\pageObjects\SAFReportPage.java
 D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\pageObjects\SearchPropertyPage.java
 D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\pageObjects\TaxCollectionReportPage.java
 D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\pageObjects\TCCollectionSummaryPage.java
 D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\pageObjects\TCVisitReportPage.java
+D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\pageObjects\TCVisitSummaryPage.java
+D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\pageObjects\TLVisitReportPage.java
 D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\pageObjects\TransactionDeactivateReportPage.java
 D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\pageObjects\WardWiseCollectionReportPage.java
 D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\testBase\BaseClass.java
@@ -73,6 +77,10 @@ D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\testCases\
 D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\testCases\TC036_VerifyAppttiPendingReportTest.java
 D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\testCases\TC037_VerifyApptiRejectListTest.java
 D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\testCases\TC038_VerifyTCVisitReportTest.java
+D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\testCases\TC039_VerifyTCVisitSummaryTest.java
+D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\testCases\TC040_VerifyPropertyWiseTCVisitTest.java
+D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\testCases\TC041_VerifyTLVisitReportTest.java
+D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\testCases\TC042_VerifyAllUpdationReportTest.java
 D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\utilities\DataProviders.java
 D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\utilities\ExcelUtility.java
 D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\src\test\java\utilities\ExtentReportManager.java
