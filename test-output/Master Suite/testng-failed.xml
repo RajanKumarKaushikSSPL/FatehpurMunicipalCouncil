@@ -8,13 +8,13 @@
     <parameter name="os" value="Windows"/>
     <parameter name="browser" value="Chrome"/>
     <classes>
-      <class name="testCases.TC003_ApplySelfAssessmentTest">
+      <class name="testCases.TC043_VerifySurveyReportTest">
         <methods>
-          <include name="verify_applySelfAssessmentPage"/>
+          <include name="verify_SurveyReportPageExists"/>
           <include name="tearDown"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- testCases.TC003_ApplySelfAssessmentTest -->
+      </class> <!-- testCases.TC043_VerifySurveyReportTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Master Suite] -->

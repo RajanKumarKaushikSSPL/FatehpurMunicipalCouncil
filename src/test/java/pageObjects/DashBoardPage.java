@@ -129,6 +129,15 @@ public class DashBoardPage extends BasePage {
 	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='All Updation Report']")
 	WebElement subMenuAllUpdationReport;
 	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[contains(text(),'Property Survey')]")
+	WebElement menuPropertySurvey;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey Report']")
+	WebElement subMenuSurveyReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey Summary Report']")
+	WebElement subMenuSurveySummaryReport;
+	
 	JavascriptExecutor js;
 	
 	public boolean isDashBoardPageExists() {
@@ -359,6 +368,28 @@ public class DashBoardPage extends BasePage {
 	
 	public void clickAllUpdationReportSubMenu() {
 		subMenuAllUpdationReport.click();
+	}
+	
+	public void clickPropertySurveyMenu() {
+		menuPropertySurvey.click();
+	}
+	
+	public void scrollTillSurveyReportSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuSurveyReport);
+	}
+	
+	public void clickSurveyReportSubMenu() {
+		subMenuSurveyReport.click();
+	}
+	
+	public void scrollTillSurveySummaryReportSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuSurveySummaryReport);
+	}
+	
+	public void clickSurveySummaryReportSubMenu() {
+		subMenuSurveySummaryReport.click();
 	}
 	
 }

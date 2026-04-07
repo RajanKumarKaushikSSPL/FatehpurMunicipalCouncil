@@ -28516,3 +28516,828 @@
 16:14:14.003 [main] INFO  testCases.TC001_LoginTest.verify_login(TC001_LoginTest.java:52)oggger - Validating Dashboard Page..
 16:14:55.135 [main] INFO  testCases.TC006_VerifyContactTest.verify_ContactPageIsExists(TC006_VerifyContactTest.java:14)oggger - *****Starting TC006_ContactTest*****
 16:14:55.247 [main] ERROR testCases.TC006_VerifyContactTest.verify_ContactPageIsExists(TC006_VerifyContactTest.java:34)oggger - Test failed..
+11:16:59.874 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\test-output\testng-failed.xml
+
+11:17:14.688 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:17)oggger - *****Starting TC003_ApplySelfAssessment*****
+11:17:18.413 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:24)oggger - Clicked on UDT Apply Self Assessment option..
+11:17:19.457 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:30)oggger - Clicked on Search Button..
+11:17:20.054 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:36)oggger - Entered Mobile No. ..
+11:17:20.543 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:39)oggger - Clicked on Verify Button..
+11:17:21.343 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:42)oggger - Entered OTP..
+11:17:22.414 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:45)oggger - Clicked on verify OTP button..
+11:17:23.594 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:48)oggger - Selecting Ward no. ..
+11:17:25.085 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:51)oggger - Selecting area name..
+11:17:26.029 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:54)oggger - Selecting road type..
+11:17:26.396 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:57)oggger - Clearing plot area..
+11:17:26.969 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:60)oggger - Entered Plot Area ..
+11:17:27.612 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:63)oggger - Clearing plinth area..
+11:17:28.245 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:66)oggger - Entered Plinth Area ..
+11:17:28.722 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:75)oggger - Clicked in vacant Area ..
+11:17:29.418 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:78)oggger - Selecting multi storage complex..
+11:17:29.890 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:81)oggger - Selecting is ex party..
+11:17:29.952 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:84)oggger - Scrolling new assessment page till current address city..
+11:17:30.313 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:87)oggger - Entered permanent house no. ..
+11:17:30.630 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:90)oggger - Entered permanent address colony..
+11:17:30.879 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:93)oggger - Entered permanent address street..
+11:17:31.151 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:96)oggger - Entered permanent address landmark..
+11:17:31.404 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:99)oggger - Entered permanent address pin code..
+11:17:31.656 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:102)oggger - Entered permanent address city..
+11:17:32.005 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:105)oggger - Entered Current house no. ..
+11:17:32.285 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:108)oggger - Entered Current address colony..
+11:17:32.577 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:111)oggger - Entered Current address street..
+11:17:32.852 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:114)oggger - Entered Current address landmark..
+11:17:33.158 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:117)oggger - Entered Current address pin code..
+11:17:33.448 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:120)oggger - Entered Current address contact no. ..
+11:17:33.705 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:123)oggger - Entered Current address city..
+11:17:33.846 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:126)oggger - Scrolling new assessment page till owner details plain text..
+11:17:34.190 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:129)oggger - Entered Owner name..
+11:17:34.732 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:132)oggger - Selected Gender..
+11:17:34.919 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:135)oggger - Entered age..
+11:17:36.234 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:138)oggger - Selected relation..
+11:17:36.656 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:141)oggger - Entered guardian name..
+11:17:37.327 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:144)oggger - Selected occupation..
+11:17:37.376 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:147)oggger - Scrolling new assessment page till occupation dropdown..
+11:17:37.927 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:150)oggger - Selected floor name..
+11:17:38.459 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:153)oggger - Selected usage type..
+11:17:39.031 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:156)oggger - Selected usage category..
+11:17:39.580 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:159)oggger - Selected from year..
+11:17:40.047 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:162)oggger - Selected upto year..
+11:17:40.311 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:165)oggger - Entered built up area..
+11:17:40.391 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:168)oggger - Set lattitude
+11:17:40.446 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:171)oggger - Set longitude
+11:17:41.215 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:174)oggger - Clicked on view button..
+11:17:44.244 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:179)oggger - Scrolling till bottom of new assessment page..
+11:17:50.410 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:184)oggger - Clicked on save button
+11:17:53.503 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:189)oggger - Get service no. ..
+11:17:56.602 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:197)oggger - Scrolling till bottom of document upload plain text..
+11:17:59.852 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:202)oggger - Clicked on upload button1..
+11:18:03.081 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:207)oggger - Selected electricity bill radio button..
+11:18:03.196 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:210)oggger - Uploaded file1..
+11:18:05.628 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:213)oggger - Clicked on upload button on modal1..
+11:18:05.689 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:216)oggger - Scrolling till bottom of document upload plain text..
+11:18:08.923 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:221)oggger - Clicked on upload button2..
+11:18:12.139 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:226)oggger - Selected voter card radio button..
+11:18:12.253 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:229)oggger - Uploaded file2..
+11:18:13.288 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:232)oggger - Clicked on upload button on modal2..
+11:18:13.356 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:235)oggger - Scrolling till bottom of document upload plain text..
+11:18:16.581 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:240)oggger - Clicked on upload button3..
+11:18:19.793 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:245)oggger - Selected khata copy radio button..
+11:18:19.904 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:248)oggger - Uploaded file3..
+11:18:20.970 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:251)oggger - Clicked on upload button on modal3..
+11:18:21.050 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:254)oggger - Scrolling till bottom of document upload plain text..
+11:18:25.179 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:259)oggger - Clicked on submit button..
+11:18:28.250 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:264)oggger - Scrolling till property details plain text..
+11:18:32.505 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:269)oggger - Clicked on view ledger button..
+11:18:35.796 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:274)oggger - Clicked on back button..
+11:18:40.004 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:279)oggger - Clicked on pay UD tax button..
+11:18:47.107 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:288)oggger - Clicked on house tax button..
+11:18:50.120 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:298)oggger - *****Finished TC003_ApplySelfAssessment*****
+12:24:46.196 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\master.xml
+
+12:24:57.462 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:20)oggger - *****Starting TC043_VerifySurveyReportTest*****
+12:24:58.977 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:27)oggger - Clicked on Official Login Button..
+12:24:59.924 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:42)oggger - Entered Valid username..
+12:25:00.174 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:45)oggger - Entered Valid Password..
+12:25:01.941 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:48)oggger - Clicked on Login Button..
+12:25:05.458 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:56)oggger - Clicked on property survey menu..
+12:25:17.583 [main] ERROR testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:88)oggger - Test failed..
+12:27:36.672 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+12:27:36.692 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+12:27:36.700 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:27:36.701 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:27:36.706 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+12:27:36.708 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:27:36.714 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:27:36.717 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:27:36.744 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 17 ms.
+12:27:36.774 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.sortMethods() took 28 ms.
+12:27:36.782 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+12:27:36.785 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+12:27:36.791 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:27:36.793 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:27:36.798 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:27:36.800 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:27:36.806 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:27:36.808 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:27:36.813 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:27:36.814 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:27:36.825 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:27:36.828 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:27:36.829 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:27:36.832 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:27:36.837 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+12:27:36.840 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:27:36.847 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:27:36.848 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:27:36.850 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:27:36.852 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:27:36.881 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\welcome\AppData\Local\Temp\testng-eclipse-1284896647\testng-customsuite.xml
+
+12:27:36.963 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [Utils] DynamicGraphHelper.createDynamicGraph() took 14 ms.
+12:27:37.916 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Time taken by org.testng.reporters.jq.Main@61526469: 393 ms
+12:27:38.087 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Time taken by org.testng.reporters.FailedReporter@475835b1: 169 ms
+12:27:38.314 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Time taken by org.testng.reporters.XMLReporter@76c7beb3: 226 ms
+12:27:38.430 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@4f936da8: 112 ms
+12:27:38.468 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@26fb628: 36 ms
+12:27:38.473 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Time taken by org.testng.internal.ExitCodeListener@3e2943ab: 2 ms
+12:27:54.364 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\master.xml
+
+12:28:05.970 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:20)oggger - *****Starting TC043_VerifySurveyReportTest*****
+12:28:06.549 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:27)oggger - Clicked on Official Login Button..
+12:28:07.646 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:42)oggger - Entered Valid username..
+12:28:07.871 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:45)oggger - Entered Valid Password..
+12:28:09.527 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:48)oggger - Clicked on Login Button..
+12:28:12.997 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:56)oggger - Clicked on property survey menu..
+12:28:15.117 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:61)oggger - Scrolled till survey report submenu..
+12:28:20.548 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:66)oggger - Clicked on survey report submenu..
+12:28:22.580 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:71)oggger - Scrolled till upper most of web page..
+12:28:24.699 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:78)oggger - Validating survey report page..
+12:28:25.505 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:81)oggger - Clicked on search button..
+12:28:28.527 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:93)oggger - *****Finished TC043_VerifySurveyReportTest*****
+12:54:31.944 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\master.xml
+
+12:54:41.154 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:20)oggger - *****Starting TC044_VerifySurveySummaryReportTest*****
+12:54:41.952 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:27)oggger - Clicked on Official Login Button..
+12:54:43.181 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:42)oggger - Entered Valid username..
+12:54:43.381 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:45)oggger - Entered Valid Password..
+12:54:44.742 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:48)oggger - Clicked on Login Button..
+12:54:48.081 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:56)oggger - Clicked on property survey menu..
+12:54:50.230 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:61)oggger - Scrolled till survey summary report submenu..
+12:54:56.672 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:66)oggger - Clicked on survey summary report submenu..
+12:54:58.696 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:71)oggger - Scrolled till upper most of web page..
+12:55:00.859 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:78)oggger - Validating survey summary report page..
+12:55:01.261 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:81)oggger - Clicked on search button..
+12:55:14.346 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:86)oggger - Validating None to None report..
+12:55:14.359 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:98)oggger - *****Finished TC044_VerifySurveySummaryReportTest*****
+17:22:15.797 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\master.xml
+
+17:22:26.623 [main] INFO  testCases.TC001_LoginTest.verify_login(TC001_LoginTest.java:17)oggger - *****Starting TC001_LoginTest*****
+17:22:27.452 [main] INFO  testCases.TC001_LoginTest.verify_login(TC001_LoginTest.java:25)oggger - Clicked on Official Login Button..
+17:22:28.464 [main] INFO  testCases.TC001_LoginTest.verify_login(TC001_LoginTest.java:40)oggger - Entered Valid username..
+17:22:28.666 [main] INFO  testCases.TC001_LoginTest.verify_login(TC001_LoginTest.java:43)oggger - Entered Valid Password..
+17:22:30.283 [main] INFO  testCases.TC001_LoginTest.verify_login(TC001_LoginTest.java:46)oggger - Clicked on Login Button..
+17:22:30.526 [main] INFO  testCases.TC001_LoginTest.verify_login(TC001_LoginTest.java:52)oggger - Validating Dashboard Page..
+17:22:30.541 [main] INFO  testCases.TC001_LoginTest.verify_login(TC001_LoginTest.java:60)oggger - *****Finished TC001_LoginTest*****
+17:22:44.043 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:19)oggger - *****Starting TC002_LoginDDT*****
+17:22:44.661 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:27)oggger - Clicked on Official Login Button..
+17:22:45.864 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:43)oggger - Cleared Username..
+17:22:46.333 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:46)oggger - Entered Username..
+17:22:46.507 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:49)oggger - Cleared Password..
+17:22:46.764 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:52)oggger - Entered Password..
+17:22:49.352 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:55)oggger - Clicked on Login Button..
+17:22:50.096 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:71)oggger - Clicked on super admin profile..
+17:22:51.178 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:74)oggger - Clicked on Logout Button..
+17:22:51.350 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:101)oggger - *****Finished TC002_LoginDDT*****
+17:22:51.387 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:19)oggger - *****Starting TC002_LoginDDT*****
+17:22:52.683 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:27)oggger - Clicked on Official Login Button..
+17:22:53.192 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:43)oggger - Cleared Username..
+17:22:53.949 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:46)oggger - Entered Username..
+17:22:54.240 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:49)oggger - Cleared Password..
+17:22:55.547 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:52)oggger - Entered Password..
+17:22:56.010 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:55)oggger - Clicked on Login Button..
+17:23:06.230 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:101)oggger - *****Finished TC002_LoginDDT*****
+17:23:06.254 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:19)oggger - *****Starting TC002_LoginDDT*****
+17:23:06.599 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:27)oggger - Clicked on Official Login Button..
+17:23:07.157 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:43)oggger - Cleared Username..
+17:23:07.330 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:46)oggger - Entered Username..
+17:23:07.470 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:49)oggger - Cleared Password..
+17:23:07.647 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:52)oggger - Entered Password..
+17:23:07.899 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:55)oggger - Clicked on Login Button..
+17:23:18.014 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:101)oggger - *****Finished TC002_LoginDDT*****
+17:23:18.058 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:19)oggger - *****Starting TC002_LoginDDT*****
+17:23:18.475 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:27)oggger - Clicked on Official Login Button..
+17:23:19.119 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:43)oggger - Cleared Username..
+17:23:19.268 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:46)oggger - Entered Username..
+17:23:19.434 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:49)oggger - Cleared Password..
+17:23:19.607 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:52)oggger - Entered Password..
+17:23:19.816 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:55)oggger - Clicked on Login Button..
+17:23:29.972 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:101)oggger - *****Finished TC002_LoginDDT*****
+17:23:29.998 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:19)oggger - *****Starting TC002_LoginDDT*****
+17:23:30.367 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:27)oggger - Clicked on Official Login Button..
+17:23:30.996 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:43)oggger - Cleared Username..
+17:23:31.233 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:46)oggger - Entered Username..
+17:23:31.388 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:49)oggger - Cleared Password..
+17:23:31.551 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:52)oggger - Entered Password..
+17:23:31.828 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:55)oggger - Clicked on Login Button..
+17:23:42.008 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:101)oggger - *****Finished TC002_LoginDDT*****
+17:23:42.027 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:19)oggger - *****Starting TC002_LoginDDT*****
+17:23:42.399 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:27)oggger - Clicked on Official Login Button..
+17:23:42.968 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:43)oggger - Cleared Username..
+17:23:43.188 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:46)oggger - Entered Username..
+17:23:43.322 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:49)oggger - Cleared Password..
+17:23:43.480 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:52)oggger - Entered Password..
+17:23:43.668 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:55)oggger - Clicked on Login Button..
+17:23:54.091 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:101)oggger - *****Finished TC002_LoginDDT*****
+17:23:54.125 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:19)oggger - *****Starting TC002_LoginDDT*****
+17:23:54.480 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:27)oggger - Clicked on Official Login Button..
+17:23:55.146 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:43)oggger - Cleared Username..
+17:23:55.344 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:46)oggger - Entered Username..
+17:23:55.525 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:49)oggger - Cleared Password..
+17:23:55.714 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:52)oggger - Entered Password..
+17:23:55.929 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:55)oggger - Clicked on Login Button..
+17:24:06.093 [main] INFO  testCases.TC002_LoginDDTTest.verify_loginDDT(TC002_LoginDDTTest.java:101)oggger - *****Finished TC002_LoginDDT*****
+17:24:13.579 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:17)oggger - *****Starting TC003_ApplySelfAssessment*****
+17:24:17.427 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:24)oggger - Clicked on UDT Apply Self Assessment option..
+17:24:18.305 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:30)oggger - Clicked on Search Button..
+17:24:18.679 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:36)oggger - Entered Mobile No. ..
+17:24:18.920 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:39)oggger - Clicked on Verify Button..
+17:24:19.446 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:42)oggger - Entered OTP..
+17:24:19.894 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:45)oggger - Clicked on verify OTP button..
+17:24:20.761 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:48)oggger - Selecting Ward no. ..
+17:24:21.243 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:51)oggger - Selecting area name..
+17:24:21.695 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:54)oggger - Selecting road type..
+17:24:21.827 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:57)oggger - Clearing plot area..
+17:24:22.016 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:60)oggger - Entered Plot Area ..
+17:24:22.129 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:63)oggger - Clearing plinth area..
+17:24:22.358 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:66)oggger - Entered Plinth Area ..
+17:24:22.595 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:75)oggger - Clicked in vacant Area ..
+17:24:23.052 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:78)oggger - Selecting multi storage complex..
+17:24:23.439 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:81)oggger - Selecting is ex party..
+17:24:23.509 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:84)oggger - Scrolling new assessment page till current address city..
+17:24:23.976 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:87)oggger - Entered permanent house no. ..
+17:24:24.226 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:90)oggger - Entered permanent address colony..
+17:24:24.479 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:93)oggger - Entered permanent address street..
+17:24:24.707 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:96)oggger - Entered permanent address landmark..
+17:24:24.954 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:99)oggger - Entered permanent address pin code..
+17:24:25.204 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:102)oggger - Entered permanent address city..
+17:24:25.468 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:105)oggger - Entered Current house no. ..
+17:24:25.727 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:108)oggger - Entered Current address colony..
+17:24:25.960 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:111)oggger - Entered Current address street..
+17:24:26.189 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:114)oggger - Entered Current address landmark..
+17:24:26.432 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:117)oggger - Entered Current address pin code..
+17:24:26.698 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:120)oggger - Entered Current address contact no. ..
+17:24:26.920 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:123)oggger - Entered Current address city..
+17:24:26.989 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:126)oggger - Scrolling new assessment page till owner details plain text..
+17:24:27.564 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:129)oggger - Entered Owner name..
+17:24:28.218 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:132)oggger - Selected Gender..
+17:24:28.415 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:135)oggger - Entered age..
+17:24:28.900 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:138)oggger - Selected relation..
+17:24:29.140 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:141)oggger - Entered guardian name..
+17:24:29.622 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:144)oggger - Selected occupation..
+17:24:29.675 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:147)oggger - Scrolling new assessment page till occupation dropdown..
+17:24:30.245 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:150)oggger - Selected floor name..
+17:24:30.727 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:153)oggger - Selected usage type..
+17:24:31.190 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:156)oggger - Selected usage category..
+17:24:31.643 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:159)oggger - Selected from year..
+17:24:32.108 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:162)oggger - Selected upto year..
+17:24:32.312 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:165)oggger - Entered built up area..
+17:24:32.382 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:168)oggger - Set lattitude
+17:24:32.447 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:171)oggger - Set longitude
+17:24:33.347 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:174)oggger - Clicked on view button..
+17:24:36.374 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:179)oggger - Scrolling till bottom of new assessment page..
+17:24:41.127 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:184)oggger - Clicked on save button
+17:24:44.279 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:189)oggger - Get service no. ..
+17:24:47.352 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:197)oggger - Scrolling till bottom of document upload plain text..
+17:24:50.590 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:202)oggger - Clicked on upload button1..
+17:24:53.823 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:207)oggger - Selected electricity bill radio button..
+17:24:53.953 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:210)oggger - Uploaded file1..
+17:24:56.172 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:213)oggger - Clicked on upload button on modal1..
+17:24:56.229 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:216)oggger - Scrolling till bottom of document upload plain text..
+17:24:59.487 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:221)oggger - Clicked on upload button2..
+17:25:02.700 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:226)oggger - Selected voter card radio button..
+17:25:02.806 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:229)oggger - Uploaded file2..
+17:25:03.781 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:232)oggger - Clicked on upload button on modal2..
+17:25:03.863 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:235)oggger - Scrolling till bottom of document upload plain text..
+17:25:07.098 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:240)oggger - Clicked on upload button3..
+17:25:10.327 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:245)oggger - Selected khata copy radio button..
+17:25:10.442 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:248)oggger - Uploaded file3..
+17:25:11.458 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:251)oggger - Clicked on upload button on modal3..
+17:25:11.540 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:254)oggger - Scrolling till bottom of document upload plain text..
+17:25:15.093 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:259)oggger - Clicked on submit button..
+17:25:18.167 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:264)oggger - Scrolling till property details plain text..
+17:25:23.560 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:269)oggger - Clicked on view ledger button..
+17:25:26.785 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:274)oggger - Clicked on back button..
+17:25:30.840 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:279)oggger - Clicked on pay UD tax button..
+17:25:37.979 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:288)oggger - Clicked on house tax button..
+17:25:40.981 [main] INFO  testCases.TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage(TC003_ApplySelfAssessmentTest.java:298)oggger - *****Finished TC003_ApplySelfAssessment*****
+17:25:48.286 [main] INFO  testCases.TC004_VerifyActTest.verify_ActPageIsExists(TC004_VerifyActTest.java:15)oggger - *****Starting TC004_ActTest*****
+17:25:49.677 [main] INFO  testCases.TC004_VerifyActTest.verify_ActPageIsExists(TC004_VerifyActTest.java:22)oggger - Clicked on Act link..
+17:25:52.979 [main] INFO  testCases.TC004_VerifyActTest.verify_ActPageIsExists(TC004_VerifyActTest.java:30)oggger - Validating acts & circular list page..
+17:25:52.980 [main] INFO  testCases.TC004_VerifyActTest.verify_ActPageIsExists(TC004_VerifyActTest.java:40)oggger - *****Finished TC004_ActTest*****
+17:26:05.573 [main] INFO  testCases.TC005_VerifyGalleryTest.verify_GalleryPageIsExists(TC005_VerifyGalleryTest.java:14)oggger - *****Starting TC005_GalleryTest*****
+17:26:07.072 [main] INFO  testCases.TC005_VerifyGalleryTest.verify_GalleryPageIsExists(TC005_VerifyGalleryTest.java:21)oggger - Clicked on Gallery link..
+17:26:10.269 [main] INFO  testCases.TC005_VerifyGalleryTest.verify_GalleryPageIsExists(TC005_VerifyGalleryTest.java:29)oggger - Validating gallery page..
+17:26:10.270 [main] INFO  testCases.TC005_VerifyGalleryTest.verify_GalleryPageIsExists(TC005_VerifyGalleryTest.java:39)oggger - *****Finished TC005_GalleryTest*****
+17:26:17.793 [main] INFO  testCases.TC006_VerifyContactTest.verify_ContactPageIsExists(TC006_VerifyContactTest.java:14)oggger - *****Starting TC006_ContactTest*****
+17:26:19.720 [main] INFO  testCases.TC006_VerifyContactTest.verify_ContactPageIsExists(TC006_VerifyContactTest.java:21)oggger - Clicked on Contact link..
+17:26:22.822 [main] INFO  testCases.TC006_VerifyContactTest.verify_ContactPageIsExists(TC006_VerifyContactTest.java:29)oggger - Validating contact page..
+17:26:22.823 [main] INFO  testCases.TC006_VerifyContactTest.verify_ContactPageIsExists(TC006_VerifyContactTest.java:39)oggger - *****Finished TC006_ContactTest*****
+17:26:29.884 [main] INFO  testCases.TC007_VerifyFeedbackTest.verify_FeedbackPageIsExists(TC007_VerifyFeedbackTest.java:14)oggger - *****Starting TC007_FeedbackTest*****
+17:26:31.068 [main] INFO  testCases.TC007_VerifyFeedbackTest.verify_FeedbackPageIsExists(TC007_VerifyFeedbackTest.java:21)oggger - Clicked on Feedback link..
+17:26:34.188 [main] INFO  testCases.TC007_VerifyFeedbackTest.verify_FeedbackPageIsExists(TC007_VerifyFeedbackTest.java:29)oggger - Validating feedback page..
+17:26:34.188 [main] INFO  testCases.TC007_VerifyFeedbackTest.verify_FeedbackPageIsExists(TC007_VerifyFeedbackTest.java:39)oggger - *****Finished TC007_FeedbackTest*****
+17:26:40.976 [main] INFO  testCases.TC008_VerifyHouseTaxEntryTest.verify_HouseTaxEntryPageIsExists(TC008_VerifyHouseTaxEntryTest.java:18)oggger - *****Starting TC008_VerifyHouseTaxEntryPage*****
+17:26:41.643 [main] INFO  testCases.TC008_VerifyHouseTaxEntryTest.verify_HouseTaxEntryPageIsExists(TC008_VerifyHouseTaxEntryTest.java:26)oggger - Clicked on Official Login Button..
+17:26:42.638 [main] INFO  testCases.TC008_VerifyHouseTaxEntryTest.verify_HouseTaxEntryPageIsExists(TC008_VerifyHouseTaxEntryTest.java:41)oggger - Entered Valid username..
+17:26:42.825 [main] INFO  testCases.TC008_VerifyHouseTaxEntryTest.verify_HouseTaxEntryPageIsExists(TC008_VerifyHouseTaxEntryTest.java:44)oggger - Entered Valid Password..
+17:26:44.375 [main] INFO  testCases.TC008_VerifyHouseTaxEntryTest.verify_HouseTaxEntryPageIsExists(TC008_VerifyHouseTaxEntryTest.java:47)oggger - Clicked on Login Button..
+17:26:47.603 [main] INFO  testCases.TC008_VerifyHouseTaxEntryTest.verify_HouseTaxEntryPageIsExists(TC008_VerifyHouseTaxEntryTest.java:55)oggger - Clicked on assessment menu..
+17:26:53.176 [main] INFO  testCases.TC008_VerifyHouseTaxEntryTest.verify_HouseTaxEntryPageIsExists(TC008_VerifyHouseTaxEntryTest.java:60)oggger - Clicked on house tax entry sub menu..
+17:26:56.392 [main] INFO  testCases.TC008_VerifyHouseTaxEntryTest.verify_HouseTaxEntryPageIsExists(TC008_VerifyHouseTaxEntryTest.java:69)oggger - Validating house tax entry page..
+17:26:56.393 [main] INFO  testCases.TC008_VerifyHouseTaxEntryTest.verify_HouseTaxEntryPageIsExists(TC008_VerifyHouseTaxEntryTest.java:79)oggger - *****Finished TC008_VerifyHouseTaxEntryPage*****
+17:27:04.298 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:22)oggger - *****Starting TC009_HouseTaxEntryTest*****
+17:27:05.167 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:29)oggger - Clicked on Official Login Button..
+17:27:06.156 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:44)oggger - Entered Valid username..
+17:27:06.351 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:47)oggger - Entered Valid Password..
+17:27:07.732 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:50)oggger - Clicked on Login Button..
+17:27:10.976 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:58)oggger - Clicked on assessment menu..
+17:27:15.363 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:63)oggger - Clicked on house tax entry sub menu..
+17:27:18.876 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:72)oggger - Entered service no. ..
+17:27:19.228 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:75)oggger - Clicked old service no. ..
+17:27:23.096 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:80)oggger - Selected ward no. ..
+17:27:23.454 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:83)oggger - Clicked on area name arrow..
+17:27:25.677 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:88)oggger - Selected area name ..
+17:27:26.195 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:91)oggger - Selected road type..
+17:27:26.462 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:94)oggger - Entered plot area..
+17:27:26.725 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:97)oggger - Entered plinth area..
+17:27:26.960 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:100)oggger - Clicked on vaccant area..
+17:27:27.390 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:103)oggger - Selected multi storage complex..
+17:27:27.650 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:106)oggger - Entered permanent address house no. ..
+17:27:27.885 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:109)oggger - Entered permanent address colony..
+17:27:28.147 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:112)oggger - Entered permanent address street..
+17:27:28.387 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:115)oggger - Entered permanent address landmark..
+17:27:28.661 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:118)oggger - Entered permanent address pincode..
+17:27:29.004 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:121)oggger - Entered permanent address contact no. ..
+17:27:29.103 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:124)oggger - Scrolled till permanent address city textbox..
+17:27:29.416 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:127)oggger - Entered permanent address city..
+17:27:29.698 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:130)oggger - Entered Current address house no. ..
+17:27:29.931 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:133)oggger - Entered Current address colony..
+17:27:30.169 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:136)oggger - Entered Current address street..
+17:27:30.405 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:139)oggger - Entered Current address landmark..
+17:27:30.632 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:142)oggger - Entered Current address pincode..
+17:27:30.911 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:145)oggger - Entered Current address contact no. ..
+17:27:31.157 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:148)oggger - Entered Current address city..
+17:27:31.411 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:151)oggger - Entered owner name..
+17:27:32.000 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:154)oggger - Selected gender..
+17:27:32.220 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:157)oggger - Entered age..
+17:27:32.485 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:160)oggger - Entered mobile no. ..
+17:27:33.002 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:163)oggger - Selected relation..
+17:27:33.252 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:166)oggger - Entered guardian name..
+17:27:33.783 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:169)oggger - Selected occupation..
+17:27:33.854 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:172)oggger - Scrolled till view button..
+17:27:34.335 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:175)oggger - Selected floor name..
+17:27:34.821 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:178)oggger - Selected usage type..
+17:27:35.266 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:181)oggger - Selected usage category..
+17:27:35.711 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:184)oggger - Selected from year..
+17:27:36.212 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:187)oggger - Selected up to year..
+17:27:36.438 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:190)oggger - Entered built up area..
+17:27:36.967 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:193)oggger - Selected demand year..
+17:27:37.231 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:196)oggger - Entered amount..
+17:27:37.916 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:199)oggger - Clicked on view button..
+17:27:38.060 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:205)oggger - Scrolled till save button..
+17:27:39.259 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:208)oggger - Clicked on save button..
+17:27:42.693 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:217)oggger - Selected payment mode..
+17:27:42.876 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:220)oggger - Entered ref. no. ..
+17:27:45.375 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:223)oggger - Selected date..
+17:27:45.598 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:226)oggger - Entered bank name..
+17:27:45.794 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:229)oggger - Entered branch name..
+17:27:45.898 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:232)oggger - Uploaded file..
+17:27:46.153 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:235)oggger - Entered remarks..
+17:27:46.845 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:238)oggger - Clicked on pay now button..
+17:27:46.846 [main] INFO  testCases.TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage(TC009_HouseTaxEntryTest.java:248)oggger - *****Finished TC009_HouseTaxEntryTest*****
+17:27:54.656 [main] INFO  testCases.TC010_VerifyLegacyEntryTest.verify_LegacyEntryPageIsExists(TC010_VerifyLegacyEntryTest.java:17)oggger - *****Starting TC0010_VerifyLegacyEntry*****
+17:27:55.274 [main] INFO  testCases.TC010_VerifyLegacyEntryTest.verify_LegacyEntryPageIsExists(TC010_VerifyLegacyEntryTest.java:25)oggger - Clicked on Official Login Button..
+17:27:56.516 [main] INFO  testCases.TC010_VerifyLegacyEntryTest.verify_LegacyEntryPageIsExists(TC010_VerifyLegacyEntryTest.java:40)oggger - Entered Valid username..
+17:27:56.772 [main] INFO  testCases.TC010_VerifyLegacyEntryTest.verify_LegacyEntryPageIsExists(TC010_VerifyLegacyEntryTest.java:43)oggger - Entered Valid Password..
+17:27:58.648 [main] INFO  testCases.TC010_VerifyLegacyEntryTest.verify_LegacyEntryPageIsExists(TC010_VerifyLegacyEntryTest.java:46)oggger - Clicked on Login Button..
+17:28:01.881 [main] INFO  testCases.TC010_VerifyLegacyEntryTest.verify_LegacyEntryPageIsExists(TC010_VerifyLegacyEntryTest.java:54)oggger - Clicked on assessment menu..
+17:28:07.455 [main] INFO  testCases.TC010_VerifyLegacyEntryTest.verify_LegacyEntryPageIsExists(TC010_VerifyLegacyEntryTest.java:59)oggger - Clicked on legacy entry sub menu..
+17:28:10.751 [main] INFO  testCases.TC010_VerifyLegacyEntryTest.verify_LegacyEntryPageIsExists(TC010_VerifyLegacyEntryTest.java:68)oggger - Validating legacy entry page..
+17:28:10.755 [main] INFO  testCases.TC010_VerifyLegacyEntryTest.verify_LegacyEntryPageIsExists(TC010_VerifyLegacyEntryTest.java:78)oggger - *****Finished TC0010_VerifyLegacyEntry*****
+17:28:18.095 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:19)oggger - *****Starting TC011_LegacyEntryTest*****
+17:28:18.935 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:26)oggger - Clicked on Official Login Button..
+17:28:19.901 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:41)oggger - Entered Valid username..
+17:28:20.090 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:44)oggger - Entered Valid Password..
+17:28:21.629 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:47)oggger - Clicked on Login Button..
+17:28:24.876 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:55)oggger - Clicked on assessment menu..
+17:28:28.928 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:60)oggger - Clicked on legacy entry sub menu..
+17:28:32.383 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:69)oggger - Entered service no. ..
+17:28:33.720 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:72)oggger - Selected ward no. ..
+17:28:34.268 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:75)oggger - Clicked on area name arrow..
+17:28:36.537 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:80)oggger - Selected area name ..
+17:28:37.087 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:83)oggger - Selected road type..
+17:28:37.295 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:86)oggger - Entered plot area..
+17:28:37.517 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:89)oggger - Entered plinth area..
+17:28:37.743 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:92)oggger - Entered vaccant area..
+17:28:38.275 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:95)oggger - Selected multi storage complex..
+17:28:38.584 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:98)oggger - Entered permanent address house no. ..
+17:28:38.818 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:101)oggger - Entered permanent address city..
+17:28:39.063 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:104)oggger - Entered permanent address mohalla..
+17:28:39.349 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:107)oggger - Entered permanent address landmark..
+17:28:39.615 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:110)oggger - Entered permanent address pincode..
+17:28:39.937 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:113)oggger - Entered permanent address contact no. ..
+17:28:40.214 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:116)oggger - Entered permanent address..
+17:28:40.293 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:119)oggger - Scrolled till current address plain text..
+17:28:40.620 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:122)oggger - Entered Current address house no. ..
+17:28:40.877 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:125)oggger - Entered Current address city..
+17:28:41.142 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:128)oggger - Entered Current address mohalla..
+17:28:41.391 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:131)oggger - Entered Current address landmark..
+17:28:41.620 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:134)oggger - Entered Current address pincode..
+17:28:41.896 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:137)oggger - Entered Current address contact no. ..
+17:28:42.116 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:140)oggger - Entered Current address..
+17:28:42.340 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:143)oggger - Entered owner name..
+17:28:43.020 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:146)oggger - Selected gender dropdown..
+17:28:43.237 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:149)oggger - Entered age..
+17:28:43.494 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:152)oggger - Entered mobile no. ..
+17:28:44.030 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:155)oggger - Selected relation dropdown..
+17:28:44.289 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:158)oggger - Entered guardian name..
+17:28:44.837 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:161)oggger - Selected occupation dropdown..
+17:28:44.902 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:164)oggger - Scrolled till save button..
+17:28:45.371 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:167)oggger - Selected financial year..
+17:28:45.581 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:170)oggger - Entered yearly tax..
+17:28:45.692 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:173)oggger - uploaded document..
+17:28:45.926 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:176)oggger - Entered remarks..
+17:28:46.983 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:179)oggger - Clicked on save button
+17:28:47.104 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:182)oggger - Validating confirmation msg..
+17:28:47.108 [main] INFO  testCases.TC011_LegacyEntryTest.verify_LegacyEntryPage(TC011_LegacyEntryTest.java:192)oggger - *****Finished TC011_LegacyEntryTest*****
+17:28:54.745 [main] INFO  testCases.TC012_VerifySearchPropertyTest.verify_PropertyListPageExists(TC012_VerifySearchPropertyTest.java:20)oggger - *****Starting TC012_VerifySearchPropertyTest*****
+17:28:55.479 [main] INFO  testCases.TC012_VerifySearchPropertyTest.verify_PropertyListPageExists(TC012_VerifySearchPropertyTest.java:27)oggger - Clicked on Official Login Button..
+17:28:56.815 [main] INFO  testCases.TC012_VerifySearchPropertyTest.verify_PropertyListPageExists(TC012_VerifySearchPropertyTest.java:42)oggger - Entered Valid username..
+17:28:57.012 [main] INFO  testCases.TC012_VerifySearchPropertyTest.verify_PropertyListPageExists(TC012_VerifySearchPropertyTest.java:45)oggger - Entered Valid Password..
+17:28:58.340 [main] INFO  testCases.TC012_VerifySearchPropertyTest.verify_PropertyListPageExists(TC012_VerifySearchPropertyTest.java:48)oggger - Clicked on Login Button..
+17:29:01.681 [main] INFO  testCases.TC012_VerifySearchPropertyTest.verify_PropertyListPageExists(TC012_VerifySearchPropertyTest.java:56)oggger - Clicked on UD Tax menu..
+17:29:04.450 [main] INFO  testCases.TC012_VerifySearchPropertyTest.verify_PropertyListPageExists(TC012_VerifySearchPropertyTest.java:61)oggger - Clicked on search property submenu..
+17:29:07.597 [main] INFO  testCases.TC012_VerifySearchPropertyTest.verify_PropertyListPageExists(TC012_VerifySearchPropertyTest.java:69)oggger - Selected ward no. ..
+17:29:07.740 [main] INFO  testCases.TC012_VerifySearchPropertyTest.verify_PropertyListPageExists(TC012_VerifySearchPropertyTest.java:72)oggger - Scrolled till search button..
+17:29:08.504 [main] INFO  testCases.TC012_VerifySearchPropertyTest.verify_PropertyListPageExists(TC012_VerifySearchPropertyTest.java:75)oggger - clicked on search button..
+17:29:11.639 [main] INFO  testCases.TC012_VerifySearchPropertyTest.verify_PropertyListPageExists(TC012_VerifySearchPropertyTest.java:83)oggger - Validating property list page..
+17:29:11.641 [main] INFO  testCases.TC012_VerifySearchPropertyTest.verify_PropertyListPageExists(TC012_VerifySearchPropertyTest.java:93)oggger - *****Finished TC012_VerifySearchPropertyTest*****
+17:29:18.835 [main] INFO  testCases.TC013_VerifyDocUploadTest.verify_PropertyListPageExists(TC013_VerifyDocUploadTest.java:20)oggger - *****Starting TC013_VerifyDocUploadTest*****
+17:29:19.658 [main] INFO  testCases.TC013_VerifyDocUploadTest.verify_PropertyListPageExists(TC013_VerifyDocUploadTest.java:27)oggger - Clicked on Official Login Button..
+17:29:20.882 [main] INFO  testCases.TC013_VerifyDocUploadTest.verify_PropertyListPageExists(TC013_VerifyDocUploadTest.java:42)oggger - Entered Valid username..
+17:29:21.082 [main] INFO  testCases.TC013_VerifyDocUploadTest.verify_PropertyListPageExists(TC013_VerifyDocUploadTest.java:45)oggger - Entered Valid Password..
+17:29:22.423 [main] INFO  testCases.TC013_VerifyDocUploadTest.verify_PropertyListPageExists(TC013_VerifyDocUploadTest.java:48)oggger - Clicked on Login Button..
+17:29:25.772 [main] INFO  testCases.TC013_VerifyDocUploadTest.verify_PropertyListPageExists(TC013_VerifyDocUploadTest.java:56)oggger - Clicked on UD Tax menu..
+17:29:28.704 [main] INFO  testCases.TC013_VerifyDocUploadTest.verify_PropertyListPageExists(TC013_VerifyDocUploadTest.java:61)oggger - Clicked on doc upload submenu..
+17:29:31.723 [main] INFO  testCases.TC013_VerifyDocUploadTest.verify_PropertyListPageExists(TC013_VerifyDocUploadTest.java:69)oggger - Selected ward no. ..
+17:29:31.847 [main] INFO  testCases.TC013_VerifyDocUploadTest.verify_PropertyListPageExists(TC013_VerifyDocUploadTest.java:72)oggger - Scrolled till search button..
+17:29:33.181 [main] INFO  testCases.TC013_VerifyDocUploadTest.verify_PropertyListPageExists(TC013_VerifyDocUploadTest.java:75)oggger - clicked on search button..
+17:29:36.274 [main] INFO  testCases.TC013_VerifyDocUploadTest.verify_PropertyListPageExists(TC013_VerifyDocUploadTest.java:83)oggger - Validating property list page..
+17:29:36.275 [main] INFO  testCases.TC013_VerifyDocUploadTest.verify_PropertyListPageExists(TC013_VerifyDocUploadTest.java:93)oggger - *****Finished TC013_VerifyDocUploadTest*****
+17:29:43.327 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest.verify_PropertyListPageExists(TC014_VerifyUpdatePropertyDetailsTest.java:20)oggger - *****Starting TC014_VerifyUpdatePropertyDetailsTest*****
+17:29:44.433 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest.verify_PropertyListPageExists(TC014_VerifyUpdatePropertyDetailsTest.java:27)oggger - Clicked on Official Login Button..
+17:29:45.399 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest.verify_PropertyListPageExists(TC014_VerifyUpdatePropertyDetailsTest.java:42)oggger - Entered Valid username..
+17:29:45.583 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest.verify_PropertyListPageExists(TC014_VerifyUpdatePropertyDetailsTest.java:45)oggger - Entered Valid Password..
+17:29:47.040 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest.verify_PropertyListPageExists(TC014_VerifyUpdatePropertyDetailsTest.java:48)oggger - Clicked on Login Button..
+17:29:50.285 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest.verify_PropertyListPageExists(TC014_VerifyUpdatePropertyDetailsTest.java:56)oggger - Clicked on UD Tax menu..
+17:29:53.143 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest.verify_PropertyListPageExists(TC014_VerifyUpdatePropertyDetailsTest.java:61)oggger - Clicked on update property details submenu..
+17:29:56.290 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest.verify_PropertyListPageExists(TC014_VerifyUpdatePropertyDetailsTest.java:69)oggger - Selected ward no. ..
+17:29:56.504 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest.verify_PropertyListPageExists(TC014_VerifyUpdatePropertyDetailsTest.java:72)oggger - Scrolled till search button..
+17:29:57.311 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest.verify_PropertyListPageExists(TC014_VerifyUpdatePropertyDetailsTest.java:75)oggger - clicked on search button..
+17:30:00.493 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest.verify_PropertyListPageExists(TC014_VerifyUpdatePropertyDetailsTest.java:83)oggger - Validating property list page..
+17:30:00.494 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest.verify_PropertyListPageExists(TC014_VerifyUpdatePropertyDetailsTest.java:93)oggger - *****Finished TC014_VerifyUpdatePropertyDetailsTest*****
+17:30:07.465 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest.verify_PropertyListPageExists(TC015_VerifyLastPaymentUpdateTest.java:20)oggger - *****Starting TC015_VerifyLastPaymentUpdateTest*****
+17:30:08.556 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest.verify_PropertyListPageExists(TC015_VerifyLastPaymentUpdateTest.java:27)oggger - Clicked on Official Login Button..
+17:30:09.524 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest.verify_PropertyListPageExists(TC015_VerifyLastPaymentUpdateTest.java:42)oggger - Entered Valid username..
+17:30:09.727 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest.verify_PropertyListPageExists(TC015_VerifyLastPaymentUpdateTest.java:45)oggger - Entered Valid Password..
+17:30:11.371 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest.verify_PropertyListPageExists(TC015_VerifyLastPaymentUpdateTest.java:48)oggger - Clicked on Login Button..
+17:30:14.747 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest.verify_PropertyListPageExists(TC015_VerifyLastPaymentUpdateTest.java:56)oggger - Clicked on UD Tax menu..
+17:30:17.531 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest.verify_PropertyListPageExists(TC015_VerifyLastPaymentUpdateTest.java:61)oggger - Clicked on last payment update submenu..
+17:30:20.719 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest.verify_PropertyListPageExists(TC015_VerifyLastPaymentUpdateTest.java:69)oggger - Selected ward no. ..
+17:30:20.824 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest.verify_PropertyListPageExists(TC015_VerifyLastPaymentUpdateTest.java:72)oggger - Scrolled till search button..
+17:30:21.558 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest.verify_PropertyListPageExists(TC015_VerifyLastPaymentUpdateTest.java:75)oggger - clicked on search button..
+17:30:24.706 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest.verify_PropertyListPageExists(TC015_VerifyLastPaymentUpdateTest.java:83)oggger - Validating property list page..
+17:30:24.707 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest.verify_PropertyListPageExists(TC015_VerifyLastPaymentUpdateTest.java:93)oggger - *****Finished TC015_VerifyLastPaymentUpdateTest*****
+17:30:32.293 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest.verify_PropertyListPageExists(TC016_VerifyUpdateOwnerDetailsTest.java:20)oggger - *****Starting TC016_VerifyUpdateOwnerDetailsTest*****
+17:30:33.289 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest.verify_PropertyListPageExists(TC016_VerifyUpdateOwnerDetailsTest.java:27)oggger - Clicked on Official Login Button..
+17:30:34.279 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest.verify_PropertyListPageExists(TC016_VerifyUpdateOwnerDetailsTest.java:42)oggger - Entered Valid username..
+17:30:34.470 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest.verify_PropertyListPageExists(TC016_VerifyUpdateOwnerDetailsTest.java:45)oggger - Entered Valid Password..
+17:30:36.177 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest.verify_PropertyListPageExists(TC016_VerifyUpdateOwnerDetailsTest.java:48)oggger - Clicked on Login Button..
+17:30:39.454 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest.verify_PropertyListPageExists(TC016_VerifyUpdateOwnerDetailsTest.java:56)oggger - Clicked on UD Tax menu..
+17:30:43.515 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest.verify_PropertyListPageExists(TC016_VerifyUpdateOwnerDetailsTest.java:61)oggger - Clicked on update owner details submenu..
+17:30:47.300 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest.verify_PropertyListPageExists(TC016_VerifyUpdateOwnerDetailsTest.java:69)oggger - Selected ward no. ..
+17:30:47.547 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest.verify_PropertyListPageExists(TC016_VerifyUpdateOwnerDetailsTest.java:72)oggger - Scrolled till search button..
+17:30:48.427 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest.verify_PropertyListPageExists(TC016_VerifyUpdateOwnerDetailsTest.java:75)oggger - clicked on search button..
+17:30:51.503 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest.verify_PropertyListPageExists(TC016_VerifyUpdateOwnerDetailsTest.java:83)oggger - Validating property list page..
+17:30:51.504 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest.verify_PropertyListPageExists(TC016_VerifyUpdateOwnerDetailsTest.java:93)oggger - *****Finished TC016_VerifyUpdateOwnerDetailsTest*****
+17:30:58.713 [main] INFO  testCases.TC017_VerifyWardUpdateTest.verify_PropertyListPageExists(TC017_VerifyWardUpdateTest.java:20)oggger - *****Starting TC017_VerifyWardUpdateTest*****
+17:30:59.756 [main] INFO  testCases.TC017_VerifyWardUpdateTest.verify_PropertyListPageExists(TC017_VerifyWardUpdateTest.java:27)oggger - Clicked on Official Login Button..
+17:31:00.739 [main] INFO  testCases.TC017_VerifyWardUpdateTest.verify_PropertyListPageExists(TC017_VerifyWardUpdateTest.java:42)oggger - Entered Valid username..
+17:31:00.924 [main] INFO  testCases.TC017_VerifyWardUpdateTest.verify_PropertyListPageExists(TC017_VerifyWardUpdateTest.java:45)oggger - Entered Valid Password..
+17:31:02.309 [main] INFO  testCases.TC017_VerifyWardUpdateTest.verify_PropertyListPageExists(TC017_VerifyWardUpdateTest.java:48)oggger - Clicked on Login Button..
+17:31:05.587 [main] INFO  testCases.TC017_VerifyWardUpdateTest.verify_PropertyListPageExists(TC017_VerifyWardUpdateTest.java:56)oggger - Clicked on UD Tax menu..
+17:31:08.818 [main] INFO  testCases.TC017_VerifyWardUpdateTest.verify_PropertyListPageExists(TC017_VerifyWardUpdateTest.java:61)oggger - Clicked on ward update submenu..
+17:31:11.891 [main] INFO  testCases.TC017_VerifyWardUpdateTest.verify_PropertyListPageExists(TC017_VerifyWardUpdateTest.java:69)oggger - Selected ward no. ..
+17:31:11.989 [main] INFO  testCases.TC017_VerifyWardUpdateTest.verify_PropertyListPageExists(TC017_VerifyWardUpdateTest.java:72)oggger - Scrolled till search button..
+17:31:14.263 [main] INFO  testCases.TC017_VerifyWardUpdateTest.verify_PropertyListPageExists(TC017_VerifyWardUpdateTest.java:75)oggger - clicked on search button..
+17:31:17.343 [main] INFO  testCases.TC017_VerifyWardUpdateTest.verify_PropertyListPageExists(TC017_VerifyWardUpdateTest.java:83)oggger - Validating property list page..
+17:31:17.344 [main] INFO  testCases.TC017_VerifyWardUpdateTest.verify_PropertyListPageExists(TC017_VerifyWardUpdateTest.java:93)oggger - *****Finished TC017_VerifyWardUpdateTest*****
+17:31:25.249 [main] INFO  testCases.TC018_VerifyAdjustmentTest.verify_PropertyListPageExists(TC018_VerifyAdjustmentTest.java:20)oggger - *****Starting TC018_VerifyAdjustmentTest*****
+17:31:25.859 [main] INFO  testCases.TC018_VerifyAdjustmentTest.verify_PropertyListPageExists(TC018_VerifyAdjustmentTest.java:27)oggger - Clicked on Official Login Button..
+17:31:26.802 [main] INFO  testCases.TC018_VerifyAdjustmentTest.verify_PropertyListPageExists(TC018_VerifyAdjustmentTest.java:42)oggger - Entered Valid username..
+17:31:27.002 [main] INFO  testCases.TC018_VerifyAdjustmentTest.verify_PropertyListPageExists(TC018_VerifyAdjustmentTest.java:45)oggger - Entered Valid Password..
+17:31:28.408 [main] INFO  testCases.TC018_VerifyAdjustmentTest.verify_PropertyListPageExists(TC018_VerifyAdjustmentTest.java:48)oggger - Clicked on Login Button..
+17:31:31.730 [main] INFO  testCases.TC018_VerifyAdjustmentTest.verify_PropertyListPageExists(TC018_VerifyAdjustmentTest.java:56)oggger - Clicked on UD Tax menu..
+17:31:34.499 [main] INFO  testCases.TC018_VerifyAdjustmentTest.verify_PropertyListPageExists(TC018_VerifyAdjustmentTest.java:61)oggger - Clicked on adjustment submenu..
+17:31:37.492 [main] INFO  testCases.TC018_VerifyAdjustmentTest.verify_PropertyListPageExists(TC018_VerifyAdjustmentTest.java:69)oggger - Selected ward no. ..
+17:31:37.686 [main] INFO  testCases.TC018_VerifyAdjustmentTest.verify_PropertyListPageExists(TC018_VerifyAdjustmentTest.java:72)oggger - Scrolled till search button..
+17:31:39.307 [main] INFO  testCases.TC018_VerifyAdjustmentTest.verify_PropertyListPageExists(TC018_VerifyAdjustmentTest.java:75)oggger - clicked on search button..
+17:31:42.461 [main] INFO  testCases.TC018_VerifyAdjustmentTest.verify_PropertyListPageExists(TC018_VerifyAdjustmentTest.java:83)oggger - Validating property list page..
+17:31:42.462 [main] INFO  testCases.TC018_VerifyAdjustmentTest.verify_PropertyListPageExists(TC018_VerifyAdjustmentTest.java:93)oggger - *****Finished TC018_VerifyAdjustmentTest*****
+17:31:50.071 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest.verify_PropertyListPageExists(TC019_VerifyHTaxLastPaymentUpdateTest.java:20)oggger - *****Starting TC019_VerifyHTaxLastPaymentUpdateTest*****
+17:31:50.556 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest.verify_PropertyListPageExists(TC019_VerifyHTaxLastPaymentUpdateTest.java:27)oggger - Clicked on Official Login Button..
+17:31:51.644 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest.verify_PropertyListPageExists(TC019_VerifyHTaxLastPaymentUpdateTest.java:42)oggger - Entered Valid username..
+17:31:51.821 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest.verify_PropertyListPageExists(TC019_VerifyHTaxLastPaymentUpdateTest.java:45)oggger - Entered Valid Password..
+17:31:52.061 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest.verify_PropertyListPageExists(TC019_VerifyHTaxLastPaymentUpdateTest.java:48)oggger - Clicked on Login Button..
+17:31:55.322 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest.verify_PropertyListPageExists(TC019_VerifyHTaxLastPaymentUpdateTest.java:56)oggger - Clicked on UD Tax menu..
+17:31:58.042 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest.verify_PropertyListPageExists(TC019_VerifyHTaxLastPaymentUpdateTest.java:61)oggger - Clicked on HTax last payment update submenu..
+17:32:01.004 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest.verify_PropertyListPageExists(TC019_VerifyHTaxLastPaymentUpdateTest.java:69)oggger - Selected ward no. ..
+17:32:01.148 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest.verify_PropertyListPageExists(TC019_VerifyHTaxLastPaymentUpdateTest.java:72)oggger - Scrolled till search button..
+17:32:02.389 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest.verify_PropertyListPageExists(TC019_VerifyHTaxLastPaymentUpdateTest.java:75)oggger - clicked on search button..
+17:32:05.500 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest.verify_PropertyListPageExists(TC019_VerifyHTaxLastPaymentUpdateTest.java:83)oggger - Validating property list page..
+17:32:05.501 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest.verify_PropertyListPageExists(TC019_VerifyHTaxLastPaymentUpdateTest.java:93)oggger - *****Finished TC019_VerifyHTaxLastPaymentUpdateTest*****
+17:32:16.101 [main] INFO  testCases.TC020_VerifyCounterReportTest.verify_CounterReportPageExists(TC020_VerifyCounterReportTest.java:20)oggger - *****Starting TC020_VerifyCounterReportTest*****
+17:32:16.732 [main] INFO  testCases.TC020_VerifyCounterReportTest.verify_CounterReportPageExists(TC020_VerifyCounterReportTest.java:27)oggger - Clicked on Official Login Button..
+17:32:17.833 [main] INFO  testCases.TC020_VerifyCounterReportTest.verify_CounterReportPageExists(TC020_VerifyCounterReportTest.java:42)oggger - Entered Valid username..
+17:32:18.018 [main] INFO  testCases.TC020_VerifyCounterReportTest.verify_CounterReportPageExists(TC020_VerifyCounterReportTest.java:45)oggger - Entered Valid Password..
+17:32:19.468 [main] INFO  testCases.TC020_VerifyCounterReportTest.verify_CounterReportPageExists(TC020_VerifyCounterReportTest.java:48)oggger - Clicked on Login Button..
+17:32:22.710 [main] INFO  testCases.TC020_VerifyCounterReportTest.verify_CounterReportPageExists(TC020_VerifyCounterReportTest.java:56)oggger - Clicked on UD Tax report menu..
+17:32:25.573 [main] INFO  testCases.TC020_VerifyCounterReportTest.verify_CounterReportPageExists(TC020_VerifyCounterReportTest.java:61)oggger - Clicked on counter report submenu..
+17:32:27.755 [main] INFO  testCases.TC020_VerifyCounterReportTest.verify_CounterReportPageExists(TC020_VerifyCounterReportTest.java:69)oggger - Validating counter report page..
+17:32:28.761 [main] INFO  testCases.TC020_VerifyCounterReportTest.verify_CounterReportPageExists(TC020_VerifyCounterReportTest.java:72)oggger - Clicked on search button..
+17:32:40.805 [main] INFO  testCases.TC020_VerifyCounterReportTest.verify_CounterReportPageExists(TC020_VerifyCounterReportTest.java:77)oggger - Validating counter report..
+17:32:40.806 [main] INFO  testCases.TC020_VerifyCounterReportTest.verify_CounterReportPageExists(TC020_VerifyCounterReportTest.java:89)oggger - *****Finished TC020_VerifyCounterReportTest*****
+17:32:48.400 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest.verify_TCCollectionSummaryPageExists(TC021_VerifyTCCollectionSummaryTest.java:19)oggger - *****Starting TC021_VerifyTCCollectionSummaryTest*****
+17:32:49.117 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest.verify_TCCollectionSummaryPageExists(TC021_VerifyTCCollectionSummaryTest.java:26)oggger - Clicked on Official Login Button..
+17:32:50.070 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest.verify_TCCollectionSummaryPageExists(TC021_VerifyTCCollectionSummaryTest.java:41)oggger - Entered Valid username..
+17:32:50.252 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest.verify_TCCollectionSummaryPageExists(TC021_VerifyTCCollectionSummaryTest.java:44)oggger - Entered Valid Password..
+17:32:51.684 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest.verify_TCCollectionSummaryPageExists(TC021_VerifyTCCollectionSummaryTest.java:47)oggger - Clicked on Login Button..
+17:32:54.965 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest.verify_TCCollectionSummaryPageExists(TC021_VerifyTCCollectionSummaryTest.java:55)oggger - Clicked on UD Tax report menu..
+17:32:58.109 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest.verify_TCCollectionSummaryPageExists(TC021_VerifyTCCollectionSummaryTest.java:60)oggger - Clicked on TC collection summary submenu..
+17:33:00.262 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest.verify_TCCollectionSummaryPageExists(TC021_VerifyTCCollectionSummaryTest.java:68)oggger - Validating TC collection summary page..
+17:33:01.302 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest.verify_TCCollectionSummaryPageExists(TC021_VerifyTCCollectionSummaryTest.java:71)oggger - Clicked on search button..
+17:33:14.386 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest.verify_TCCollectionSummaryPageExists(TC021_VerifyTCCollectionSummaryTest.java:76)oggger - Validating TC collection summary report..
+17:33:14.386 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest.verify_TCCollectionSummaryPageExists(TC021_VerifyTCCollectionSummaryTest.java:88)oggger - *****Finished TC021_VerifyTCCollectionSummaryTest*****
+17:33:21.414 [main] INFO  testCases.TC022_VerifyDCBReportTest.verify_DCBULBWisePageExists(TC022_VerifyDCBReportTest.java:18)oggger - *****Starting TC022_VerifyDCBReportTest*****
+17:33:22.368 [main] INFO  testCases.TC022_VerifyDCBReportTest.verify_DCBULBWisePageExists(TC022_VerifyDCBReportTest.java:25)oggger - Clicked on Official Login Button..
+17:33:23.283 [main] INFO  testCases.TC022_VerifyDCBReportTest.verify_DCBULBWisePageExists(TC022_VerifyDCBReportTest.java:40)oggger - Entered Valid username..
+17:33:23.480 [main] INFO  testCases.TC022_VerifyDCBReportTest.verify_DCBULBWisePageExists(TC022_VerifyDCBReportTest.java:43)oggger - Entered Valid Password..
+17:33:24.790 [main] INFO  testCases.TC022_VerifyDCBReportTest.verify_DCBULBWisePageExists(TC022_VerifyDCBReportTest.java:46)oggger - Clicked on Login Button..
+17:33:28.049 [main] INFO  testCases.TC022_VerifyDCBReportTest.verify_DCBULBWisePageExists(TC022_VerifyDCBReportTest.java:54)oggger - Clicked on UD Tax report menu..
+17:33:30.962 [main] INFO  testCases.TC022_VerifyDCBReportTest.verify_DCBULBWisePageExists(TC022_VerifyDCBReportTest.java:59)oggger - Clicked on DCB Report submenu..
+17:33:33.119 [main] INFO  testCases.TC022_VerifyDCBReportTest.verify_DCBULBWisePageExists(TC022_VerifyDCBReportTest.java:67)oggger - Validating DCB ULB Wise page..
+17:33:33.120 [main] INFO  testCases.TC022_VerifyDCBReportTest.verify_DCBULBWisePageExists(TC022_VerifyDCBReportTest.java:77)oggger - *****Finished TC022_VerifyDCBReportTest*****
+17:33:40.238 [main] INFO  testCases.TC023_VerifySAFReportTest.verify_SAFReportPageExists(TC023_VerifySAFReportTest.java:20)oggger - *****Starting TC023_VerifySAFReportTest*****
+17:33:41.292 [main] INFO  testCases.TC023_VerifySAFReportTest.verify_SAFReportPageExists(TC023_VerifySAFReportTest.java:27)oggger - Clicked on Official Login Button..
+17:33:42.344 [main] INFO  testCases.TC023_VerifySAFReportTest.verify_SAFReportPageExists(TC023_VerifySAFReportTest.java:42)oggger - Entered Valid username..
+17:33:42.534 [main] INFO  testCases.TC023_VerifySAFReportTest.verify_SAFReportPageExists(TC023_VerifySAFReportTest.java:45)oggger - Entered Valid Password..
+17:33:43.818 [main] INFO  testCases.TC023_VerifySAFReportTest.verify_SAFReportPageExists(TC023_VerifySAFReportTest.java:48)oggger - Clicked on Login Button..
+17:33:47.052 [main] INFO  testCases.TC023_VerifySAFReportTest.verify_SAFReportPageExists(TC023_VerifySAFReportTest.java:56)oggger - Clicked on UD Tax report menu..
+17:33:49.837 [main] INFO  testCases.TC023_VerifySAFReportTest.verify_SAFReportPageExists(TC023_VerifySAFReportTest.java:61)oggger - Clicked on SAF Report submenu..
+17:33:52.040 [main] INFO  testCases.TC023_VerifySAFReportTest.verify_SAFReportPageExists(TC023_VerifySAFReportTest.java:69)oggger - Validating SAF report page..
+17:33:52.041 [main] INFO  testCases.TC023_VerifySAFReportTest.verify_SAFReportPageExists(TC023_VerifySAFReportTest.java:79)oggger - *****Finished TC023_VerifySAFReportTest*****
+17:34:00.748 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest.verify_WardWiseCollectionReportPageExists(TC024_VerifyZoneAndWardWiseCollectionReportTest.java:19)oggger - *****Starting TC024_VerifyZoneAndWardWiseCollectionTest*****
+17:34:01.293 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest.verify_WardWiseCollectionReportPageExists(TC024_VerifyZoneAndWardWiseCollectionReportTest.java:26)oggger - Clicked on Official Login Button..
+17:34:02.461 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest.verify_WardWiseCollectionReportPageExists(TC024_VerifyZoneAndWardWiseCollectionReportTest.java:41)oggger - Entered Valid username..
+17:34:02.705 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest.verify_WardWiseCollectionReportPageExists(TC024_VerifyZoneAndWardWiseCollectionReportTest.java:44)oggger - Entered Valid Password..
+17:34:04.090 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest.verify_WardWiseCollectionReportPageExists(TC024_VerifyZoneAndWardWiseCollectionReportTest.java:47)oggger - Clicked on Login Button..
+17:34:07.351 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest.verify_WardWiseCollectionReportPageExists(TC024_VerifyZoneAndWardWiseCollectionReportTest.java:55)oggger - Clicked on UD Tax report menu..
+17:34:10.106 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest.verify_WardWiseCollectionReportPageExists(TC024_VerifyZoneAndWardWiseCollectionReportTest.java:60)oggger - Clicked on zone and ward wise collection report submenu..
+17:34:12.274 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest.verify_WardWiseCollectionReportPageExists(TC024_VerifyZoneAndWardWiseCollectionReportTest.java:68)oggger - Validating ward wise collection report page..
+17:34:13.266 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest.verify_WardWiseCollectionReportPageExists(TC024_VerifyZoneAndWardWiseCollectionReportTest.java:71)oggger - Clicked on search button..
+17:34:26.336 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest.verify_WardWiseCollectionReportPageExists(TC024_VerifyZoneAndWardWiseCollectionReportTest.java:76)oggger - Validating ward wise collection report..
+17:34:26.337 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest.verify_WardWiseCollectionReportPageExists(TC024_VerifyZoneAndWardWiseCollectionReportTest.java:88)oggger - *****Finished TC024_VerifyZoneAndWardWiseCollectionTest*****
+17:34:33.359 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest.verify_PaymentModeWiseCollectionPageExists(TC025_VerifyPaymentModeWiseCollectionTest.java:19)oggger - *****Starting TC025_VerifyPaymentModeWiseCollectionTest*****
+17:34:34.337 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest.verify_PaymentModeWiseCollectionPageExists(TC025_VerifyPaymentModeWiseCollectionTest.java:26)oggger - Clicked on Official Login Button..
+17:34:35.445 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest.verify_PaymentModeWiseCollectionPageExists(TC025_VerifyPaymentModeWiseCollectionTest.java:41)oggger - Entered Valid username..
+17:34:35.641 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest.verify_PaymentModeWiseCollectionPageExists(TC025_VerifyPaymentModeWiseCollectionTest.java:44)oggger - Entered Valid Password..
+17:34:37.000 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest.verify_PaymentModeWiseCollectionPageExists(TC025_VerifyPaymentModeWiseCollectionTest.java:47)oggger - Clicked on Login Button..
+17:34:40.236 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest.verify_PaymentModeWiseCollectionPageExists(TC025_VerifyPaymentModeWiseCollectionTest.java:55)oggger - Clicked on UD Tax report menu..
+17:34:42.966 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest.verify_PaymentModeWiseCollectionPageExists(TC025_VerifyPaymentModeWiseCollectionTest.java:60)oggger - Clicked on payment mode wise collection submenu..
+17:34:45.232 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest.verify_PaymentModeWiseCollectionPageExists(TC025_VerifyPaymentModeWiseCollectionTest.java:67)oggger - Validating payment mode wise coll page..
+17:34:46.305 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest.verify_PaymentModeWiseCollectionPageExists(TC025_VerifyPaymentModeWiseCollectionTest.java:70)oggger - Clicked on search button..
+17:34:59.347 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest.verify_PaymentModeWiseCollectionPageExists(TC025_VerifyPaymentModeWiseCollectionTest.java:75)oggger - Validating payment mode wise coll report..
+17:34:59.348 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest.verify_PaymentModeWiseCollectionPageExists(TC025_VerifyPaymentModeWiseCollectionTest.java:87)oggger - *****Finished TC025_VerifyPaymentModeWiseCollectionTest*****
+17:35:06.715 [main] INFO  testCases.TC026_VerifyULBReportTest.verify_AllModuleReportPageExists(TC026_VerifyULBReportTest.java:19)oggger - *****Starting TC026_VerifyULBReportTest*****
+17:35:07.432 [main] INFO  testCases.TC026_VerifyULBReportTest.verify_AllModuleReportPageExists(TC026_VerifyULBReportTest.java:26)oggger - Clicked on Official Login Button..
+17:35:08.463 [main] INFO  testCases.TC026_VerifyULBReportTest.verify_AllModuleReportPageExists(TC026_VerifyULBReportTest.java:41)oggger - Entered Valid username..
+17:35:08.648 [main] INFO  testCases.TC026_VerifyULBReportTest.verify_AllModuleReportPageExists(TC026_VerifyULBReportTest.java:44)oggger - Entered Valid Password..
+17:35:10.050 [main] INFO  testCases.TC026_VerifyULBReportTest.verify_AllModuleReportPageExists(TC026_VerifyULBReportTest.java:47)oggger - Clicked on Login Button..
+17:35:13.294 [main] INFO  testCases.TC026_VerifyULBReportTest.verify_AllModuleReportPageExists(TC026_VerifyULBReportTest.java:55)oggger - Clicked on UD Tax report menu..
+17:35:16.118 [main] INFO  testCases.TC026_VerifyULBReportTest.verify_AllModuleReportPageExists(TC026_VerifyULBReportTest.java:60)oggger - Clicked on ULB report submenu..
+17:35:18.420 [main] INFO  testCases.TC026_VerifyULBReportTest.verify_AllModuleReportPageExists(TC026_VerifyULBReportTest.java:67)oggger - Validating all module report page..
+17:35:19.472 [main] INFO  testCases.TC026_VerifyULBReportTest.verify_AllModuleReportPageExists(TC026_VerifyULBReportTest.java:70)oggger - Clicked on search button..
+17:35:19.475 [main] INFO  testCases.TC026_VerifyULBReportTest.verify_AllModuleReportPageExists(TC026_VerifyULBReportTest.java:80)oggger - *****Finished TC026_VerifyULBReportTest*****
+17:35:27.066 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest.verify_TransactionDeactivateReportPageExists(TC027_VerifyTransactionDeactivateReportTest.java:18)oggger - *****Starting TC027_VerifyTransactionDeactivateReportTest*****
+17:35:27.688 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest.verify_TransactionDeactivateReportPageExists(TC027_VerifyTransactionDeactivateReportTest.java:25)oggger - Clicked on Official Login Button..
+17:35:28.629 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest.verify_TransactionDeactivateReportPageExists(TC027_VerifyTransactionDeactivateReportTest.java:40)oggger - Entered Valid username..
+17:35:28.905 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest.verify_TransactionDeactivateReportPageExists(TC027_VerifyTransactionDeactivateReportTest.java:43)oggger - Entered Valid Password..
+17:35:30.257 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest.verify_TransactionDeactivateReportPageExists(TC027_VerifyTransactionDeactivateReportTest.java:46)oggger - Clicked on Login Button..
+17:35:33.505 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest.verify_TransactionDeactivateReportPageExists(TC027_VerifyTransactionDeactivateReportTest.java:54)oggger - Clicked on UD Tax report menu..
+17:35:36.244 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest.verify_TransactionDeactivateReportPageExists(TC027_VerifyTransactionDeactivateReportTest.java:59)oggger - Clicked on transaction deactivate report submenu..
+17:35:38.454 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest.verify_TransactionDeactivateReportPageExists(TC027_VerifyTransactionDeactivateReportTest.java:66)oggger - Validating transaction deactivate report page..
+17:35:38.818 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest.verify_TransactionDeactivateReportPageExists(TC027_VerifyTransactionDeactivateReportTest.java:69)oggger - Clicked on search button..
+17:35:51.909 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest.verify_TransactionDeactivateReportPageExists(TC027_VerifyTransactionDeactivateReportTest.java:74)oggger - Validating transaction deactivate report..
+17:35:51.910 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest.verify_TransactionDeactivateReportPageExists(TC027_VerifyTransactionDeactivateReportTest.java:86)oggger - *****Finished TC027_VerifyTransactionDeactivateReportTest*****
+17:35:59.145 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest.verify_AllModuleOperatorWiseCollectionPageExists(TC028_VerifyAllModuleTCSummaryTest.java:19)oggger - *****Starting TC028_VerifyAllModuleTCSummaryTest*****
+17:35:59.783 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest.verify_AllModuleOperatorWiseCollectionPageExists(TC028_VerifyAllModuleTCSummaryTest.java:26)oggger - Clicked on Official Login Button..
+17:36:00.960 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest.verify_AllModuleOperatorWiseCollectionPageExists(TC028_VerifyAllModuleTCSummaryTest.java:41)oggger - Entered Valid username..
+17:36:01.208 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest.verify_AllModuleOperatorWiseCollectionPageExists(TC028_VerifyAllModuleTCSummaryTest.java:44)oggger - Entered Valid Password..
+17:36:02.638 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest.verify_AllModuleOperatorWiseCollectionPageExists(TC028_VerifyAllModuleTCSummaryTest.java:47)oggger - Clicked on Login Button..
+17:36:05.897 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest.verify_AllModuleOperatorWiseCollectionPageExists(TC028_VerifyAllModuleTCSummaryTest.java:55)oggger - Clicked on UD Tax report menu..
+17:36:08.688 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest.verify_AllModuleOperatorWiseCollectionPageExists(TC028_VerifyAllModuleTCSummaryTest.java:60)oggger - Clicked on all module TC summary submenu..
+17:36:10.871 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest.verify_AllModuleOperatorWiseCollectionPageExists(TC028_VerifyAllModuleTCSummaryTest.java:67)oggger - Validating all module operator wise collection page..
+17:36:11.988 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest.verify_AllModuleOperatorWiseCollectionPageExists(TC028_VerifyAllModuleTCSummaryTest.java:70)oggger - Clicked on search button..
+17:36:25.059 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest.verify_AllModuleOperatorWiseCollectionPageExists(TC028_VerifyAllModuleTCSummaryTest.java:75)oggger - Validating all module operator wise collection report..
+17:36:25.059 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest.verify_AllModuleOperatorWiseCollectionPageExists(TC028_VerifyAllModuleTCSummaryTest.java:87)oggger - *****Finished TC028_VerifyAllModuleTCSummaryTest*****
+17:36:32.664 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest.verify_PrintAllPaymentReceiptPageExists(TC029_VerifyPrintAllPaymentReceiptTest.java:18)oggger - *****Starting TC029_VerifyPrintAllPaymentReceiptTest*****
+17:36:33.993 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest.verify_PrintAllPaymentReceiptPageExists(TC029_VerifyPrintAllPaymentReceiptTest.java:25)oggger - Clicked on Official Login Button..
+17:36:35.078 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest.verify_PrintAllPaymentReceiptPageExists(TC029_VerifyPrintAllPaymentReceiptTest.java:40)oggger - Entered Valid username..
+17:36:35.263 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest.verify_PrintAllPaymentReceiptPageExists(TC029_VerifyPrintAllPaymentReceiptTest.java:43)oggger - Entered Valid Password..
+17:36:36.793 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest.verify_PrintAllPaymentReceiptPageExists(TC029_VerifyPrintAllPaymentReceiptTest.java:46)oggger - Clicked on Login Button..
+17:36:40.081 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest.verify_PrintAllPaymentReceiptPageExists(TC029_VerifyPrintAllPaymentReceiptTest.java:54)oggger - Clicked on UD Tax report menu..
+17:36:43.161 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest.verify_PrintAllPaymentReceiptPageExists(TC029_VerifyPrintAllPaymentReceiptTest.java:59)oggger - Clicked on print all payment receipt submenu..
+17:36:45.327 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest.verify_PrintAllPaymentReceiptPageExists(TC029_VerifyPrintAllPaymentReceiptTest.java:66)oggger - Validating print all payment receipt page..
+17:36:46.480 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest.verify_PrintAllPaymentReceiptPageExists(TC029_VerifyPrintAllPaymentReceiptTest.java:69)oggger - Clicked on search button..
+17:36:49.482 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest.verify_PrintAllPaymentReceiptPageExists(TC029_VerifyPrintAllPaymentReceiptTest.java:81)oggger - *****Finished TC029_VerifyPrintAllPaymentReceiptTest*****
+17:36:56.938 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest.verify_DCBReportPageExists(TC030_VerifyPropertyWiseDCBTest.java:19)oggger - *****Starting TC030_VerifyPropertyWiseDCBTest*****
+17:36:57.537 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest.verify_DCBReportPageExists(TC030_VerifyPropertyWiseDCBTest.java:26)oggger - Clicked on Official Login Button..
+17:36:58.503 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest.verify_DCBReportPageExists(TC030_VerifyPropertyWiseDCBTest.java:41)oggger - Entered Valid username..
+17:36:58.681 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest.verify_DCBReportPageExists(TC030_VerifyPropertyWiseDCBTest.java:44)oggger - Entered Valid Password..
+17:36:59.963 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest.verify_DCBReportPageExists(TC030_VerifyPropertyWiseDCBTest.java:47)oggger - Clicked on Login Button..
+17:37:03.214 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest.verify_DCBReportPageExists(TC030_VerifyPropertyWiseDCBTest.java:55)oggger - Clicked on UD Tax report menu..
+17:37:05.306 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest.verify_DCBReportPageExists(TC030_VerifyPropertyWiseDCBTest.java:60)oggger - Scrolled till property wise DCB submenu..
+17:37:10.542 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest.verify_DCBReportPageExists(TC030_VerifyPropertyWiseDCBTest.java:65)oggger - Clicked on property wise DCB submenu..
+17:37:12.574 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest.verify_DCBReportPageExists(TC030_VerifyPropertyWiseDCBTest.java:70)oggger - Scrolled till upper most of web page..
+17:37:14.667 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest.verify_DCBReportPageExists(TC030_VerifyPropertyWiseDCBTest.java:77)oggger - Validating DCB report page..
+17:37:15.637 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest.verify_DCBReportPageExists(TC030_VerifyPropertyWiseDCBTest.java:80)oggger - Clicked on search button..
+17:37:18.645 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest.verify_DCBReportPageExists(TC030_VerifyPropertyWiseDCBTest.java:92)oggger - *****Finished TC030_VerifyPropertyWiseDCBTest*****
+17:37:25.809 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists(TC031_VerifyPrintAllDemandReceiptTest.java:20)oggger - *****Starting TC031_VerifyPrintAllDemandReceiptTest*****
+17:37:26.579 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists(TC031_VerifyPrintAllDemandReceiptTest.java:27)oggger - Clicked on Official Login Button..
+17:37:27.706 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists(TC031_VerifyPrintAllDemandReceiptTest.java:42)oggger - Entered Valid username..
+17:37:27.899 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists(TC031_VerifyPrintAllDemandReceiptTest.java:45)oggger - Entered Valid Password..
+17:37:29.240 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists(TC031_VerifyPrintAllDemandReceiptTest.java:48)oggger - Clicked on Login Button..
+17:37:32.485 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists(TC031_VerifyPrintAllDemandReceiptTest.java:56)oggger - Clicked on UD Tax report menu..
+17:37:34.561 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists(TC031_VerifyPrintAllDemandReceiptTest.java:61)oggger - Scrolled till print all demand receipt submenu..
+17:37:38.825 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists(TC031_VerifyPrintAllDemandReceiptTest.java:66)oggger - Clicked on print all demand receipt submenu..
+17:37:40.960 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists(TC031_VerifyPrintAllDemandReceiptTest.java:71)oggger - Scrolled till upper most of web page..
+17:37:43.121 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists(TC031_VerifyPrintAllDemandReceiptTest.java:78)oggger - Validating print all deman receipt page..
+17:37:43.849 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists(TC031_VerifyPrintAllDemandReceiptTest.java:81)oggger - Selected ward no. ..
+17:37:44.058 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists(TC031_VerifyPrintAllDemandReceiptTest.java:84)oggger - Entered amount from..
+17:37:44.248 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists(TC031_VerifyPrintAllDemandReceiptTest.java:87)oggger - Entered amount upto..
+17:37:44.733 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists(TC031_VerifyPrintAllDemandReceiptTest.java:90)oggger - Clicked on search button..
+17:37:49.737 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists(TC031_VerifyPrintAllDemandReceiptTest.java:102)oggger - *****Finished TC031_VerifyPrintAllDemandReceiptTest*****
+17:37:56.924 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest.verify_ReassessmentDiffReportPageExists(TC032_VerifyReassessmentDiffTest.java:19)oggger - *****Starting TC032_VerifyReassessmentDiffTest*****
+17:37:57.604 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest.verify_ReassessmentDiffReportPageExists(TC032_VerifyReassessmentDiffTest.java:26)oggger - Clicked on Official Login Button..
+17:37:58.928 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest.verify_ReassessmentDiffReportPageExists(TC032_VerifyReassessmentDiffTest.java:41)oggger - Entered Valid username..
+17:37:59.107 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest.verify_ReassessmentDiffReportPageExists(TC032_VerifyReassessmentDiffTest.java:44)oggger - Entered Valid Password..
+17:38:00.446 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest.verify_ReassessmentDiffReportPageExists(TC032_VerifyReassessmentDiffTest.java:47)oggger - Clicked on Login Button..
+17:38:03.822 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest.verify_ReassessmentDiffReportPageExists(TC032_VerifyReassessmentDiffTest.java:55)oggger - Clicked on UD Tax report menu..
+17:38:05.922 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest.verify_ReassessmentDiffReportPageExists(TC032_VerifyReassessmentDiffTest.java:60)oggger - Scrolled till reassessment diff submenu..
+17:38:11.743 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest.verify_ReassessmentDiffReportPageExists(TC032_VerifyReassessmentDiffTest.java:65)oggger - Clicked on reassessment diff submenu..
+17:38:13.782 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest.verify_ReassessmentDiffReportPageExists(TC032_VerifyReassessmentDiffTest.java:70)oggger - Scrolled till upper most of web page..
+17:38:15.883 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest.verify_ReassessmentDiffReportPageExists(TC032_VerifyReassessmentDiffTest.java:77)oggger - Validating reassessment diff. report page..
+17:38:16.309 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest.verify_ReassessmentDiffReportPageExists(TC032_VerifyReassessmentDiffTest.java:80)oggger - Clicked on search button..
+17:38:19.320 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest.verify_ReassessmentDiffReportPageExists(TC032_VerifyReassessmentDiffTest.java:92)oggger - *****Finished TC032_VerifyReassessmentDiffTest*****
+17:38:26.790 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest.verify_ChequeBouncedCollectionReportPageExists(TC033_VerifyChequeBouncedCollectionReportTest.java:19)oggger - *****Starting TC033_VerifyChequeBouncedCollectionReportTest*****
+17:38:27.416 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest.verify_ChequeBouncedCollectionReportPageExists(TC033_VerifyChequeBouncedCollectionReportTest.java:26)oggger - Clicked on Official Login Button..
+17:38:28.451 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest.verify_ChequeBouncedCollectionReportPageExists(TC033_VerifyChequeBouncedCollectionReportTest.java:41)oggger - Entered Valid username..
+17:38:28.636 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest.verify_ChequeBouncedCollectionReportPageExists(TC033_VerifyChequeBouncedCollectionReportTest.java:44)oggger - Entered Valid Password..
+17:38:30.012 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest.verify_ChequeBouncedCollectionReportPageExists(TC033_VerifyChequeBouncedCollectionReportTest.java:47)oggger - Clicked on Login Button..
+17:38:33.262 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest.verify_ChequeBouncedCollectionReportPageExists(TC033_VerifyChequeBouncedCollectionReportTest.java:55)oggger - Clicked on UD Tax report menu..
+17:38:35.364 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest.verify_ChequeBouncedCollectionReportPageExists(TC033_VerifyChequeBouncedCollectionReportTest.java:60)oggger - Scrolled till cheque bounced collection report submenu..
+17:38:40.925 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest.verify_ChequeBouncedCollectionReportPageExists(TC033_VerifyChequeBouncedCollectionReportTest.java:65)oggger - Clicked on cheque bounced collection report submenu..
+17:38:42.963 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest.verify_ChequeBouncedCollectionReportPageExists(TC033_VerifyChequeBouncedCollectionReportTest.java:70)oggger - Scrolled till upper most of web page..
+17:38:45.086 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest.verify_ChequeBouncedCollectionReportPageExists(TC033_VerifyChequeBouncedCollectionReportTest.java:77)oggger - Validating cheque bounced collection report page..
+17:38:45.594 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest.verify_ChequeBouncedCollectionReportPageExists(TC033_VerifyChequeBouncedCollectionReportTest.java:80)oggger - Clicked on search button..
+17:38:48.595 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest.verify_ChequeBouncedCollectionReportPageExists(TC033_VerifyChequeBouncedCollectionReportTest.java:92)oggger - *****Finished TC033_VerifyChequeBouncedCollectionReportTest*****
+17:38:56.390 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest.verify_TaxCollectionReportPageExists(TC034_VerifyTaxCollectionReportTest.java:20)oggger - *****Starting TC034_VerifyTaxCollectionReportTest*****
+17:38:57.022 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest.verify_TaxCollectionReportPageExists(TC034_VerifyTaxCollectionReportTest.java:27)oggger - Clicked on Official Login Button..
+17:38:57.944 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest.verify_TaxCollectionReportPageExists(TC034_VerifyTaxCollectionReportTest.java:42)oggger - Entered Valid username..
+17:38:58.140 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest.verify_TaxCollectionReportPageExists(TC034_VerifyTaxCollectionReportTest.java:45)oggger - Entered Valid Password..
+17:38:59.473 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest.verify_TaxCollectionReportPageExists(TC034_VerifyTaxCollectionReportTest.java:48)oggger - Clicked on Login Button..
+17:39:02.706 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest.verify_TaxCollectionReportPageExists(TC034_VerifyTaxCollectionReportTest.java:56)oggger - Clicked on UD Tax report menu..
+17:39:04.804 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest.verify_TaxCollectionReportPageExists(TC034_VerifyTaxCollectionReportTest.java:61)oggger - Scrolled till tax collection report submenu..
+17:39:09.788 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest.verify_TaxCollectionReportPageExists(TC034_VerifyTaxCollectionReportTest.java:66)oggger - Clicked on tax collection report submenu..
+17:39:11.921 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest.verify_TaxCollectionReportPageExists(TC034_VerifyTaxCollectionReportTest.java:71)oggger - Scrolled till upper most of web page..
+17:39:14.029 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest.verify_TaxCollectionReportPageExists(TC034_VerifyTaxCollectionReportTest.java:78)oggger - Validating tax collection report page..
+17:39:14.029 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest.verify_TaxCollectionReportPageExists(TC034_VerifyTaxCollectionReportTest.java:88)oggger - *****Finished TC034_VerifyTaxCollectionReportTest*****
+17:39:53.681 [main] INFO  testCases.TC035_VerifyApptiListTest.verify_ApptiFormListPageExists(TC035_VerifyApptiListTest.java:19)oggger - *****Starting TC035_VerifyApptiListTest*****
+17:39:54.229 [main] INFO  testCases.TC035_VerifyApptiListTest.verify_ApptiFormListPageExists(TC035_VerifyApptiListTest.java:26)oggger - Clicked on Official Login Button..
+17:39:55.383 [main] INFO  testCases.TC035_VerifyApptiListTest.verify_ApptiFormListPageExists(TC035_VerifyApptiListTest.java:41)oggger - Entered Valid username..
+17:39:55.633 [main] INFO  testCases.TC035_VerifyApptiListTest.verify_ApptiFormListPageExists(TC035_VerifyApptiListTest.java:44)oggger - Entered Valid Password..
+17:39:57.130 [main] INFO  testCases.TC035_VerifyApptiListTest.verify_ApptiFormListPageExists(TC035_VerifyApptiListTest.java:47)oggger - Clicked on Login Button..
+17:40:00.383 [main] INFO  testCases.TC035_VerifyApptiListTest.verify_ApptiFormListPageExists(TC035_VerifyApptiListTest.java:55)oggger - Clicked on UD Tax report menu..
+17:40:02.485 [main] INFO  testCases.TC035_VerifyApptiListTest.verify_ApptiFormListPageExists(TC035_VerifyApptiListTest.java:60)oggger - Scrolled till appti list submenu..
+17:40:06.623 [main] INFO  testCases.TC035_VerifyApptiListTest.verify_ApptiFormListPageExists(TC035_VerifyApptiListTest.java:65)oggger - Clicked on appti list submenu..
+17:40:08.689 [main] INFO  testCases.TC035_VerifyApptiListTest.verify_ApptiFormListPageExists(TC035_VerifyApptiListTest.java:70)oggger - Scrolled till upper most of web page..
+17:40:10.817 [main] INFO  testCases.TC035_VerifyApptiListTest.verify_ApptiFormListPageExists(TC035_VerifyApptiListTest.java:77)oggger - Validating appti from list page..
+17:40:10.818 [main] INFO  testCases.TC035_VerifyApptiListTest.verify_ApptiFormListPageExists(TC035_VerifyApptiListTest.java:87)oggger - *****Finished TC035_VerifyApptiListTest*****
+17:40:18.178 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest.verify_AppttiPendingReportPageExists(TC036_VerifyAppttiPendingReportTest.java:19)oggger - *****Starting TC036_VerifyAppttiPendingReportTest*****
+17:40:18.892 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest.verify_AppttiPendingReportPageExists(TC036_VerifyAppttiPendingReportTest.java:26)oggger - Clicked on Official Login Button..
+17:40:19.881 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest.verify_AppttiPendingReportPageExists(TC036_VerifyAppttiPendingReportTest.java:41)oggger - Entered Valid username..
+17:40:20.069 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest.verify_AppttiPendingReportPageExists(TC036_VerifyAppttiPendingReportTest.java:44)oggger - Entered Valid Password..
+17:40:21.560 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest.verify_AppttiPendingReportPageExists(TC036_VerifyAppttiPendingReportTest.java:47)oggger - Clicked on Login Button..
+17:40:24.865 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest.verify_AppttiPendingReportPageExists(TC036_VerifyAppttiPendingReportTest.java:55)oggger - Clicked on UD Tax report menu..
+17:40:26.995 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest.verify_AppttiPendingReportPageExists(TC036_VerifyAppttiPendingReportTest.java:60)oggger - Scrolled till apptti pending report submenu..
+17:40:32.202 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest.verify_AppttiPendingReportPageExists(TC036_VerifyAppttiPendingReportTest.java:65)oggger - Clicked on apptti pending report submenu..
+17:40:34.222 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest.verify_AppttiPendingReportPageExists(TC036_VerifyAppttiPendingReportTest.java:70)oggger - Scrolled till upper most of web page..
+17:40:36.330 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest.verify_AppttiPendingReportPageExists(TC036_VerifyAppttiPendingReportTest.java:78)oggger - Validating apptti pending report page..
+17:40:36.742 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest.verify_AppttiPendingReportPageExists(TC036_VerifyAppttiPendingReportTest.java:81)oggger - Clicked on search button..
+17:40:48.779 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest.verify_AppttiPendingReportPageExists(TC036_VerifyAppttiPendingReportTest.java:86)oggger - Validating apptti pending report..
+17:40:48.779 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest.verify_AppttiPendingReportPageExists(TC036_VerifyAppttiPendingReportTest.java:98)oggger - *****Finished TC036_VerifyAppttiPendingReportTest*****
+17:40:56.277 [main] INFO  testCases.TC037_VerifyApptiRejectListTest.verify_ApptiRejectListPageExists(TC037_VerifyApptiRejectListTest.java:20)oggger - *****Starting TC037_VerifyApptiRejectListTest*****
+17:40:56.972 [main] INFO  testCases.TC037_VerifyApptiRejectListTest.verify_ApptiRejectListPageExists(TC037_VerifyApptiRejectListTest.java:27)oggger - Clicked on Official Login Button..
+17:40:57.890 [main] INFO  testCases.TC037_VerifyApptiRejectListTest.verify_ApptiRejectListPageExists(TC037_VerifyApptiRejectListTest.java:42)oggger - Entered Valid username..
+17:40:58.076 [main] INFO  testCases.TC037_VerifyApptiRejectListTest.verify_ApptiRejectListPageExists(TC037_VerifyApptiRejectListTest.java:45)oggger - Entered Valid Password..
+17:40:59.424 [main] INFO  testCases.TC037_VerifyApptiRejectListTest.verify_ApptiRejectListPageExists(TC037_VerifyApptiRejectListTest.java:48)oggger - Clicked on Login Button..
+17:41:02.703 [main] INFO  testCases.TC037_VerifyApptiRejectListTest.verify_ApptiRejectListPageExists(TC037_VerifyApptiRejectListTest.java:56)oggger - Clicked on UD Tax report menu..
+17:41:04.818 [main] INFO  testCases.TC037_VerifyApptiRejectListTest.verify_ApptiRejectListPageExists(TC037_VerifyApptiRejectListTest.java:61)oggger - Scrolled till appti reject list submenu..
+17:41:09.484 [main] INFO  testCases.TC037_VerifyApptiRejectListTest.verify_ApptiRejectListPageExists(TC037_VerifyApptiRejectListTest.java:66)oggger - Clicked on appti reject list submenu..
+17:41:11.524 [main] INFO  testCases.TC037_VerifyApptiRejectListTest.verify_ApptiRejectListPageExists(TC037_VerifyApptiRejectListTest.java:71)oggger - Scrolled till upper most of web page..
+17:41:13.618 [main] INFO  testCases.TC037_VerifyApptiRejectListTest.verify_ApptiRejectListPageExists(TC037_VerifyApptiRejectListTest.java:78)oggger - Validating appti reject list page..
+17:41:14.015 [main] INFO  testCases.TC037_VerifyApptiRejectListTest.verify_ApptiRejectListPageExists(TC037_VerifyApptiRejectListTest.java:81)oggger - Clicked on search button..
+17:41:16.025 [main] INFO  testCases.TC037_VerifyApptiRejectListTest.verify_ApptiRejectListPageExists(TC037_VerifyApptiRejectListTest.java:93)oggger - *****Finished TC037_VerifyApptiRejectListTest*****
+17:41:23.381 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:20)oggger - *****Starting TC038_VerifyTCVisitReportTest*****
+17:41:24.087 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:27)oggger - Clicked on Official Login Button..
+17:41:25.229 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:42)oggger - Entered Valid username..
+17:41:25.428 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:45)oggger - Entered Valid Password..
+17:41:26.918 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:48)oggger - Clicked on Login Button..
+17:41:30.183 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:56)oggger - Clicked on UD Tax report menu..
+17:41:32.299 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:61)oggger - Scrolled till TC visit report submenu..
+17:41:37.810 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:66)oggger - Clicked on TC visit report submenu..
+17:41:39.848 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:71)oggger - Scrolled till upper most of web page..
+17:41:41.991 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:78)oggger - Validating TC visit report page..
+17:41:42.497 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:81)oggger - Clicked on search button..
+17:41:44.512 [main] INFO  testCases.TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists(TC038_VerifyTCVisitReportTest.java:93)oggger - *****Finished TC038_VerifyTCVisitReportTest*****
+17:41:51.790 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest.verify_TCVisitSummaryPageExists(TC039_VerifyTCVisitSummaryTest.java:19)oggger - *****Starting TC039_VerifyTCVisitSummaryTest*****
+17:41:52.477 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest.verify_TCVisitSummaryPageExists(TC039_VerifyTCVisitSummaryTest.java:26)oggger - Clicked on Official Login Button..
+17:41:53.424 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest.verify_TCVisitSummaryPageExists(TC039_VerifyTCVisitSummaryTest.java:41)oggger - Entered Valid username..
+17:41:53.674 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest.verify_TCVisitSummaryPageExists(TC039_VerifyTCVisitSummaryTest.java:44)oggger - Entered Valid Password..
+17:41:55.005 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest.verify_TCVisitSummaryPageExists(TC039_VerifyTCVisitSummaryTest.java:47)oggger - Clicked on Login Button..
+17:41:58.256 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest.verify_TCVisitSummaryPageExists(TC039_VerifyTCVisitSummaryTest.java:55)oggger - Clicked on UD Tax report menu..
+17:42:00.346 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest.verify_TCVisitSummaryPageExists(TC039_VerifyTCVisitSummaryTest.java:60)oggger - Scrolled till TC visit summary submenu..
+17:42:05.756 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest.verify_TCVisitSummaryPageExists(TC039_VerifyTCVisitSummaryTest.java:65)oggger - Clicked on TC visit summary submenu..
+17:42:07.785 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest.verify_TCVisitSummaryPageExists(TC039_VerifyTCVisitSummaryTest.java:70)oggger - Scrolled till upper most of web page..
+17:42:09.885 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest.verify_TCVisitSummaryPageExists(TC039_VerifyTCVisitSummaryTest.java:77)oggger - Validating TC visit summary page..
+17:42:10.375 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest.verify_TCVisitSummaryPageExists(TC039_VerifyTCVisitSummaryTest.java:80)oggger - Clicked on search button..
+17:42:12.376 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest.verify_TCVisitSummaryPageExists(TC039_VerifyTCVisitSummaryTest.java:92)oggger - *****Finished TC039_VerifyTCVisitSummaryTest*****
+17:42:19.710 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest.verify_PropertyWiseTCVisitPageExists(TC040_VerifyPropertyWiseTCVisitTest.java:19)oggger - *****Starting TC040_VerifyPropertyWiseTCVisitTest*****
+17:42:20.635 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest.verify_PropertyWiseTCVisitPageExists(TC040_VerifyPropertyWiseTCVisitTest.java:26)oggger - Clicked on Official Login Button..
+17:42:21.726 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest.verify_PropertyWiseTCVisitPageExists(TC040_VerifyPropertyWiseTCVisitTest.java:41)oggger - Entered Valid username..
+17:42:21.908 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest.verify_PropertyWiseTCVisitPageExists(TC040_VerifyPropertyWiseTCVisitTest.java:44)oggger - Entered Valid Password..
+17:42:23.247 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest.verify_PropertyWiseTCVisitPageExists(TC040_VerifyPropertyWiseTCVisitTest.java:47)oggger - Clicked on Login Button..
+17:42:26.496 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest.verify_PropertyWiseTCVisitPageExists(TC040_VerifyPropertyWiseTCVisitTest.java:55)oggger - Clicked on UD Tax report menu..
+17:42:28.594 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest.verify_PropertyWiseTCVisitPageExists(TC040_VerifyPropertyWiseTCVisitTest.java:60)oggger - Scrolled till property wise TC visit submenu..
+17:42:34.277 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest.verify_PropertyWiseTCVisitPageExists(TC040_VerifyPropertyWiseTCVisitTest.java:65)oggger - Clicked on property wise TC visit submenu..
+17:42:36.461 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest.verify_PropertyWiseTCVisitPageExists(TC040_VerifyPropertyWiseTCVisitTest.java:70)oggger - Scrolled till upper most of web page..
+17:42:38.585 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest.verify_PropertyWiseTCVisitPageExists(TC040_VerifyPropertyWiseTCVisitTest.java:77)oggger - Validating property wise TC visit page..
+17:42:39.061 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest.verify_PropertyWiseTCVisitPageExists(TC040_VerifyPropertyWiseTCVisitTest.java:80)oggger - Clicked on search button..
+17:42:52.157 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest.verify_PropertyWiseTCVisitPageExists(TC040_VerifyPropertyWiseTCVisitTest.java:85)oggger - Validating None to None report..
+17:42:52.157 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest.verify_PropertyWiseTCVisitPageExists(TC040_VerifyPropertyWiseTCVisitTest.java:97)oggger - *****Finished TC040_VerifyPropertyWiseTCVisitTest*****
+17:42:59.244 [main] INFO  testCases.TC041_VerifyTLVisitReportTest.verify_TLVisitReportPageExists(TC041_VerifyTLVisitReportTest.java:20)oggger - *****Starting TC041_VerifyTLVisitReportTest*****
+17:43:00.045 [main] INFO  testCases.TC041_VerifyTLVisitReportTest.verify_TLVisitReportPageExists(TC041_VerifyTLVisitReportTest.java:27)oggger - Clicked on Official Login Button..
+17:43:02.227 [main] INFO  testCases.TC041_VerifyTLVisitReportTest.verify_TLVisitReportPageExists(TC041_VerifyTLVisitReportTest.java:42)oggger - Entered Valid username..
+17:43:02.421 [main] INFO  testCases.TC041_VerifyTLVisitReportTest.verify_TLVisitReportPageExists(TC041_VerifyTLVisitReportTest.java:45)oggger - Entered Valid Password..
+17:43:03.963 [main] INFO  testCases.TC041_VerifyTLVisitReportTest.verify_TLVisitReportPageExists(TC041_VerifyTLVisitReportTest.java:48)oggger - Clicked on Login Button..
+17:43:07.243 [main] INFO  testCases.TC041_VerifyTLVisitReportTest.verify_TLVisitReportPageExists(TC041_VerifyTLVisitReportTest.java:56)oggger - Clicked on UD Tax report menu..
+17:43:09.408 [main] INFO  testCases.TC041_VerifyTLVisitReportTest.verify_TLVisitReportPageExists(TC041_VerifyTLVisitReportTest.java:61)oggger - Scrolled till TL visit report submenu..
+17:43:13.717 [main] INFO  testCases.TC041_VerifyTLVisitReportTest.verify_TLVisitReportPageExists(TC041_VerifyTLVisitReportTest.java:66)oggger - Clicked on TL visit report submenu..
+17:43:15.767 [main] INFO  testCases.TC041_VerifyTLVisitReportTest.verify_TLVisitReportPageExists(TC041_VerifyTLVisitReportTest.java:71)oggger - Scrolled till upper most of web page..
+17:43:17.873 [main] INFO  testCases.TC041_VerifyTLVisitReportTest.verify_TLVisitReportPageExists(TC041_VerifyTLVisitReportTest.java:78)oggger - Validating TL visit report page..
+17:43:18.329 [main] INFO  testCases.TC041_VerifyTLVisitReportTest.verify_TLVisitReportPageExists(TC041_VerifyTLVisitReportTest.java:81)oggger - Clicked on search button..
+17:43:20.345 [main] INFO  testCases.TC041_VerifyTLVisitReportTest.verify_TLVisitReportPageExists(TC041_VerifyTLVisitReportTest.java:93)oggger - *****Finished TC041_VerifyTLVisitReportTest*****
+17:43:28.108 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest.verify_AllUpdationReportPageExists(TC042_VerifyAllUpdationReportTest.java:20)oggger - *****Starting TC042_VerifyAllUpdationReportTest*****
+17:43:28.567 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest.verify_AllUpdationReportPageExists(TC042_VerifyAllUpdationReportTest.java:27)oggger - Clicked on Official Login Button..
+17:43:29.849 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest.verify_AllUpdationReportPageExists(TC042_VerifyAllUpdationReportTest.java:42)oggger - Entered Valid username..
+17:43:30.154 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest.verify_AllUpdationReportPageExists(TC042_VerifyAllUpdationReportTest.java:45)oggger - Entered Valid Password..
+17:43:30.874 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest.verify_AllUpdationReportPageExists(TC042_VerifyAllUpdationReportTest.java:48)oggger - Clicked on Login Button..
+17:43:34.124 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest.verify_AllUpdationReportPageExists(TC042_VerifyAllUpdationReportTest.java:56)oggger - Clicked on UD Tax report menu..
+17:43:36.220 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest.verify_AllUpdationReportPageExists(TC042_VerifyAllUpdationReportTest.java:61)oggger - Scrolled till all updation report submenu..
+17:43:41.876 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest.verify_AllUpdationReportPageExists(TC042_VerifyAllUpdationReportTest.java:66)oggger - Clicked on all updation report submenu..
+17:43:43.903 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest.verify_AllUpdationReportPageExists(TC042_VerifyAllUpdationReportTest.java:71)oggger - Scrolled till upper most of web page..
+17:43:46.110 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest.verify_AllUpdationReportPageExists(TC042_VerifyAllUpdationReportTest.java:78)oggger - Validating property update report page..
+17:43:47.304 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest.verify_AllUpdationReportPageExists(TC042_VerifyAllUpdationReportTest.java:81)oggger - Clicked on search button..
+17:44:00.352 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest.verify_AllUpdationReportPageExists(TC042_VerifyAllUpdationReportTest.java:86)oggger - Validating None to None report..
+17:44:00.353 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest.verify_AllUpdationReportPageExists(TC042_VerifyAllUpdationReportTest.java:98)oggger - *****Finished TC042_VerifyAllUpdationReportTest*****
+17:44:07.530 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:20)oggger - *****Starting TC043_VerifySurveyReportTest*****
+17:44:08.566 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:27)oggger - Clicked on Official Login Button..
+17:44:09.506 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:42)oggger - Entered Valid username..
+17:44:09.689 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:45)oggger - Entered Valid Password..
+17:44:11.014 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:48)oggger - Clicked on Login Button..
+17:44:14.259 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:56)oggger - Clicked on property survey menu..
+17:44:16.351 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:61)oggger - Scrolled till survey report submenu..
+17:44:21.823 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:66)oggger - Clicked on survey report submenu..
+17:44:23.893 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:71)oggger - Scrolled till upper most of web page..
+17:44:25.967 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:78)oggger - Validating survey report page..
+17:44:26.432 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:81)oggger - Clicked on search button..
+17:44:29.437 [main] INFO  testCases.TC043_VerifySurveyReportTest.verify_SurveyReportPageExists(TC043_VerifySurveyReportTest.java:93)oggger - *****Finished TC043_VerifySurveyReportTest*****
+17:44:36.858 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:20)oggger - *****Starting TC044_VerifySurveySummaryReportTest*****
+17:44:37.532 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:27)oggger - Clicked on Official Login Button..
+17:44:38.553 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:42)oggger - Entered Valid username..
+17:44:38.735 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:45)oggger - Entered Valid Password..
+17:44:40.045 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:48)oggger - Clicked on Login Button..
+17:44:43.298 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:56)oggger - Clicked on property survey menu..
+17:44:45.385 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:61)oggger - Scrolled till survey summary report submenu..
+17:44:50.608 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:66)oggger - Clicked on survey summary report submenu..
+17:44:52.703 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:71)oggger - Scrolled till upper most of web page..
+17:44:54.802 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:78)oggger - Validating survey summary report page..
+17:44:55.234 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:81)oggger - Clicked on search button..
+17:45:08.283 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:86)oggger - Validating None to None report..
+17:45:08.283 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists(TC044_VerifySurveySummaryReportTest.java:98)oggger - *****Finished TC044_VerifySurveySummaryReportTest*****

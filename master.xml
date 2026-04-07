@@ -58,8 +58,8 @@
       <class name="testCases.TC040_VerifyPropertyWiseTCVisitTest"/>
       <class name="testCases.TC041_VerifyTLVisitReportTest"/>
       <class name="testCases.TC042_VerifyAllUpdationReportTest"/>
-      
-      
+      <class name="testCases.TC043_VerifySurveyReportTest"/>
+      <class name="testCases.TC044_VerifySurveySummaryReportTest"/>
       
       
       
