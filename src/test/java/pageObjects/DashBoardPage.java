@@ -138,6 +138,24 @@ public class DashBoardPage extends BasePage {
 	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey Summary Report']")
 	WebElement subMenuSurveySummaryReport;
 	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey Team Summary']")
+	WebElement subMenuSurveyTeamSummary;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey Assessed List']")
+	WebElement subMenuSurveyAssessedList;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey Assessed Report']")
+	WebElement subMenuSurveyAssessedReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Wardwise Survey Report']")
+	WebElement subMenuWardWiseSurveyReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey Pending Report']")
+	WebElement subMenuSurveyPendingReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey Level Summary Report']")
+	WebElement subMenuSurveyLevelSummaryReport;
+	
 	JavascriptExecutor js;
 	
 	public boolean isDashBoardPageExists() {
@@ -391,5 +409,60 @@ public class DashBoardPage extends BasePage {
 	public void clickSurveySummaryReportSubMenu() {
 		subMenuSurveySummaryReport.click();
 	}
+	
+	public void scrollTillSurveyTeamSummarySubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuSurveyTeamSummary);
+	}
+	
+	public void clickSurveyTeamSummarySubMenu() {
+		subMenuSurveyTeamSummary.click();
+	}
+	
+	public void scrollTillSurveyAssessedListSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuSurveyAssessedList);
+	}
+	
+	public void clickSurveyAssessedListSubMenu() {
+		subMenuSurveyAssessedList.click();
+	}
+	
+	public void scrollTillSurveyAssessedReportSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuSurveyAssessedReport);
+	}
+	
+	public void clickSurveyAssessedReportSubMenu() {
+		subMenuSurveyAssessedReport.click();
+	}
+	
+	public void scrollTillWardWiseSurveyReportSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuWardWiseSurveyReport);
+	}
+	
+	public void clickWardWiseSurveyReportSubMenu() {
+		subMenuWardWiseSurveyReport.click();
+	}
+	
+	public void scrollTillSurveyPendingReportSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuSurveyPendingReport);
+	}
+	
+	public void clickSurveyPendingReportSubMenu() {
+		subMenuSurveyPendingReport.click();
+	}
+	
+	public void scrollTillSurveyLevelSummaryReportSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuSurveyLevelSummaryReport);
+	}
+	
+	public void clickSurveyLevelSummaryReportSubMenu() {
+		subMenuSurveyLevelSummaryReport.click();
+	}
+	
 	
 }

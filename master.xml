@@ -60,9 +60,12 @@
       <class name="testCases.TC042_VerifyAllUpdationReportTest"/>
       <class name="testCases.TC043_VerifySurveyReportTest"/>
       <class name="testCases.TC044_VerifySurveySummaryReportTest"/>
-      
-      
-      
+      <class name="testCases.TC045_VerifySurveyTeamSummaryTest"/>
+      <class name="testCases.TC046_VerifySurveyAssessedListTest"/>
+      <class name="testCases.TC047_VerifySurveyAssessedReportTest"/>
+      <class name="testCases.TC048_VerifyWardWiseSurveyReportTest"/>
+      <class name="testCases.TC049_VerifySurveyPendingReportTest"/>
+      <class name="testCases.TC050_VerifySurveyLevelSummaryReportTest"/>
       
     </classes>
   </test> <!-- Test -->
