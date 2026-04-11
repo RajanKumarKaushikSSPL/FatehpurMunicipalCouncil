@@ -84,8 +84,8 @@ public class TC009_HouseTaxEntryTest extends BaseClass {
 		    
 		    Thread.sleep(2000);
 		    
-		    htep.selectAreaName();
-		    logger.info("Selected area name ..");
+		    htep.setAreaName("test area");
+		    logger.info("Entered area name ..");
 		    
 		    htep.selectRoadTypeDropdown("Interior Road");
 		    logger.info("Selected road type..");

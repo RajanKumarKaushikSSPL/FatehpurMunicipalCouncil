@@ -8,13 +8,27 @@
     <parameter name="os" value="Windows"/>
     <parameter name="browser" value="Chrome"/>
     <classes>
-      <class name="testCases.TC043_VerifySurveyReportTest">
+      <class name="testCases.TC011_LegacyEntryTest">
         <methods>
-          <include name="verify_SurveyReportPageExists"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="verify_LegacyEntryPage"/>
+        </methods>
+      </class> <!-- testCases.TC011_LegacyEntryTest -->
+      <class name="testCases.TC022_VerifyDCBReportTest">
+        <methods>
+          <include name="verify_DCBULBWisePageExists"/>
           <include name="tearDown"/>
           <include name="setup"/>
         </methods>
-      </class> <!-- testCases.TC043_VerifySurveyReportTest -->
+      </class> <!-- testCases.TC022_VerifyDCBReportTest -->
+      <class name="testCases.TC009_HouseTaxEntryTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="verify_HouseTaxEntryPage"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- testCases.TC009_HouseTaxEntryTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Master Suite] -->

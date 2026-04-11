@@ -156,6 +156,21 @@ public class DashBoardPage extends BasePage {
 	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey Level Summary Report']")
 	WebElement subMenuSurveyLevelSummaryReport;
 	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Userwise Forward Summary']")
+	WebElement subMenuUserWiseForwardSummary;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Userwise Survey Edit Report']")
+	WebElement subMenuUserWiseSurveyEditReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey Modification Report']")
+	WebElement subMenuSurveyModificationReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey Geotagging Report']")
+	WebElement subMenuSurveyGeotaggingReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Ex-Party Survey Notice']")
+	WebElement subMenuExPartySurveyNotice;
+	
 	JavascriptExecutor js;
 	
 	public boolean isDashBoardPageExists() {
@@ -462,6 +477,51 @@ public class DashBoardPage extends BasePage {
 	
 	public void clickSurveyLevelSummaryReportSubMenu() {
 		subMenuSurveyLevelSummaryReport.click();
+	}
+	
+	public void scrollTillUserWiseForwardSummarySubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuUserWiseForwardSummary);
+	}
+	
+	public void clickUserWiseForwardSummarySubMenu() {
+		subMenuUserWiseForwardSummary.click();
+	}
+	
+	public void scrollTillUserWiseSurveyEditReportSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuUserWiseSurveyEditReport);
+	}
+	
+	public void clickUserWiseSurveyEditReportSubMenu() {
+		subMenuUserWiseSurveyEditReport.click();
+	}
+	
+	public void scrollTillSurveyModificationReportSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuSurveyModificationReport);
+	}
+	
+	public void clickSurveyModificationReportSubMenu() {
+		subMenuSurveyModificationReport.click();
+	}
+	
+	public void scrollTillSurveyGeotaggingReportSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuSurveyGeotaggingReport);
+	}
+	
+	public void clickSurveyGeotaggingReportSubMenu() {
+		subMenuSurveyGeotaggingReport.click();
+	}
+	
+	public void scrollTillExPartySurveyNoticeSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuExPartySurveyNotice);
+	}
+	
+	public void clickExPartySurveyNoticeSubMenu() {
+		subMenuExPartySurveyNotice.click();
 	}
 	
 	

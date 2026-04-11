@@ -47,7 +47,7 @@ public class TC003_ApplySelfAssessmentTest extends BaseClass{
 		nap.selectDrpDwnWardNo("1");
 		logger.info("Selecting Ward no. ..");
 		
-		nap.selectDrpDwnAreaName("test area - (3)");
+		nap.selectDrpDwnAreaName("test area");
 		logger.info("Selecting area name..");
 		
 		nap.selectRoadType("Interior Road");

@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="testCases.TC043_VerifySurveyReportTest">
+      <class name="testCases.TC052_VerifyUserWiseSurveyEditReportTest">
         <methods>
-          <include name="verify_SurveyReportPageExists"/>
           <include name="tearDown"/>
           <include name="setup"/>
+          <include name="verify_UserWiseSurveyEditReportPageExists"/>
         </methods>
-      </class> <!-- testCases.TC043_VerifySurveyReportTest -->
+      </class> <!-- testCases.TC052_VerifyUserWiseSurveyEditReportTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

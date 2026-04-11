@@ -1,15 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
-  <test thread-count="5" name="Default test(failed)">
+<suite name="Failed suite [Failed suite [Master Suite]]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="utilities.ExtentReportManager"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)(failed)">
+    <parameter name="os" value="Windows"/>
+    <parameter name="browser" value="Chrome"/>
     <classes>
-      <class name="testCases.TC043_VerifySurveyReportTest">
+      <class name="testCases.TC011_LegacyEntryTest">
         <methods>
-          <include name="verify_SurveyReportPageExists"/>
           <include name="tearDown"/>
           <include name="setup"/>
+          <include name="verify_LegacyEntryPage"/>
         </methods>
-      </class> <!-- testCases.TC043_VerifySurveyReportTest -->
+      </class> <!-- testCases.TC011_LegacyEntryTest -->
+      <class name="testCases.TC009_HouseTaxEntryTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="verify_HouseTaxEntryPage"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- testCases.TC009_HouseTaxEntryTest -->
     </classes>
-  </test> <!-- Default test(failed) -->
-</suite> <!-- Failed suite [Default suite] -->
+  </test> <!-- Test(failed)(failed) -->
+</suite> <!-- Failed suite [Failed suite [Master Suite]] -->

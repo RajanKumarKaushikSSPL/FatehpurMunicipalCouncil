@@ -66,6 +66,12 @@
       <class name="testCases.TC048_VerifyWardWiseSurveyReportTest"/>
       <class name="testCases.TC049_VerifySurveyPendingReportTest"/>
       <class name="testCases.TC050_VerifySurveyLevelSummaryReportTest"/>
+      <class name="testCases.TC051_VerifyUserWiseForwardSummaryTest"/>
+      <class name="testCases.TC052_VerifyUserWiseSurveyEditReportTest"/>
+      <class name="testCases.TC053_VerifySurveyModificationReportTest"/>
+      <class name="testCases.TC054_VerifySurveyGeotaggingReportTest"/>
+      <class name="testCases.TC055_VerifyExPartySurveyNoticeTest"/>
+      
       
     </classes>
   </test> <!-- Test -->

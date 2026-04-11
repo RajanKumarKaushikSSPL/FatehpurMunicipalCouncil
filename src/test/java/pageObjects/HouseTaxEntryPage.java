@@ -1,6 +1,7 @@
 package pageObjects;
 
 import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.Keys;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -30,8 +31,8 @@ public class HouseTaxEntryPage extends BasePage {
 	@FindBy(how=How.XPATH,using="//span[@role='presentation']")
 	WebElement arrowAreaName;
 	
-	@FindBy(how=How.XPATH,using="//li[text()='test area - (3)']")
-	WebElement optionTestArea3;
+	@FindBy(how=How.XPATH,using="//input[@role='textbox']")
+	WebElement txtAreaName;
 	
 	@FindBy(how=How.XPATH,using="//select[@id='road_type']")
 	WebElement drpDwnRoadType;
@@ -166,8 +167,9 @@ public class HouseTaxEntryPage extends BasePage {
 		arrowAreaName.click();
 	}
 	
-	public void selectAreaName() {
-		optionTestArea3.click();
+	public void setAreaName(String areaname) {
+		txtAreaName.sendKeys(areaname);
+		txtAreaName.sendKeys(Keys.ENTER);
 	}
 	
 	public void selectRoadTypeDropdown(String option) {

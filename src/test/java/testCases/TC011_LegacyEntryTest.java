@@ -76,8 +76,8 @@ public class TC011_LegacyEntryTest extends BaseClass  {
 	    
 	    Thread.sleep(2000);
 	    
-	    lep.selectAreaName();
-	    logger.info("Selected area name ..");
+	    lep.setAreaName("test area");
+	    logger.info("Entered area name ..");
 	    
 	    lep.selectRoadTypeDropdown("Interior Road");
 	    logger.info("Selected road type..");
