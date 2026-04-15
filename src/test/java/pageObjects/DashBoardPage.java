@@ -171,7 +171,19 @@ public class DashBoardPage extends BasePage {
 	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Ex-Party Survey Notice']")
 	WebElement subMenuExPartySurveyNotice;
 	
-	JavascriptExecutor js;
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey Notice List']")
+	WebElement subMenuSurveyNoticeList;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Bulk Survey Notice Print']")
+	WebElement subMenuBulkSurveyNoticePrint;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey Notice Received List']")
+	WebElement subMenuSurveyNoticeReceivedList;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey Notice Received Report']")
+	WebElement subMenuSurveyNoticeReceivedReport;
+	
+    JavascriptExecutor js;
 	
 	public boolean isDashBoardPageExists() {
 		try {
@@ -522,6 +534,42 @@ public class DashBoardPage extends BasePage {
 	
 	public void clickExPartySurveyNoticeSubMenu() {
 		subMenuExPartySurveyNotice.click();
+	}
+	
+	public void scrollTillSurveyNoticeListSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuSurveyNoticeList);
+	}
+	
+	public void clickSurveyNoticeListSubMenu() {
+		subMenuSurveyNoticeList.click();
+	}
+	
+	public void scrollTillBulkSurveyNoticePrintSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuBulkSurveyNoticePrint);
+	}
+	
+	public void clickBulkSurveyNoticePrintSubMenu() {
+		subMenuBulkSurveyNoticePrint.click();
+	}
+	
+	public void scrollTillSurveyNoticeReceivedListSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuSurveyNoticeReceivedList);
+	}
+	
+	public void clickSurveyNoticeRecivedListSubMenu() {
+		subMenuSurveyNoticeReceivedList.click();
+	}
+	
+	public void scrollTillSurveyNoticeReceivedReportSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuSurveyNoticeReceivedReport);
+	}
+	
+	public void clickSurveyNoticeRecivedReportSubMenu() {
+		subMenuSurveyNoticeReceivedReport.click();
 	}
 	
 	

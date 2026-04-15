@@ -1,22 +1,184 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="61" passed="61" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-04-04T16:15:28 IST" name="Master Suite" finished-at="2026-04-04T16:15:52 IST" duration-ms="23993">
+  <suite started-at="2026-04-13T10:49:15 IST" name="Master Suite" finished-at="2026-04-13T11:18:08 IST" duration-ms="1732966">
     <groups>
       <group name="Master">
-        <method signature="TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists()[pri:0, instance:testCases.TC038_VerifyTCVisitReportTest@51972dc7]" name="verify_TCVisitReportPageExists" class="testCases.TC038_VerifyTCVisitReportTest"/>
+        <method signature="TC001_LoginTest.verify_login()[pri:0, instance:testCases.TC001_LoginTest@fcb4004]" name="verify_login" class="testCases.TC001_LoginTest"/>
+        <method signature="TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage()[pri:0, instance:testCases.TC003_ApplySelfAssessmentTest@784c3487]" name="verify_applySelfAssessmentPage" class="testCases.TC003_ApplySelfAssessmentTest"/>
+        <method signature="TC004_VerifyActTest.verify_ActPageIsExists()[pri:0, instance:testCases.TC004_VerifyActTest@53142455]" name="verify_ActPageIsExists" class="testCases.TC004_VerifyActTest"/>
+        <method signature="TC005_VerifyGalleryTest.verify_GalleryPageIsExists()[pri:0, instance:testCases.TC005_VerifyGalleryTest@40dff0b7]" name="verify_GalleryPageIsExists" class="testCases.TC005_VerifyGalleryTest"/>
+        <method signature="TC006_VerifyContactTest.verify_ContactPageIsExists()[pri:0, instance:testCases.TC006_VerifyContactTest@7966baa7]" name="verify_ContactPageIsExists" class="testCases.TC006_VerifyContactTest"/>
+        <method signature="TC007_VerifyFeedbackTest.verify_FeedbackPageIsExists()[pri:0, instance:testCases.TC007_VerifyFeedbackTest@60975100]" name="verify_FeedbackPageIsExists" class="testCases.TC007_VerifyFeedbackTest"/>
+        <method signature="TC008_VerifyHouseTaxEntryTest.verify_HouseTaxEntryPageIsExists()[pri:0, instance:testCases.TC008_VerifyHouseTaxEntryTest@1253e7cb]" name="verify_HouseTaxEntryPageIsExists" class="testCases.TC008_VerifyHouseTaxEntryTest"/>
+        <method signature="TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage()[pri:0, instance:testCases.TC009_HouseTaxEntryTest@2d36e77e]" name="verify_HouseTaxEntryPage" class="testCases.TC009_HouseTaxEntryTest"/>
+        <method signature="TC010_VerifyLegacyEntryTest.verify_LegacyEntryPageIsExists()[pri:0, instance:testCases.TC010_VerifyLegacyEntryTest@61c9c3fd]" name="verify_LegacyEntryPageIsExists" class="testCases.TC010_VerifyLegacyEntryTest"/>
+        <method signature="TC011_LegacyEntryTest.verify_LegacyEntryPage()[pri:0, instance:testCases.TC011_LegacyEntryTest@3b0c9195]" name="verify_LegacyEntryPage" class="testCases.TC011_LegacyEntryTest"/>
+        <method signature="TC012_VerifySearchPropertyTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC012_VerifySearchPropertyTest@366c4480]" name="verify_PropertyListPageExists" class="testCases.TC012_VerifySearchPropertyTest"/>
+        <method signature="TC013_VerifyDocUploadTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC013_VerifyDocUploadTest@2c7b5824]" name="verify_PropertyListPageExists" class="testCases.TC013_VerifyDocUploadTest"/>
+        <method signature="TC014_VerifyUpdatePropertyDetailsTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC014_VerifyUpdatePropertyDetailsTest@302a07d]" name="verify_PropertyListPageExists" class="testCases.TC014_VerifyUpdatePropertyDetailsTest"/>
+        <method signature="TC015_VerifyLastPaymentUpdateTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC015_VerifyLastPaymentUpdateTest@5cdd09b1]" name="verify_PropertyListPageExists" class="testCases.TC015_VerifyLastPaymentUpdateTest"/>
+        <method signature="TC016_VerifyUpdateOwnerDetailsTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC016_VerifyUpdateOwnerDetailsTest@8c11eee]" name="verify_PropertyListPageExists" class="testCases.TC016_VerifyUpdateOwnerDetailsTest"/>
+        <method signature="TC017_VerifyWardUpdateTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC017_VerifyWardUpdateTest@7e8dcdaa]" name="verify_PropertyListPageExists" class="testCases.TC017_VerifyWardUpdateTest"/>
+        <method signature="TC018_VerifyAdjustmentTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC018_VerifyAdjustmentTest@681a8b4e]" name="verify_PropertyListPageExists" class="testCases.TC018_VerifyAdjustmentTest"/>
+        <method signature="TC019_VerifyHTaxLastPaymentUpdateTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC019_VerifyHTaxLastPaymentUpdateTest@5cbe877d]" name="verify_PropertyListPageExists" class="testCases.TC019_VerifyHTaxLastPaymentUpdateTest"/>
+        <method signature="TC020_VerifyCounterReportTest.verify_CounterReportPageExists()[pri:0, instance:testCases.TC020_VerifyCounterReportTest@5c08c46a]" name="verify_CounterReportPageExists" class="testCases.TC020_VerifyCounterReportTest"/>
+        <method signature="TC021_VerifyTCCollectionSummaryTest.verify_TCCollectionSummaryPageExists()[pri:0, instance:testCases.TC021_VerifyTCCollectionSummaryTest@4cf8b2dc]" name="verify_TCCollectionSummaryPageExists" class="testCases.TC021_VerifyTCCollectionSummaryTest"/>
+        <method signature="TC022_VerifyDCBReportTest.verify_DCBULBWisePageExists()[pri:0, instance:testCases.TC022_VerifyDCBReportTest@708400f6]" name="verify_DCBULBWisePageExists" class="testCases.TC022_VerifyDCBReportTest"/>
+        <method signature="TC023_VerifySAFReportTest.verify_SAFReportPageExists()[pri:0, instance:testCases.TC023_VerifySAFReportTest@5829e4f4]" name="verify_SAFReportPageExists" class="testCases.TC023_VerifySAFReportTest"/>
+        <method signature="TC024_VerifyZoneAndWardWiseCollectionReportTest.verify_WardWiseCollectionReportPageExists()[pri:0, instance:testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest@4218500f]" name="verify_WardWiseCollectionReportPageExists" class="testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest"/>
+        <method signature="TC025_VerifyPaymentModeWiseCollectionTest.verify_PaymentModeWiseCollectionPageExists()[pri:0, instance:testCases.TC025_VerifyPaymentModeWiseCollectionTest@4bff64c2]" name="verify_PaymentModeWiseCollectionPageExists" class="testCases.TC025_VerifyPaymentModeWiseCollectionTest"/>
+        <method signature="TC026_VerifyULBReportTest.verify_AllModuleReportPageExists()[pri:0, instance:testCases.TC026_VerifyULBReportTest@1b2c4efb]" name="verify_AllModuleReportPageExists" class="testCases.TC026_VerifyULBReportTest"/>
+        <method signature="TC027_VerifyTransactionDeactivateReportTest.verify_TransactionDeactivateReportPageExists()[pri:0, instance:testCases.TC027_VerifyTransactionDeactivateReportTest@c35172e]" name="verify_TransactionDeactivateReportPageExists" class="testCases.TC027_VerifyTransactionDeactivateReportTest"/>
+        <method signature="TC028_VerifyAllModuleTCSummaryTest.verify_AllModuleOperatorWiseCollectionPageExists()[pri:0, instance:testCases.TC028_VerifyAllModuleTCSummaryTest@c2db68f]" name="verify_AllModuleOperatorWiseCollectionPageExists" class="testCases.TC028_VerifyAllModuleTCSummaryTest"/>
+        <method signature="TC029_VerifyPrintAllPaymentReceiptTest.verify_PrintAllPaymentReceiptPageExists()[pri:0, instance:testCases.TC029_VerifyPrintAllPaymentReceiptTest@3cc41abc]" name="verify_PrintAllPaymentReceiptPageExists" class="testCases.TC029_VerifyPrintAllPaymentReceiptTest"/>
+        <method signature="TC030_VerifyPropertyWiseDCBTest.verify_DCBReportPageExists()[pri:0, instance:testCases.TC030_VerifyPropertyWiseDCBTest@4566d049]" name="verify_DCBReportPageExists" class="testCases.TC030_VerifyPropertyWiseDCBTest"/>
+        <method signature="TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists()[pri:0, instance:testCases.TC031_VerifyPrintAllDemandReceiptTest@61ce23ac]" name="verify_PrintAllDemandReceiptPageExists" class="testCases.TC031_VerifyPrintAllDemandReceiptTest"/>
+        <method signature="TC032_VerifyReassessmentDiffTest.verify_ReassessmentDiffReportPageExists()[pri:0, instance:testCases.TC032_VerifyReassessmentDiffTest@3668d4]" name="verify_ReassessmentDiffReportPageExists" class="testCases.TC032_VerifyReassessmentDiffTest"/>
+        <method signature="TC033_VerifyChequeBouncedCollectionReportTest.verify_ChequeBouncedCollectionReportPageExists()[pri:0, instance:testCases.TC033_VerifyChequeBouncedCollectionReportTest@1c3b9394]" name="verify_ChequeBouncedCollectionReportPageExists" class="testCases.TC033_VerifyChequeBouncedCollectionReportTest"/>
+        <method signature="TC034_VerifyTaxCollectionReportTest.verify_TaxCollectionReportPageExists()[pri:0, instance:testCases.TC034_VerifyTaxCollectionReportTest@6f2cfcc2]" name="verify_TaxCollectionReportPageExists" class="testCases.TC034_VerifyTaxCollectionReportTest"/>
+        <method signature="TC035_VerifyApptiListTest.verify_ApptiFormListPageExists()[pri:0, instance:testCases.TC035_VerifyApptiListTest@7f6f61c8]" name="verify_ApptiFormListPageExists" class="testCases.TC035_VerifyApptiListTest"/>
+        <method signature="TC036_VerifyAppttiPendingReportTest.verify_AppttiPendingReportPageExists()[pri:0, instance:testCases.TC036_VerifyAppttiPendingReportTest@4c2cc639]" name="verify_AppttiPendingReportPageExists" class="testCases.TC036_VerifyAppttiPendingReportTest"/>
+        <method signature="TC037_VerifyApptiRejectListTest.verify_ApptiRejectListPageExists()[pri:0, instance:testCases.TC037_VerifyApptiRejectListTest@ccb4b1b]" name="verify_ApptiRejectListPageExists" class="testCases.TC037_VerifyApptiRejectListTest"/>
+        <method signature="TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists()[pri:0, instance:testCases.TC038_VerifyTCVisitReportTest@4097cac]" name="verify_TCVisitReportPageExists" class="testCases.TC038_VerifyTCVisitReportTest"/>
+        <method signature="TC039_VerifyTCVisitSummaryTest.verify_TCVisitSummaryPageExists()[pri:0, instance:testCases.TC039_VerifyTCVisitSummaryTest@ec2cc4]" name="verify_TCVisitSummaryPageExists" class="testCases.TC039_VerifyTCVisitSummaryTest"/>
+        <method signature="TC040_VerifyPropertyWiseTCVisitTest.verify_PropertyWiseTCVisitPageExists()[pri:0, instance:testCases.TC040_VerifyPropertyWiseTCVisitTest@2a5b3fee]" name="verify_PropertyWiseTCVisitPageExists" class="testCases.TC040_VerifyPropertyWiseTCVisitTest"/>
+        <method signature="TC041_VerifyTLVisitReportTest.verify_TLVisitReportPageExists()[pri:0, instance:testCases.TC041_VerifyTLVisitReportTest@7c1e2a2d]" name="verify_TLVisitReportPageExists" class="testCases.TC041_VerifyTLVisitReportTest"/>
+        <method signature="TC042_VerifyAllUpdationReportTest.verify_AllUpdationReportPageExists()[pri:0, instance:testCases.TC042_VerifyAllUpdationReportTest@333dd51e]" name="verify_AllUpdationReportPageExists" class="testCases.TC042_VerifyAllUpdationReportTest"/>
+        <method signature="TC043_VerifySurveyReportTest.verify_SurveyReportPageExists()[pri:0, instance:testCases.TC043_VerifySurveyReportTest@52d645b1]" name="verify_SurveyReportPageExists" class="testCases.TC043_VerifySurveyReportTest"/>
+        <method signature="TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists()[pri:0, instance:testCases.TC044_VerifySurveySummaryReportTest@2101b44a]" name="verify_SurveySummaryReportPageExists" class="testCases.TC044_VerifySurveySummaryReportTest"/>
+        <method signature="TC045_VerifySurveyTeamSummaryTest.verify_SurveyTeamSummaryPageExists()[pri:0, instance:testCases.TC045_VerifySurveyTeamSummaryTest@2cc3ad05]" name="verify_SurveyTeamSummaryPageExists" class="testCases.TC045_VerifySurveyTeamSummaryTest"/>
+        <method signature="TC046_VerifySurveyAssessedListTest.verify_SurveyAssessedListPageExists()[pri:0, instance:testCases.TC046_VerifySurveyAssessedListTest@710b18a6]" name="verify_SurveyAssessedListPageExists" class="testCases.TC046_VerifySurveyAssessedListTest"/>
+        <method signature="TC047_VerifySurveyAssessedReportTest.verify_SurveyAssessedReportPageExists()[pri:0, instance:testCases.TC047_VerifySurveyAssessedReportTest@119020fb]" name="verify_SurveyAssessedReportPageExists" class="testCases.TC047_VerifySurveyAssessedReportTest"/>
+        <method signature="TC048_VerifyWardWiseSurveyReportTest.verify_WardWiseSurveyReportPageExists()[pri:0, instance:testCases.TC048_VerifyWardWiseSurveyReportTest@3d9f6567]" name="verify_WardWiseSurveyReportPageExists" class="testCases.TC048_VerifyWardWiseSurveyReportTest"/>
+        <method signature="TC049_VerifySurveyPendingReportTest.verify_SurveyPendingReportPageExists()[pri:0, instance:testCases.TC049_VerifySurveyPendingReportTest@c055c54]" name="verify_SurveyPendingReportPageExists" class="testCases.TC049_VerifySurveyPendingReportTest"/>
+        <method signature="TC050_VerifySurveyLevelSummaryReportTest.verify_SurveyLevelSummaryReportPageExists()[pri:0, instance:testCases.TC050_VerifySurveyLevelSummaryReportTest@25e2ab5a]" name="verify_SurveyLevelSummaryReportPageExists" class="testCases.TC050_VerifySurveyLevelSummaryReportTest"/>
+        <method signature="TC051_VerifyUserWiseForwardSummaryTest.verify_UserWiseForwardSummaryPageExists()[pri:0, instance:testCases.TC051_VerifyUserWiseForwardSummaryTest@35e5d0e5]" name="verify_UserWiseForwardSummaryPageExists" class="testCases.TC051_VerifyUserWiseForwardSummaryTest"/>
+        <method signature="TC052_VerifyUserWiseSurveyEditReportTest.verify_UserWiseSurveyEditReportPageExists()[pri:0, instance:testCases.TC052_VerifyUserWiseSurveyEditReportTest@73173f63]" name="verify_UserWiseSurveyEditReportPageExists" class="testCases.TC052_VerifyUserWiseSurveyEditReportTest"/>
+        <method signature="TC053_VerifySurveyModificationReportTest.verify_SurveyModificationReportPageExists()[pri:0, instance:testCases.TC053_VerifySurveyModificationReportTest@55562aa9]" name="verify_SurveyModificationReportPageExists" class="testCases.TC053_VerifySurveyModificationReportTest"/>
+        <method signature="TC054_VerifySurveyGeotaggingReportTest.verify_SurveyGeotaggingReportPageExists()[pri:0, instance:testCases.TC054_VerifySurveyGeotaggingReportTest@655ef322]" name="verify_SurveyGeotaggingReportPageExists" class="testCases.TC054_VerifySurveyGeotaggingReportTest"/>
+        <method signature="TC055_VerifyExPartySurveyNoticeTest.verify_ExPartySurveyNoticePageExists()[pri:0, instance:testCases.TC055_VerifyExPartySurveyNoticeTest@7e276594]" name="verify_ExPartySurveyNoticePageExists" class="testCases.TC055_VerifyExPartySurveyNoticeTest"/>
       </group> <!-- Master -->
       <group name="Sanity">
-        <method signature="TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists()[pri:0, instance:testCases.TC038_VerifyTCVisitReportTest@51972dc7]" name="verify_TCVisitReportPageExists" class="testCases.TC038_VerifyTCVisitReportTest"/>
+        <method signature="TC001_LoginTest.verify_login()[pri:0, instance:testCases.TC001_LoginTest@fcb4004]" name="verify_login" class="testCases.TC001_LoginTest"/>
+        <method signature="TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage()[pri:0, instance:testCases.TC003_ApplySelfAssessmentTest@784c3487]" name="verify_applySelfAssessmentPage" class="testCases.TC003_ApplySelfAssessmentTest"/>
+        <method signature="TC004_VerifyActTest.verify_ActPageIsExists()[pri:0, instance:testCases.TC004_VerifyActTest@53142455]" name="verify_ActPageIsExists" class="testCases.TC004_VerifyActTest"/>
+        <method signature="TC005_VerifyGalleryTest.verify_GalleryPageIsExists()[pri:0, instance:testCases.TC005_VerifyGalleryTest@40dff0b7]" name="verify_GalleryPageIsExists" class="testCases.TC005_VerifyGalleryTest"/>
+        <method signature="TC006_VerifyContactTest.verify_ContactPageIsExists()[pri:0, instance:testCases.TC006_VerifyContactTest@7966baa7]" name="verify_ContactPageIsExists" class="testCases.TC006_VerifyContactTest"/>
+        <method signature="TC007_VerifyFeedbackTest.verify_FeedbackPageIsExists()[pri:0, instance:testCases.TC007_VerifyFeedbackTest@60975100]" name="verify_FeedbackPageIsExists" class="testCases.TC007_VerifyFeedbackTest"/>
+        <method signature="TC008_VerifyHouseTaxEntryTest.verify_HouseTaxEntryPageIsExists()[pri:0, instance:testCases.TC008_VerifyHouseTaxEntryTest@1253e7cb]" name="verify_HouseTaxEntryPageIsExists" class="testCases.TC008_VerifyHouseTaxEntryTest"/>
+        <method signature="TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage()[pri:0, instance:testCases.TC009_HouseTaxEntryTest@2d36e77e]" name="verify_HouseTaxEntryPage" class="testCases.TC009_HouseTaxEntryTest"/>
+        <method signature="TC010_VerifyLegacyEntryTest.verify_LegacyEntryPageIsExists()[pri:0, instance:testCases.TC010_VerifyLegacyEntryTest@61c9c3fd]" name="verify_LegacyEntryPageIsExists" class="testCases.TC010_VerifyLegacyEntryTest"/>
+        <method signature="TC011_LegacyEntryTest.verify_LegacyEntryPage()[pri:0, instance:testCases.TC011_LegacyEntryTest@3b0c9195]" name="verify_LegacyEntryPage" class="testCases.TC011_LegacyEntryTest"/>
+        <method signature="TC012_VerifySearchPropertyTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC012_VerifySearchPropertyTest@366c4480]" name="verify_PropertyListPageExists" class="testCases.TC012_VerifySearchPropertyTest"/>
+        <method signature="TC013_VerifyDocUploadTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC013_VerifyDocUploadTest@2c7b5824]" name="verify_PropertyListPageExists" class="testCases.TC013_VerifyDocUploadTest"/>
+        <method signature="TC014_VerifyUpdatePropertyDetailsTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC014_VerifyUpdatePropertyDetailsTest@302a07d]" name="verify_PropertyListPageExists" class="testCases.TC014_VerifyUpdatePropertyDetailsTest"/>
+        <method signature="TC015_VerifyLastPaymentUpdateTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC015_VerifyLastPaymentUpdateTest@5cdd09b1]" name="verify_PropertyListPageExists" class="testCases.TC015_VerifyLastPaymentUpdateTest"/>
+        <method signature="TC016_VerifyUpdateOwnerDetailsTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC016_VerifyUpdateOwnerDetailsTest@8c11eee]" name="verify_PropertyListPageExists" class="testCases.TC016_VerifyUpdateOwnerDetailsTest"/>
+        <method signature="TC017_VerifyWardUpdateTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC017_VerifyWardUpdateTest@7e8dcdaa]" name="verify_PropertyListPageExists" class="testCases.TC017_VerifyWardUpdateTest"/>
+        <method signature="TC018_VerifyAdjustmentTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC018_VerifyAdjustmentTest@681a8b4e]" name="verify_PropertyListPageExists" class="testCases.TC018_VerifyAdjustmentTest"/>
+        <method signature="TC019_VerifyHTaxLastPaymentUpdateTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC019_VerifyHTaxLastPaymentUpdateTest@5cbe877d]" name="verify_PropertyListPageExists" class="testCases.TC019_VerifyHTaxLastPaymentUpdateTest"/>
+        <method signature="TC020_VerifyCounterReportTest.verify_CounterReportPageExists()[pri:0, instance:testCases.TC020_VerifyCounterReportTest@5c08c46a]" name="verify_CounterReportPageExists" class="testCases.TC020_VerifyCounterReportTest"/>
+        <method signature="TC021_VerifyTCCollectionSummaryTest.verify_TCCollectionSummaryPageExists()[pri:0, instance:testCases.TC021_VerifyTCCollectionSummaryTest@4cf8b2dc]" name="verify_TCCollectionSummaryPageExists" class="testCases.TC021_VerifyTCCollectionSummaryTest"/>
+        <method signature="TC022_VerifyDCBReportTest.verify_DCBULBWisePageExists()[pri:0, instance:testCases.TC022_VerifyDCBReportTest@708400f6]" name="verify_DCBULBWisePageExists" class="testCases.TC022_VerifyDCBReportTest"/>
+        <method signature="TC023_VerifySAFReportTest.verify_SAFReportPageExists()[pri:0, instance:testCases.TC023_VerifySAFReportTest@5829e4f4]" name="verify_SAFReportPageExists" class="testCases.TC023_VerifySAFReportTest"/>
+        <method signature="TC024_VerifyZoneAndWardWiseCollectionReportTest.verify_WardWiseCollectionReportPageExists()[pri:0, instance:testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest@4218500f]" name="verify_WardWiseCollectionReportPageExists" class="testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest"/>
+        <method signature="TC025_VerifyPaymentModeWiseCollectionTest.verify_PaymentModeWiseCollectionPageExists()[pri:0, instance:testCases.TC025_VerifyPaymentModeWiseCollectionTest@4bff64c2]" name="verify_PaymentModeWiseCollectionPageExists" class="testCases.TC025_VerifyPaymentModeWiseCollectionTest"/>
+        <method signature="TC026_VerifyULBReportTest.verify_AllModuleReportPageExists()[pri:0, instance:testCases.TC026_VerifyULBReportTest@1b2c4efb]" name="verify_AllModuleReportPageExists" class="testCases.TC026_VerifyULBReportTest"/>
+        <method signature="TC027_VerifyTransactionDeactivateReportTest.verify_TransactionDeactivateReportPageExists()[pri:0, instance:testCases.TC027_VerifyTransactionDeactivateReportTest@c35172e]" name="verify_TransactionDeactivateReportPageExists" class="testCases.TC027_VerifyTransactionDeactivateReportTest"/>
+        <method signature="TC028_VerifyAllModuleTCSummaryTest.verify_AllModuleOperatorWiseCollectionPageExists()[pri:0, instance:testCases.TC028_VerifyAllModuleTCSummaryTest@c2db68f]" name="verify_AllModuleOperatorWiseCollectionPageExists" class="testCases.TC028_VerifyAllModuleTCSummaryTest"/>
+        <method signature="TC029_VerifyPrintAllPaymentReceiptTest.verify_PrintAllPaymentReceiptPageExists()[pri:0, instance:testCases.TC029_VerifyPrintAllPaymentReceiptTest@3cc41abc]" name="verify_PrintAllPaymentReceiptPageExists" class="testCases.TC029_VerifyPrintAllPaymentReceiptTest"/>
+        <method signature="TC030_VerifyPropertyWiseDCBTest.verify_DCBReportPageExists()[pri:0, instance:testCases.TC030_VerifyPropertyWiseDCBTest@4566d049]" name="verify_DCBReportPageExists" class="testCases.TC030_VerifyPropertyWiseDCBTest"/>
+        <method signature="TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists()[pri:0, instance:testCases.TC031_VerifyPrintAllDemandReceiptTest@61ce23ac]" name="verify_PrintAllDemandReceiptPageExists" class="testCases.TC031_VerifyPrintAllDemandReceiptTest"/>
+        <method signature="TC032_VerifyReassessmentDiffTest.verify_ReassessmentDiffReportPageExists()[pri:0, instance:testCases.TC032_VerifyReassessmentDiffTest@3668d4]" name="verify_ReassessmentDiffReportPageExists" class="testCases.TC032_VerifyReassessmentDiffTest"/>
+        <method signature="TC033_VerifyChequeBouncedCollectionReportTest.verify_ChequeBouncedCollectionReportPageExists()[pri:0, instance:testCases.TC033_VerifyChequeBouncedCollectionReportTest@1c3b9394]" name="verify_ChequeBouncedCollectionReportPageExists" class="testCases.TC033_VerifyChequeBouncedCollectionReportTest"/>
+        <method signature="TC034_VerifyTaxCollectionReportTest.verify_TaxCollectionReportPageExists()[pri:0, instance:testCases.TC034_VerifyTaxCollectionReportTest@6f2cfcc2]" name="verify_TaxCollectionReportPageExists" class="testCases.TC034_VerifyTaxCollectionReportTest"/>
+        <method signature="TC035_VerifyApptiListTest.verify_ApptiFormListPageExists()[pri:0, instance:testCases.TC035_VerifyApptiListTest@7f6f61c8]" name="verify_ApptiFormListPageExists" class="testCases.TC035_VerifyApptiListTest"/>
+        <method signature="TC036_VerifyAppttiPendingReportTest.verify_AppttiPendingReportPageExists()[pri:0, instance:testCases.TC036_VerifyAppttiPendingReportTest@4c2cc639]" name="verify_AppttiPendingReportPageExists" class="testCases.TC036_VerifyAppttiPendingReportTest"/>
+        <method signature="TC037_VerifyApptiRejectListTest.verify_ApptiRejectListPageExists()[pri:0, instance:testCases.TC037_VerifyApptiRejectListTest@ccb4b1b]" name="verify_ApptiRejectListPageExists" class="testCases.TC037_VerifyApptiRejectListTest"/>
+        <method signature="TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists()[pri:0, instance:testCases.TC038_VerifyTCVisitReportTest@4097cac]" name="verify_TCVisitReportPageExists" class="testCases.TC038_VerifyTCVisitReportTest"/>
+        <method signature="TC039_VerifyTCVisitSummaryTest.verify_TCVisitSummaryPageExists()[pri:0, instance:testCases.TC039_VerifyTCVisitSummaryTest@ec2cc4]" name="verify_TCVisitSummaryPageExists" class="testCases.TC039_VerifyTCVisitSummaryTest"/>
+        <method signature="TC040_VerifyPropertyWiseTCVisitTest.verify_PropertyWiseTCVisitPageExists()[pri:0, instance:testCases.TC040_VerifyPropertyWiseTCVisitTest@2a5b3fee]" name="verify_PropertyWiseTCVisitPageExists" class="testCases.TC040_VerifyPropertyWiseTCVisitTest"/>
+        <method signature="TC041_VerifyTLVisitReportTest.verify_TLVisitReportPageExists()[pri:0, instance:testCases.TC041_VerifyTLVisitReportTest@7c1e2a2d]" name="verify_TLVisitReportPageExists" class="testCases.TC041_VerifyTLVisitReportTest"/>
+        <method signature="TC042_VerifyAllUpdationReportTest.verify_AllUpdationReportPageExists()[pri:0, instance:testCases.TC042_VerifyAllUpdationReportTest@333dd51e]" name="verify_AllUpdationReportPageExists" class="testCases.TC042_VerifyAllUpdationReportTest"/>
+        <method signature="TC043_VerifySurveyReportTest.verify_SurveyReportPageExists()[pri:0, instance:testCases.TC043_VerifySurveyReportTest@52d645b1]" name="verify_SurveyReportPageExists" class="testCases.TC043_VerifySurveyReportTest"/>
+        <method signature="TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists()[pri:0, instance:testCases.TC044_VerifySurveySummaryReportTest@2101b44a]" name="verify_SurveySummaryReportPageExists" class="testCases.TC044_VerifySurveySummaryReportTest"/>
+        <method signature="TC045_VerifySurveyTeamSummaryTest.verify_SurveyTeamSummaryPageExists()[pri:0, instance:testCases.TC045_VerifySurveyTeamSummaryTest@2cc3ad05]" name="verify_SurveyTeamSummaryPageExists" class="testCases.TC045_VerifySurveyTeamSummaryTest"/>
+        <method signature="TC046_VerifySurveyAssessedListTest.verify_SurveyAssessedListPageExists()[pri:0, instance:testCases.TC046_VerifySurveyAssessedListTest@710b18a6]" name="verify_SurveyAssessedListPageExists" class="testCases.TC046_VerifySurveyAssessedListTest"/>
+        <method signature="TC047_VerifySurveyAssessedReportTest.verify_SurveyAssessedReportPageExists()[pri:0, instance:testCases.TC047_VerifySurveyAssessedReportTest@119020fb]" name="verify_SurveyAssessedReportPageExists" class="testCases.TC047_VerifySurveyAssessedReportTest"/>
+        <method signature="TC048_VerifyWardWiseSurveyReportTest.verify_WardWiseSurveyReportPageExists()[pri:0, instance:testCases.TC048_VerifyWardWiseSurveyReportTest@3d9f6567]" name="verify_WardWiseSurveyReportPageExists" class="testCases.TC048_VerifyWardWiseSurveyReportTest"/>
+        <method signature="TC049_VerifySurveyPendingReportTest.verify_SurveyPendingReportPageExists()[pri:0, instance:testCases.TC049_VerifySurveyPendingReportTest@c055c54]" name="verify_SurveyPendingReportPageExists" class="testCases.TC049_VerifySurveyPendingReportTest"/>
+        <method signature="TC050_VerifySurveyLevelSummaryReportTest.verify_SurveyLevelSummaryReportPageExists()[pri:0, instance:testCases.TC050_VerifySurveyLevelSummaryReportTest@25e2ab5a]" name="verify_SurveyLevelSummaryReportPageExists" class="testCases.TC050_VerifySurveyLevelSummaryReportTest"/>
+        <method signature="TC051_VerifyUserWiseForwardSummaryTest.verify_UserWiseForwardSummaryPageExists()[pri:0, instance:testCases.TC051_VerifyUserWiseForwardSummaryTest@35e5d0e5]" name="verify_UserWiseForwardSummaryPageExists" class="testCases.TC051_VerifyUserWiseForwardSummaryTest"/>
+        <method signature="TC052_VerifyUserWiseSurveyEditReportTest.verify_UserWiseSurveyEditReportPageExists()[pri:0, instance:testCases.TC052_VerifyUserWiseSurveyEditReportTest@73173f63]" name="verify_UserWiseSurveyEditReportPageExists" class="testCases.TC052_VerifyUserWiseSurveyEditReportTest"/>
+        <method signature="TC053_VerifySurveyModificationReportTest.verify_SurveyModificationReportPageExists()[pri:0, instance:testCases.TC053_VerifySurveyModificationReportTest@55562aa9]" name="verify_SurveyModificationReportPageExists" class="testCases.TC053_VerifySurveyModificationReportTest"/>
+        <method signature="TC054_VerifySurveyGeotaggingReportTest.verify_SurveyGeotaggingReportPageExists()[pri:0, instance:testCases.TC054_VerifySurveyGeotaggingReportTest@655ef322]" name="verify_SurveyGeotaggingReportPageExists" class="testCases.TC054_VerifySurveyGeotaggingReportTest"/>
+        <method signature="TC055_VerifyExPartySurveyNoticeTest.verify_ExPartySurveyNoticePageExists()[pri:0, instance:testCases.TC055_VerifyExPartySurveyNoticeTest@7e276594]" name="verify_ExPartySurveyNoticePageExists" class="testCases.TC055_VerifyExPartySurveyNoticeTest"/>
       </group> <!-- Sanity -->
       <group name="Regression">
-        <method signature="TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists()[pri:0, instance:testCases.TC038_VerifyTCVisitReportTest@51972dc7]" name="verify_TCVisitReportPageExists" class="testCases.TC038_VerifyTCVisitReportTest"/>
+        <method signature="TC001_LoginTest.verify_login()[pri:0, instance:testCases.TC001_LoginTest@fcb4004]" name="verify_login" class="testCases.TC001_LoginTest"/>
+        <method signature="TC003_ApplySelfAssessmentTest.verify_applySelfAssessmentPage()[pri:0, instance:testCases.TC003_ApplySelfAssessmentTest@784c3487]" name="verify_applySelfAssessmentPage" class="testCases.TC003_ApplySelfAssessmentTest"/>
+        <method signature="TC004_VerifyActTest.verify_ActPageIsExists()[pri:0, instance:testCases.TC004_VerifyActTest@53142455]" name="verify_ActPageIsExists" class="testCases.TC004_VerifyActTest"/>
+        <method signature="TC005_VerifyGalleryTest.verify_GalleryPageIsExists()[pri:0, instance:testCases.TC005_VerifyGalleryTest@40dff0b7]" name="verify_GalleryPageIsExists" class="testCases.TC005_VerifyGalleryTest"/>
+        <method signature="TC006_VerifyContactTest.verify_ContactPageIsExists()[pri:0, instance:testCases.TC006_VerifyContactTest@7966baa7]" name="verify_ContactPageIsExists" class="testCases.TC006_VerifyContactTest"/>
+        <method signature="TC007_VerifyFeedbackTest.verify_FeedbackPageIsExists()[pri:0, instance:testCases.TC007_VerifyFeedbackTest@60975100]" name="verify_FeedbackPageIsExists" class="testCases.TC007_VerifyFeedbackTest"/>
+        <method signature="TC008_VerifyHouseTaxEntryTest.verify_HouseTaxEntryPageIsExists()[pri:0, instance:testCases.TC008_VerifyHouseTaxEntryTest@1253e7cb]" name="verify_HouseTaxEntryPageIsExists" class="testCases.TC008_VerifyHouseTaxEntryTest"/>
+        <method signature="TC009_HouseTaxEntryTest.verify_HouseTaxEntryPage()[pri:0, instance:testCases.TC009_HouseTaxEntryTest@2d36e77e]" name="verify_HouseTaxEntryPage" class="testCases.TC009_HouseTaxEntryTest"/>
+        <method signature="TC010_VerifyLegacyEntryTest.verify_LegacyEntryPageIsExists()[pri:0, instance:testCases.TC010_VerifyLegacyEntryTest@61c9c3fd]" name="verify_LegacyEntryPageIsExists" class="testCases.TC010_VerifyLegacyEntryTest"/>
+        <method signature="TC011_LegacyEntryTest.verify_LegacyEntryPage()[pri:0, instance:testCases.TC011_LegacyEntryTest@3b0c9195]" name="verify_LegacyEntryPage" class="testCases.TC011_LegacyEntryTest"/>
+        <method signature="TC012_VerifySearchPropertyTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC012_VerifySearchPropertyTest@366c4480]" name="verify_PropertyListPageExists" class="testCases.TC012_VerifySearchPropertyTest"/>
+        <method signature="TC013_VerifyDocUploadTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC013_VerifyDocUploadTest@2c7b5824]" name="verify_PropertyListPageExists" class="testCases.TC013_VerifyDocUploadTest"/>
+        <method signature="TC014_VerifyUpdatePropertyDetailsTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC014_VerifyUpdatePropertyDetailsTest@302a07d]" name="verify_PropertyListPageExists" class="testCases.TC014_VerifyUpdatePropertyDetailsTest"/>
+        <method signature="TC015_VerifyLastPaymentUpdateTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC015_VerifyLastPaymentUpdateTest@5cdd09b1]" name="verify_PropertyListPageExists" class="testCases.TC015_VerifyLastPaymentUpdateTest"/>
+        <method signature="TC016_VerifyUpdateOwnerDetailsTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC016_VerifyUpdateOwnerDetailsTest@8c11eee]" name="verify_PropertyListPageExists" class="testCases.TC016_VerifyUpdateOwnerDetailsTest"/>
+        <method signature="TC017_VerifyWardUpdateTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC017_VerifyWardUpdateTest@7e8dcdaa]" name="verify_PropertyListPageExists" class="testCases.TC017_VerifyWardUpdateTest"/>
+        <method signature="TC018_VerifyAdjustmentTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC018_VerifyAdjustmentTest@681a8b4e]" name="verify_PropertyListPageExists" class="testCases.TC018_VerifyAdjustmentTest"/>
+        <method signature="TC019_VerifyHTaxLastPaymentUpdateTest.verify_PropertyListPageExists()[pri:0, instance:testCases.TC019_VerifyHTaxLastPaymentUpdateTest@5cbe877d]" name="verify_PropertyListPageExists" class="testCases.TC019_VerifyHTaxLastPaymentUpdateTest"/>
+        <method signature="TC020_VerifyCounterReportTest.verify_CounterReportPageExists()[pri:0, instance:testCases.TC020_VerifyCounterReportTest@5c08c46a]" name="verify_CounterReportPageExists" class="testCases.TC020_VerifyCounterReportTest"/>
+        <method signature="TC021_VerifyTCCollectionSummaryTest.verify_TCCollectionSummaryPageExists()[pri:0, instance:testCases.TC021_VerifyTCCollectionSummaryTest@4cf8b2dc]" name="verify_TCCollectionSummaryPageExists" class="testCases.TC021_VerifyTCCollectionSummaryTest"/>
+        <method signature="TC022_VerifyDCBReportTest.verify_DCBULBWisePageExists()[pri:0, instance:testCases.TC022_VerifyDCBReportTest@708400f6]" name="verify_DCBULBWisePageExists" class="testCases.TC022_VerifyDCBReportTest"/>
+        <method signature="TC023_VerifySAFReportTest.verify_SAFReportPageExists()[pri:0, instance:testCases.TC023_VerifySAFReportTest@5829e4f4]" name="verify_SAFReportPageExists" class="testCases.TC023_VerifySAFReportTest"/>
+        <method signature="TC024_VerifyZoneAndWardWiseCollectionReportTest.verify_WardWiseCollectionReportPageExists()[pri:0, instance:testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest@4218500f]" name="verify_WardWiseCollectionReportPageExists" class="testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest"/>
+        <method signature="TC025_VerifyPaymentModeWiseCollectionTest.verify_PaymentModeWiseCollectionPageExists()[pri:0, instance:testCases.TC025_VerifyPaymentModeWiseCollectionTest@4bff64c2]" name="verify_PaymentModeWiseCollectionPageExists" class="testCases.TC025_VerifyPaymentModeWiseCollectionTest"/>
+        <method signature="TC026_VerifyULBReportTest.verify_AllModuleReportPageExists()[pri:0, instance:testCases.TC026_VerifyULBReportTest@1b2c4efb]" name="verify_AllModuleReportPageExists" class="testCases.TC026_VerifyULBReportTest"/>
+        <method signature="TC027_VerifyTransactionDeactivateReportTest.verify_TransactionDeactivateReportPageExists()[pri:0, instance:testCases.TC027_VerifyTransactionDeactivateReportTest@c35172e]" name="verify_TransactionDeactivateReportPageExists" class="testCases.TC027_VerifyTransactionDeactivateReportTest"/>
+        <method signature="TC028_VerifyAllModuleTCSummaryTest.verify_AllModuleOperatorWiseCollectionPageExists()[pri:0, instance:testCases.TC028_VerifyAllModuleTCSummaryTest@c2db68f]" name="verify_AllModuleOperatorWiseCollectionPageExists" class="testCases.TC028_VerifyAllModuleTCSummaryTest"/>
+        <method signature="TC029_VerifyPrintAllPaymentReceiptTest.verify_PrintAllPaymentReceiptPageExists()[pri:0, instance:testCases.TC029_VerifyPrintAllPaymentReceiptTest@3cc41abc]" name="verify_PrintAllPaymentReceiptPageExists" class="testCases.TC029_VerifyPrintAllPaymentReceiptTest"/>
+        <method signature="TC030_VerifyPropertyWiseDCBTest.verify_DCBReportPageExists()[pri:0, instance:testCases.TC030_VerifyPropertyWiseDCBTest@4566d049]" name="verify_DCBReportPageExists" class="testCases.TC030_VerifyPropertyWiseDCBTest"/>
+        <method signature="TC031_VerifyPrintAllDemandReceiptTest.verify_PrintAllDemandReceiptPageExists()[pri:0, instance:testCases.TC031_VerifyPrintAllDemandReceiptTest@61ce23ac]" name="verify_PrintAllDemandReceiptPageExists" class="testCases.TC031_VerifyPrintAllDemandReceiptTest"/>
+        <method signature="TC032_VerifyReassessmentDiffTest.verify_ReassessmentDiffReportPageExists()[pri:0, instance:testCases.TC032_VerifyReassessmentDiffTest@3668d4]" name="verify_ReassessmentDiffReportPageExists" class="testCases.TC032_VerifyReassessmentDiffTest"/>
+        <method signature="TC033_VerifyChequeBouncedCollectionReportTest.verify_ChequeBouncedCollectionReportPageExists()[pri:0, instance:testCases.TC033_VerifyChequeBouncedCollectionReportTest@1c3b9394]" name="verify_ChequeBouncedCollectionReportPageExists" class="testCases.TC033_VerifyChequeBouncedCollectionReportTest"/>
+        <method signature="TC034_VerifyTaxCollectionReportTest.verify_TaxCollectionReportPageExists()[pri:0, instance:testCases.TC034_VerifyTaxCollectionReportTest@6f2cfcc2]" name="verify_TaxCollectionReportPageExists" class="testCases.TC034_VerifyTaxCollectionReportTest"/>
+        <method signature="TC035_VerifyApptiListTest.verify_ApptiFormListPageExists()[pri:0, instance:testCases.TC035_VerifyApptiListTest@7f6f61c8]" name="verify_ApptiFormListPageExists" class="testCases.TC035_VerifyApptiListTest"/>
+        <method signature="TC036_VerifyAppttiPendingReportTest.verify_AppttiPendingReportPageExists()[pri:0, instance:testCases.TC036_VerifyAppttiPendingReportTest@4c2cc639]" name="verify_AppttiPendingReportPageExists" class="testCases.TC036_VerifyAppttiPendingReportTest"/>
+        <method signature="TC037_VerifyApptiRejectListTest.verify_ApptiRejectListPageExists()[pri:0, instance:testCases.TC037_VerifyApptiRejectListTest@ccb4b1b]" name="verify_ApptiRejectListPageExists" class="testCases.TC037_VerifyApptiRejectListTest"/>
+        <method signature="TC038_VerifyTCVisitReportTest.verify_TCVisitReportPageExists()[pri:0, instance:testCases.TC038_VerifyTCVisitReportTest@4097cac]" name="verify_TCVisitReportPageExists" class="testCases.TC038_VerifyTCVisitReportTest"/>
+        <method signature="TC039_VerifyTCVisitSummaryTest.verify_TCVisitSummaryPageExists()[pri:0, instance:testCases.TC039_VerifyTCVisitSummaryTest@ec2cc4]" name="verify_TCVisitSummaryPageExists" class="testCases.TC039_VerifyTCVisitSummaryTest"/>
+        <method signature="TC040_VerifyPropertyWiseTCVisitTest.verify_PropertyWiseTCVisitPageExists()[pri:0, instance:testCases.TC040_VerifyPropertyWiseTCVisitTest@2a5b3fee]" name="verify_PropertyWiseTCVisitPageExists" class="testCases.TC040_VerifyPropertyWiseTCVisitTest"/>
+        <method signature="TC041_VerifyTLVisitReportTest.verify_TLVisitReportPageExists()[pri:0, instance:testCases.TC041_VerifyTLVisitReportTest@7c1e2a2d]" name="verify_TLVisitReportPageExists" class="testCases.TC041_VerifyTLVisitReportTest"/>
+        <method signature="TC042_VerifyAllUpdationReportTest.verify_AllUpdationReportPageExists()[pri:0, instance:testCases.TC042_VerifyAllUpdationReportTest@333dd51e]" name="verify_AllUpdationReportPageExists" class="testCases.TC042_VerifyAllUpdationReportTest"/>
+        <method signature="TC043_VerifySurveyReportTest.verify_SurveyReportPageExists()[pri:0, instance:testCases.TC043_VerifySurveyReportTest@52d645b1]" name="verify_SurveyReportPageExists" class="testCases.TC043_VerifySurveyReportTest"/>
+        <method signature="TC044_VerifySurveySummaryReportTest.verify_SurveySummaryReportPageExists()[pri:0, instance:testCases.TC044_VerifySurveySummaryReportTest@2101b44a]" name="verify_SurveySummaryReportPageExists" class="testCases.TC044_VerifySurveySummaryReportTest"/>
+        <method signature="TC045_VerifySurveyTeamSummaryTest.verify_SurveyTeamSummaryPageExists()[pri:0, instance:testCases.TC045_VerifySurveyTeamSummaryTest@2cc3ad05]" name="verify_SurveyTeamSummaryPageExists" class="testCases.TC045_VerifySurveyTeamSummaryTest"/>
+        <method signature="TC046_VerifySurveyAssessedListTest.verify_SurveyAssessedListPageExists()[pri:0, instance:testCases.TC046_VerifySurveyAssessedListTest@710b18a6]" name="verify_SurveyAssessedListPageExists" class="testCases.TC046_VerifySurveyAssessedListTest"/>
+        <method signature="TC047_VerifySurveyAssessedReportTest.verify_SurveyAssessedReportPageExists()[pri:0, instance:testCases.TC047_VerifySurveyAssessedReportTest@119020fb]" name="verify_SurveyAssessedReportPageExists" class="testCases.TC047_VerifySurveyAssessedReportTest"/>
+        <method signature="TC048_VerifyWardWiseSurveyReportTest.verify_WardWiseSurveyReportPageExists()[pri:0, instance:testCases.TC048_VerifyWardWiseSurveyReportTest@3d9f6567]" name="verify_WardWiseSurveyReportPageExists" class="testCases.TC048_VerifyWardWiseSurveyReportTest"/>
+        <method signature="TC049_VerifySurveyPendingReportTest.verify_SurveyPendingReportPageExists()[pri:0, instance:testCases.TC049_VerifySurveyPendingReportTest@c055c54]" name="verify_SurveyPendingReportPageExists" class="testCases.TC049_VerifySurveyPendingReportTest"/>
+        <method signature="TC050_VerifySurveyLevelSummaryReportTest.verify_SurveyLevelSummaryReportPageExists()[pri:0, instance:testCases.TC050_VerifySurveyLevelSummaryReportTest@25e2ab5a]" name="verify_SurveyLevelSummaryReportPageExists" class="testCases.TC050_VerifySurveyLevelSummaryReportTest"/>
+        <method signature="TC051_VerifyUserWiseForwardSummaryTest.verify_UserWiseForwardSummaryPageExists()[pri:0, instance:testCases.TC051_VerifyUserWiseForwardSummaryTest@35e5d0e5]" name="verify_UserWiseForwardSummaryPageExists" class="testCases.TC051_VerifyUserWiseForwardSummaryTest"/>
+        <method signature="TC052_VerifyUserWiseSurveyEditReportTest.verify_UserWiseSurveyEditReportPageExists()[pri:0, instance:testCases.TC052_VerifyUserWiseSurveyEditReportTest@73173f63]" name="verify_UserWiseSurveyEditReportPageExists" class="testCases.TC052_VerifyUserWiseSurveyEditReportTest"/>
+        <method signature="TC053_VerifySurveyModificationReportTest.verify_SurveyModificationReportPageExists()[pri:0, instance:testCases.TC053_VerifySurveyModificationReportTest@55562aa9]" name="verify_SurveyModificationReportPageExists" class="testCases.TC053_VerifySurveyModificationReportTest"/>
+        <method signature="TC054_VerifySurveyGeotaggingReportTest.verify_SurveyGeotaggingReportPageExists()[pri:0, instance:testCases.TC054_VerifySurveyGeotaggingReportTest@655ef322]" name="verify_SurveyGeotaggingReportPageExists" class="testCases.TC054_VerifySurveyGeotaggingReportTest"/>
+        <method signature="TC055_VerifyExPartySurveyNoticeTest.verify_ExPartySurveyNoticePageExists()[pri:0, instance:testCases.TC055_VerifyExPartySurveyNoticeTest@7e276594]" name="verify_ExPartySurveyNoticePageExists" class="testCases.TC055_VerifyExPartySurveyNoticeTest"/>
       </group> <!-- Regression -->
+      <group name="Datadriven">
+        <method signature="TC002_LoginDDTTest.verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_LoginDDTTest@2dd29a59]" name="verify_loginDDT" class="testCases.TC002_LoginDDTTest"/>
+      </group> <!-- Datadriven -->
     </groups>
-    <test started-at="2026-04-04T16:15:28 IST" name="Test" finished-at="2026-04-04T16:15:52 IST" duration-ms="23993">
-      <class name="testCases.TC038_VerifyTCVisitReportTest">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC038_VerifyTCVisitReportTest@51972dc7]" started-at="2026-04-04T16:15:28 IST" name="setup" finished-at="2026-04-04T16:15:33 IST" duration-ms="5329" status="PASS">
+    <test started-at="2026-04-13T10:49:15 IST" name="Test" finished-at="2026-04-13T11:18:08 IST" duration-ms="1732966">
+      <class name="testCases.TC001_LoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC001_LoginTest@fcb4004]" started-at="2026-04-13T10:49:16 IST" name="setup" finished-at="2026-04-13T10:49:34 IST" duration-ms="18231" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -32,15 +194,1562 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verify_TCVisitReportPageExists()[pri:0, instance:testCases.TC038_VerifyTCVisitReportTest@51972dc7]" started-at="2026-04-04T16:15:33 IST" name="verify_TCVisitReportPageExists" finished-at="2026-04-04T16:15:51 IST" duration-ms="17863" status="PASS">
+        <test-method signature="verify_login()[pri:0, instance:testCases.TC001_LoginTest@fcb4004]" started-at="2026-04-13T10:49:34 IST" name="verify_login" finished-at="2026-04-13T10:49:42 IST" duration-ms="7733" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_login -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC001_LoginTest@fcb4004]" started-at="2026-04-13T10:49:42 IST" name="tearDown" finished-at="2026-04-13T10:49:45 IST" duration-ms="2958" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC001_LoginTest -->
+      <class name="testCases.TC054_VerifySurveyGeotaggingReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC054_VerifySurveyGeotaggingReportTest@655ef322]" started-at="2026-04-13T11:17:11 IST" name="setup" finished-at="2026-04-13T11:17:18 IST" duration-ms="7263" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_SurveyGeotaggingReportPageExists()[pri:0, instance:testCases.TC054_VerifySurveyGeotaggingReportTest@655ef322]" started-at="2026-04-13T11:17:18 IST" name="verify_SurveyGeotaggingReportPageExists" finished-at="2026-04-13T11:17:40 IST" duration-ms="21504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_SurveyGeotaggingReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC054_VerifySurveyGeotaggingReportTest@655ef322]" started-at="2026-04-13T11:17:40 IST" name="tearDown" finished-at="2026-04-13T11:17:40 IST" duration-ms="960" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC054_VerifySurveyGeotaggingReportTest -->
+      <class name="testCases.TC011_LegacyEntryTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC011_LegacyEntryTest@3b0c9195]" started-at="2026-04-13T10:55:25 IST" name="setup" finished-at="2026-04-13T10:55:31 IST" duration-ms="6493" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_LegacyEntryPage()[pri:0, instance:testCases.TC011_LegacyEntryTest@3b0c9195]" started-at="2026-04-13T10:55:31 IST" name="verify_LegacyEntryPage" finished-at="2026-04-13T10:56:01 IST" duration-ms="29629" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_LegacyEntryPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC011_LegacyEntryTest@3b0c9195]" started-at="2026-04-13T10:56:01 IST" name="tearDown" finished-at="2026-04-13T10:56:02 IST" duration-ms="1010" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC011_LegacyEntryTest -->
+      <class name="testCases.TC043_VerifySurveyReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC043_VerifySurveyReportTest@52d645b1]" started-at="2026-04-13T11:10:36 IST" name="setup" finished-at="2026-04-13T11:10:43 IST" duration-ms="6697" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_SurveyReportPageExists()[pri:0, instance:testCases.TC043_VerifySurveyReportTest@52d645b1]" started-at="2026-04-13T11:10:43 IST" name="verify_SurveyReportPageExists" finished-at="2026-04-13T11:11:05 IST" duration-ms="22164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_SurveyReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC043_VerifySurveyReportTest@52d645b1]" started-at="2026-04-13T11:11:05 IST" name="tearDown" finished-at="2026-04-13T11:11:06 IST" duration-ms="793" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC043_VerifySurveyReportTest -->
+      <class name="testCases.TC037_VerifyApptiRejectListTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC037_VerifyApptiRejectListTest@ccb4b1b]" started-at="2026-04-13T11:07:35 IST" name="setup" finished-at="2026-04-13T11:07:42 IST" duration-ms="6558" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_ApptiRejectListPageExists()[pri:0, instance:testCases.TC037_VerifyApptiRejectListTest@ccb4b1b]" started-at="2026-04-13T11:07:42 IST" name="verify_ApptiRejectListPageExists" finished-at="2026-04-13T11:08:01 IST" duration-ms="19426" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_ApptiRejectListPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC037_VerifyApptiRejectListTest@ccb4b1b]" started-at="2026-04-13T11:08:01 IST" name="tearDown" finished-at="2026-04-13T11:08:02 IST" duration-ms="734" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC037_VerifyApptiRejectListTest -->
+      <class name="testCases.TC004_VerifyActTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC004_VerifyActTest@53142455]" started-at="2026-04-13T10:53:02 IST" name="setup" finished-at="2026-04-13T10:53:08 IST" duration-ms="6304" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_ActPageIsExists()[pri:0, instance:testCases.TC004_VerifyActTest@53142455]" started-at="2026-04-13T10:53:08 IST" name="verify_ActPageIsExists" finished-at="2026-04-13T10:53:12 IST" duration-ms="4255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_ActPageIsExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC004_VerifyActTest@53142455]" started-at="2026-04-13T10:53:12 IST" name="tearDown" finished-at="2026-04-13T10:53:13 IST" duration-ms="707" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC004_VerifyActTest -->
+      <class name="testCases.TC048_VerifyWardWiseSurveyReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC048_VerifyWardWiseSurveyReportTest@3d9f6567]" started-at="2026-04-13T11:13:21 IST" name="setup" finished-at="2026-04-13T11:13:28 IST" duration-ms="6786" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_WardWiseSurveyReportPageExists()[pri:0, instance:testCases.TC048_VerifyWardWiseSurveyReportTest@3d9f6567]" started-at="2026-04-13T11:13:28 IST" name="verify_WardWiseSurveyReportPageExists" finished-at="2026-04-13T11:13:58 IST" duration-ms="29981" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_WardWiseSurveyReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC048_VerifyWardWiseSurveyReportTest@3d9f6567]" started-at="2026-04-13T11:13:58 IST" name="tearDown" finished-at="2026-04-13T11:13:59 IST" duration-ms="866" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC048_VerifyWardWiseSurveyReportTest -->
+      <class name="testCases.TC027_VerifyTransactionDeactivateReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC027_VerifyTransactionDeactivateReportTest@c35172e]" started-at="2026-04-13T11:02:35 IST" name="setup" finished-at="2026-04-13T11:02:42 IST" duration-ms="6421" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_TransactionDeactivateReportPageExists()[pri:0, instance:testCases.TC027_VerifyTransactionDeactivateReportTest@c35172e]" started-at="2026-04-13T11:02:42 IST" name="verify_TransactionDeactivateReportPageExists" finished-at="2026-04-13T11:03:08 IST" duration-ms="25992" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_TransactionDeactivateReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC027_VerifyTransactionDeactivateReportTest@c35172e]" started-at="2026-04-13T11:03:08 IST" name="tearDown" finished-at="2026-04-13T11:03:08 IST" duration-ms="691" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC027_VerifyTransactionDeactivateReportTest -->
+      <class name="testCases.TC006_VerifyContactTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC006_VerifyContactTest@7966baa7]" started-at="2026-04-13T10:53:24 IST" name="setup" finished-at="2026-04-13T10:53:30 IST" duration-ms="5934" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_ContactPageIsExists()[pri:0, instance:testCases.TC006_VerifyContactTest@7966baa7]" started-at="2026-04-13T10:53:30 IST" name="verify_ContactPageIsExists" finished-at="2026-04-13T10:53:35 IST" duration-ms="5160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_ContactPageIsExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC006_VerifyContactTest@7966baa7]" started-at="2026-04-13T10:53:35 IST" name="tearDown" finished-at="2026-04-13T10:53:36 IST" duration-ms="628" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC006_VerifyContactTest -->
+      <class name="testCases.TC051_VerifyUserWiseForwardSummaryTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC051_VerifyUserWiseForwardSummaryTest@35e5d0e5]" started-at="2026-04-13T11:15:16 IST" name="setup" finished-at="2026-04-13T11:15:23 IST" duration-ms="6426" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_UserWiseForwardSummaryPageExists()[pri:0, instance:testCases.TC051_VerifyUserWiseForwardSummaryTest@35e5d0e5]" started-at="2026-04-13T11:15:23 IST" name="verify_UserWiseForwardSummaryPageExists" finished-at="2026-04-13T11:15:54 IST" duration-ms="30900" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_UserWiseForwardSummaryPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC051_VerifyUserWiseForwardSummaryTest@35e5d0e5]" started-at="2026-04-13T11:15:54 IST" name="tearDown" finished-at="2026-04-13T11:15:54 IST" duration-ms="844" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC051_VerifyUserWiseForwardSummaryTest -->
+      <class name="testCases.TC045_VerifySurveyTeamSummaryTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC045_VerifySurveyTeamSummaryTest@2cc3ad05]" started-at="2026-04-13T11:11:44 IST" name="setup" finished-at="2026-04-13T11:11:53 IST" duration-ms="8393" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_SurveyTeamSummaryPageExists()[pri:0, instance:testCases.TC045_VerifySurveyTeamSummaryTest@2cc3ad05]" started-at="2026-04-13T11:11:53 IST" name="verify_SurveyTeamSummaryPageExists" finished-at="2026-04-13T11:12:23 IST" duration-ms="30543" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_SurveyTeamSummaryPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC045_VerifySurveyTeamSummaryTest@2cc3ad05]" started-at="2026-04-13T11:12:23 IST" name="tearDown" finished-at="2026-04-13T11:12:24 IST" duration-ms="706" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC045_VerifySurveyTeamSummaryTest -->
+      <class name="testCases.TC030_VerifyPropertyWiseDCBTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC030_VerifyPropertyWiseDCBTest@4566d049]" started-at="2026-04-13T11:04:06 IST" name="setup" finished-at="2026-04-13T11:04:14 IST" duration-ms="8141" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_DCBReportPageExists()[pri:0, instance:testCases.TC030_VerifyPropertyWiseDCBTest@4566d049]" started-at="2026-04-13T11:04:14 IST" name="verify_DCBReportPageExists" finished-at="2026-04-13T11:04:35 IST" duration-ms="20646" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_DCBReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC030_VerifyPropertyWiseDCBTest@4566d049]" started-at="2026-04-13T11:04:35 IST" name="tearDown" finished-at="2026-04-13T11:04:36 IST" duration-ms="820" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC030_VerifyPropertyWiseDCBTest -->
+      <class name="testCases.TC019_VerifyHTaxLastPaymentUpdateTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC019_VerifyHTaxLastPaymentUpdateTest@5cbe877d]" started-at="2026-04-13T10:58:57 IST" name="setup" finished-at="2026-04-13T10:59:04 IST" duration-ms="6675" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_PropertyListPageExists()[pri:0, instance:testCases.TC019_VerifyHTaxLastPaymentUpdateTest@5cbe877d]" started-at="2026-04-13T10:59:04 IST" name="verify_PropertyListPageExists" finished-at="2026-04-13T10:59:21 IST" duration-ms="17390" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_PropertyListPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC019_VerifyHTaxLastPaymentUpdateTest@5cbe877d]" started-at="2026-04-13T10:59:21 IST" name="tearDown" finished-at="2026-04-13T10:59:22 IST" duration-ms="819" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC019_VerifyHTaxLastPaymentUpdateTest -->
+      <class name="testCases.TC046_VerifySurveyAssessedListTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC046_VerifySurveyAssessedListTest@710b18a6]" started-at="2026-04-13T11:12:24 IST" name="setup" finished-at="2026-04-13T11:12:31 IST" duration-ms="6581" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_SurveyAssessedListPageExists()[pri:0, instance:testCases.TC046_VerifySurveyAssessedListTest@710b18a6]" started-at="2026-04-13T11:12:31 IST" name="verify_SurveyAssessedListPageExists" finished-at="2026-04-13T11:12:50 IST" duration-ms="19472" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_SurveyAssessedListPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC046_VerifySurveyAssessedListTest@710b18a6]" started-at="2026-04-13T11:12:50 IST" name="tearDown" finished-at="2026-04-13T11:12:51 IST" duration-ms="907" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC046_VerifySurveyAssessedListTest -->
+      <class name="testCases.TC002_LoginDDTTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_LoginDDTTest@2dd29a59]" started-at="2026-04-13T10:49:45 IST" name="setup" finished-at="2026-04-13T10:49:53 IST" duration-ms="7482" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_LoginDDTTest@2dd29a59]" started-at="2026-04-13T10:49:57 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-04-13T10:50:05 IST" duration-ms="7116" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[super_admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Valid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_loginDDT -->
+        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_LoginDDTTest@2dd29a59]" started-at="2026-04-13T10:50:05 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-04-13T10:50:20 IST" duration-ms="15761" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_loginDDT -->
+        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_LoginDDTTest@2dd29a59]" started-at="2026-04-13T10:50:20 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-04-13T10:50:32 IST" duration-ms="12159" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_loginDDT -->
+        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_LoginDDTTest@2dd29a59]" started-at="2026-04-13T10:50:32 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-04-13T10:50:45 IST" duration-ms="12559" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_loginDDT -->
+        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_LoginDDTTest@2dd29a59]" started-at="2026-04-13T10:50:45 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-04-13T10:50:57 IST" duration-ms="12134" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[super_admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1234]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_loginDDT -->
+        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_LoginDDTTest@2dd29a59]" started-at="2026-04-13T10:50:57 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-04-13T10:51:09 IST" duration-ms="12086" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1234]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_loginDDT -->
+        <test-method signature="verify_loginDDT(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_LoginDDTTest@2dd29a59]" started-at="2026-04-13T10:51:09 IST" name="verify_loginDDT" data-provider="LoginData" finished-at="2026-04-13T10:51:21 IST" duration-ms="11922" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1234]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Invalid]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_loginDDT -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC002_LoginDDTTest@2dd29a59]" started-at="2026-04-13T10:51:21 IST" name="tearDown" finished-at="2026-04-13T10:51:22 IST" duration-ms="883" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC002_LoginDDTTest -->
+      <class name="testCases.TC053_VerifySurveyModificationReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC053_VerifySurveyModificationReportTest@55562aa9]" started-at="2026-04-13T11:16:32 IST" name="setup" finished-at="2026-04-13T11:16:39 IST" duration-ms="6797" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_SurveyModificationReportPageExists()[pri:0, instance:testCases.TC053_VerifySurveyModificationReportTest@55562aa9]" started-at="2026-04-13T11:16:39 IST" name="verify_SurveyModificationReportPageExists" finished-at="2026-04-13T11:17:10 IST" duration-ms="30767" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_SurveyModificationReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC053_VerifySurveyModificationReportTest@55562aa9]" started-at="2026-04-13T11:17:10 IST" name="tearDown" finished-at="2026-04-13T11:17:11 IST" duration-ms="761" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC053_VerifySurveyModificationReportTest -->
+      <class name="testCases.TC029_VerifyPrintAllPaymentReceiptTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC029_VerifyPrintAllPaymentReceiptTest@3cc41abc]" started-at="2026-04-13T11:03:43 IST" name="setup" finished-at="2026-04-13T11:03:50 IST" duration-ms="6605" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_PrintAllPaymentReceiptPageExists()[pri:0, instance:testCases.TC029_VerifyPrintAllPaymentReceiptTest@3cc41abc]" started-at="2026-04-13T11:03:50 IST" name="verify_PrintAllPaymentReceiptPageExists" finished-at="2026-04-13T11:04:05 IST" duration-ms="15374" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_PrintAllPaymentReceiptPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC029_VerifyPrintAllPaymentReceiptTest@3cc41abc]" started-at="2026-04-13T11:04:05 IST" name="tearDown" finished-at="2026-04-13T11:04:06 IST" duration-ms="778" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC029_VerifyPrintAllPaymentReceiptTest -->
+      <class name="testCases.TC016_VerifyUpdateOwnerDetailsTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC016_VerifyUpdateOwnerDetailsTest@8c11eee]" started-at="2026-04-13T10:57:46 IST" name="setup" finished-at="2026-04-13T10:57:54 IST" duration-ms="7600" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_PropertyListPageExists()[pri:0, instance:testCases.TC016_VerifyUpdateOwnerDetailsTest@8c11eee]" started-at="2026-04-13T10:57:54 IST" name="verify_PropertyListPageExists" finished-at="2026-04-13T10:58:11 IST" duration-ms="16883" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_PropertyListPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC016_VerifyUpdateOwnerDetailsTest@8c11eee]" started-at="2026-04-13T10:58:11 IST" name="tearDown" finished-at="2026-04-13T10:58:11 IST" duration-ms="771" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC016_VerifyUpdateOwnerDetailsTest -->
+      <class name="testCases.TC013_VerifyDocUploadTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC013_VerifyDocUploadTest@2c7b5824]" started-at="2026-04-13T10:56:27 IST" name="setup" finished-at="2026-04-13T10:56:35 IST" duration-ms="7768" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_PropertyListPageExists()[pri:0, instance:testCases.TC013_VerifyDocUploadTest@2c7b5824]" started-at="2026-04-13T10:56:35 IST" name="verify_PropertyListPageExists" finished-at="2026-04-13T10:56:53 IST" duration-ms="17437" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_PropertyListPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC013_VerifyDocUploadTest@2c7b5824]" started-at="2026-04-13T10:56:53 IST" name="tearDown" finished-at="2026-04-13T10:56:55 IST" duration-ms="2379" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC013_VerifyDocUploadTest -->
+      <class name="testCases.TC005_VerifyGalleryTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC005_VerifyGalleryTest@40dff0b7]" started-at="2026-04-13T10:53:13 IST" name="setup" finished-at="2026-04-13T10:53:19 IST" duration-ms="6558" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_GalleryPageIsExists()[pri:0, instance:testCases.TC005_VerifyGalleryTest@40dff0b7]" started-at="2026-04-13T10:53:19 IST" name="verify_GalleryPageIsExists" finished-at="2026-04-13T10:53:24 IST" duration-ms="4195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_GalleryPageIsExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC005_VerifyGalleryTest@40dff0b7]" started-at="2026-04-13T10:53:24 IST" name="tearDown" finished-at="2026-04-13T10:53:24 IST" duration-ms="636" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC005_VerifyGalleryTest -->
+      <class name="testCases.TC033_VerifyChequeBouncedCollectionReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC033_VerifyChequeBouncedCollectionReportTest@1c3b9394]" started-at="2026-04-13T11:05:33 IST" name="setup" finished-at="2026-04-13T11:05:46 IST" duration-ms="12915" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_ChequeBouncedCollectionReportPageExists()[pri:0, instance:testCases.TC033_VerifyChequeBouncedCollectionReportTest@1c3b9394]" started-at="2026-04-13T11:05:46 IST" name="verify_ChequeBouncedCollectionReportPageExists" finished-at="2026-04-13T11:06:09 IST" duration-ms="22647" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_ChequeBouncedCollectionReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC033_VerifyChequeBouncedCollectionReportTest@1c3b9394]" started-at="2026-04-13T11:06:09 IST" name="tearDown" finished-at="2026-04-13T11:06:10 IST" duration-ms="871" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC033_VerifyChequeBouncedCollectionReportTest -->
+      <class name="testCases.TC008_VerifyHouseTaxEntryTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC008_VerifyHouseTaxEntryTest@1253e7cb]" started-at="2026-04-13T10:53:48 IST" name="setup" finished-at="2026-04-13T10:53:55 IST" duration-ms="6567" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_HouseTaxEntryPageIsExists()[pri:0, instance:testCases.TC008_VerifyHouseTaxEntryTest@1253e7cb]" started-at="2026-04-13T10:53:55 IST" name="verify_HouseTaxEntryPageIsExists" finished-at="2026-04-13T10:54:11 IST" duration-ms="15943" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_HouseTaxEntryPageIsExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC008_VerifyHouseTaxEntryTest@1253e7cb]" started-at="2026-04-13T10:54:11 IST" name="tearDown" finished-at="2026-04-13T10:54:12 IST" duration-ms="785" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC008_VerifyHouseTaxEntryTest -->
+      <class name="testCases.TC009_HouseTaxEntryTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC009_HouseTaxEntryTest@2d36e77e]" started-at="2026-04-13T10:54:12 IST" name="setup" finished-at="2026-04-13T10:54:19 IST" duration-ms="7045" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_HouseTaxEntryPage()[pri:0, instance:testCases.TC009_HouseTaxEntryTest@2d36e77e]" started-at="2026-04-13T10:54:19 IST" name="verify_HouseTaxEntryPage" finished-at="2026-04-13T10:55:01 IST" duration-ms="42195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_HouseTaxEntryPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC009_HouseTaxEntryTest@2d36e77e]" started-at="2026-04-13T10:55:01 IST" name="tearDown" finished-at="2026-04-13T10:55:02 IST" duration-ms="749" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC009_HouseTaxEntryTest -->
+      <class name="testCases.TC023_VerifySAFReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC023_VerifySAFReportTest@5829e4f4]" started-at="2026-04-13T11:00:48 IST" name="setup" finished-at="2026-04-13T11:00:54 IST" duration-ms="6582" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_SAFReportPageExists()[pri:0, instance:testCases.TC023_VerifySAFReportTest@5829e4f4]" started-at="2026-04-13T11:00:54 IST" name="verify_SAFReportPageExists" finished-at="2026-04-13T11:01:06 IST" duration-ms="11840" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_SAFReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC023_VerifySAFReportTest@5829e4f4]" started-at="2026-04-13T11:01:06 IST" name="tearDown" finished-at="2026-04-13T11:01:07 IST" duration-ms="1285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC023_VerifySAFReportTest -->
+      <class name="testCases.TC020_VerifyCounterReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC020_VerifyCounterReportTest@5c08c46a]" started-at="2026-04-13T10:59:22 IST" name="setup" finished-at="2026-04-13T10:59:30 IST" duration-ms="7716" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_CounterReportPageExists()[pri:0, instance:testCases.TC020_VerifyCounterReportTest@5c08c46a]" started-at="2026-04-13T10:59:30 IST" name="verify_CounterReportPageExists" finished-at="2026-04-13T10:59:55 IST" duration-ms="25445" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_CounterReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC020_VerifyCounterReportTest@5c08c46a]" started-at="2026-04-13T10:59:55 IST" name="tearDown" finished-at="2026-04-13T10:59:56 IST" duration-ms="762" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC020_VerifyCounterReportTest -->
+      <class name="testCases.TC049_VerifySurveyPendingReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC049_VerifySurveyPendingReportTest@c055c54]" started-at="2026-04-13T11:13:59 IST" name="setup" finished-at="2026-04-13T11:14:05 IST" duration-ms="6469" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_SurveyPendingReportPageExists()[pri:0, instance:testCases.TC049_VerifySurveyPendingReportTest@c055c54]" started-at="2026-04-13T11:14:05 IST" name="verify_SurveyPendingReportPageExists" finished-at="2026-04-13T11:14:36 IST" duration-ms="30555" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_SurveyPendingReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC049_VerifySurveyPendingReportTest@c055c54]" started-at="2026-04-13T11:14:36 IST" name="tearDown" finished-at="2026-04-13T11:14:37 IST" duration-ms="761" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC049_VerifySurveyPendingReportTest -->
+      <class name="testCases.TC026_VerifyULBReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC026_VerifyULBReportTest@1b2c4efb]" started-at="2026-04-13T11:02:16 IST" name="setup" finished-at="2026-04-13T11:02:22 IST" duration-ms="6895" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_AllModuleReportPageExists()[pri:0, instance:testCases.TC026_VerifyULBReportTest@1b2c4efb]" started-at="2026-04-13T11:02:22 IST" name="verify_AllModuleReportPageExists" finished-at="2026-04-13T11:02:34 IST" duration-ms="11874" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_AllModuleReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC026_VerifyULBReportTest@1b2c4efb]" started-at="2026-04-13T11:02:34 IST" name="tearDown" finished-at="2026-04-13T11:02:35 IST" duration-ms="871" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC026_VerifyULBReportTest -->
+      <class name="testCases.TC014_VerifyUpdatePropertyDetailsTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC014_VerifyUpdatePropertyDetailsTest@302a07d]" started-at="2026-04-13T10:56:55 IST" name="setup" finished-at="2026-04-13T10:57:02 IST" duration-ms="6777" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_PropertyListPageExists()[pri:0, instance:testCases.TC014_VerifyUpdatePropertyDetailsTest@302a07d]" started-at="2026-04-13T10:57:02 IST" name="verify_PropertyListPageExists" finished-at="2026-04-13T10:57:18 IST" duration-ms="15849" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_PropertyListPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC014_VerifyUpdatePropertyDetailsTest@302a07d]" started-at="2026-04-13T10:57:18 IST" name="tearDown" finished-at="2026-04-13T10:57:19 IST" duration-ms="1532" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC014_VerifyUpdatePropertyDetailsTest -->
+      <class name="testCases.TC038_VerifyTCVisitReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC038_VerifyTCVisitReportTest@4097cac]" started-at="2026-04-13T11:08:02 IST" name="setup" finished-at="2026-04-13T11:08:08 IST" duration-ms="5934" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_TCVisitReportPageExists()[pri:0, instance:testCases.TC038_VerifyTCVisitReportTest@4097cac]" started-at="2026-04-13T11:08:08 IST" name="verify_TCVisitReportPageExists" finished-at="2026-04-13T11:08:28 IST" duration-ms="19756" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verify_TCVisitReportPageExists -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC038_VerifyTCVisitReportTest@51972dc7]" started-at="2026-04-04T16:15:51 IST" name="tearDown" finished-at="2026-04-04T16:15:52 IST" duration-ms="375" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC038_VerifyTCVisitReportTest@4097cac]" started-at="2026-04-13T11:08:28 IST" name="tearDown" finished-at="2026-04-13T11:08:28 IST" duration-ms="753" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- testCases.TC038_VerifyTCVisitReportTest -->
+      <class name="testCases.TC035_VerifyApptiListTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC035_VerifyApptiListTest@7f6f61c8]" started-at="2026-04-13T11:06:34 IST" name="setup" finished-at="2026-04-13T11:06:40 IST" duration-ms="6247" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_ApptiFormListPageExists()[pri:0, instance:testCases.TC035_VerifyApptiListTest@7f6f61c8]" started-at="2026-04-13T11:06:40 IST" name="verify_ApptiFormListPageExists" finished-at="2026-04-13T11:06:57 IST" duration-ms="16907" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_ApptiFormListPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC035_VerifyApptiListTest@7f6f61c8]" started-at="2026-04-13T11:06:57 IST" name="tearDown" finished-at="2026-04-13T11:06:57 IST" duration-ms="736" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC035_VerifyApptiListTest -->
+      <class name="testCases.TC028_VerifyAllModuleTCSummaryTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC028_VerifyAllModuleTCSummaryTest@c2db68f]" started-at="2026-04-13T11:03:08 IST" name="setup" finished-at="2026-04-13T11:03:17 IST" duration-ms="8444" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_AllModuleOperatorWiseCollectionPageExists()[pri:0, instance:testCases.TC028_VerifyAllModuleTCSummaryTest@c2db68f]" started-at="2026-04-13T11:03:17 IST" name="verify_AllModuleOperatorWiseCollectionPageExists" finished-at="2026-04-13T11:03:42 IST" duration-ms="25633" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_AllModuleOperatorWiseCollectionPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC028_VerifyAllModuleTCSummaryTest@c2db68f]" started-at="2026-04-13T11:03:42 IST" name="tearDown" finished-at="2026-04-13T11:03:43 IST" duration-ms="791" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC028_VerifyAllModuleTCSummaryTest -->
+      <class name="testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest@4218500f]" started-at="2026-04-13T11:01:07 IST" name="setup" finished-at="2026-04-13T11:01:14 IST" duration-ms="6758" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_WardWiseCollectionReportPageExists()[pri:0, instance:testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest@4218500f]" started-at="2026-04-13T11:01:14 IST" name="verify_WardWiseCollectionReportPageExists" finished-at="2026-04-13T11:01:40 IST" duration-ms="25469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_WardWiseCollectionReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest@4218500f]" started-at="2026-04-13T11:01:40 IST" name="tearDown" finished-at="2026-04-13T11:01:40 IST" duration-ms="739" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest -->
+      <class name="testCases.TC050_VerifySurveyLevelSummaryReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC050_VerifySurveyLevelSummaryReportTest@25e2ab5a]" started-at="2026-04-13T11:14:37 IST" name="setup" finished-at="2026-04-13T11:14:43 IST" duration-ms="6408" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_SurveyLevelSummaryReportPageExists()[pri:0, instance:testCases.TC050_VerifySurveyLevelSummaryReportTest@25e2ab5a]" started-at="2026-04-13T11:14:43 IST" name="verify_SurveyLevelSummaryReportPageExists" finished-at="2026-04-13T11:15:16 IST" duration-ms="32486" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_SurveyLevelSummaryReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC050_VerifySurveyLevelSummaryReportTest@25e2ab5a]" started-at="2026-04-13T11:15:16 IST" name="tearDown" finished-at="2026-04-13T11:15:16 IST" duration-ms="737" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC050_VerifySurveyLevelSummaryReportTest -->
+      <class name="testCases.TC018_VerifyAdjustmentTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC018_VerifyAdjustmentTest@681a8b4e]" started-at="2026-04-13T10:58:33 IST" name="setup" finished-at="2026-04-13T10:58:40 IST" duration-ms="6700" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_PropertyListPageExists()[pri:0, instance:testCases.TC018_VerifyAdjustmentTest@681a8b4e]" started-at="2026-04-13T10:58:40 IST" name="verify_PropertyListPageExists" finished-at="2026-04-13T10:58:57 IST" duration-ms="16491" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_PropertyListPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC018_VerifyAdjustmentTest@681a8b4e]" started-at="2026-04-13T10:58:57 IST" name="tearDown" finished-at="2026-04-13T10:58:57 IST" duration-ms="762" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC018_VerifyAdjustmentTest -->
+      <class name="testCases.TC010_VerifyLegacyEntryTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC010_VerifyLegacyEntryTest@61c9c3fd]" started-at="2026-04-13T10:55:02 IST" name="setup" finished-at="2026-04-13T10:55:09 IST" duration-ms="7487" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_LegacyEntryPageIsExists()[pri:0, instance:testCases.TC010_VerifyLegacyEntryTest@61c9c3fd]" started-at="2026-04-13T10:55:09 IST" name="verify_LegacyEntryPageIsExists" finished-at="2026-04-13T10:55:24 IST" duration-ms="14619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_LegacyEntryPageIsExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC010_VerifyLegacyEntryTest@61c9c3fd]" started-at="2026-04-13T10:55:24 IST" name="tearDown" finished-at="2026-04-13T10:55:25 IST" duration-ms="935" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC010_VerifyLegacyEntryTest -->
+      <class name="testCases.TC047_VerifySurveyAssessedReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC047_VerifySurveyAssessedReportTest@119020fb]" started-at="2026-04-13T11:12:51 IST" name="setup" finished-at="2026-04-13T11:13:01 IST" duration-ms="10328" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_SurveyAssessedReportPageExists()[pri:0, instance:testCases.TC047_VerifySurveyAssessedReportTest@119020fb]" started-at="2026-04-13T11:13:01 IST" name="verify_SurveyAssessedReportPageExists" finished-at="2026-04-13T11:13:20 IST" duration-ms="19131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_SurveyAssessedReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC047_VerifySurveyAssessedReportTest@119020fb]" started-at="2026-04-13T11:13:20 IST" name="tearDown" finished-at="2026-04-13T11:13:21 IST" duration-ms="753" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC047_VerifySurveyAssessedReportTest -->
+      <class name="testCases.TC052_VerifyUserWiseSurveyEditReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC052_VerifyUserWiseSurveyEditReportTest@73173f63]" started-at="2026-04-13T11:15:54 IST" name="setup" finished-at="2026-04-13T11:16:01 IST" duration-ms="6357" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_UserWiseSurveyEditReportPageExists()[pri:0, instance:testCases.TC052_VerifyUserWiseSurveyEditReportTest@73173f63]" started-at="2026-04-13T11:16:01 IST" name="verify_UserWiseSurveyEditReportPageExists" finished-at="2026-04-13T11:16:32 IST" duration-ms="30962" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_UserWiseSurveyEditReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC052_VerifyUserWiseSurveyEditReportTest@73173f63]" started-at="2026-04-13T11:16:32 IST" name="tearDown" finished-at="2026-04-13T11:16:32 IST" duration-ms="695" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC052_VerifyUserWiseSurveyEditReportTest -->
+      <class name="testCases.TC042_VerifyAllUpdationReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC042_VerifyAllUpdationReportTest@333dd51e]" started-at="2026-04-13T11:09:59 IST" name="setup" finished-at="2026-04-13T11:10:05 IST" duration-ms="5734" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_AllUpdationReportPageExists()[pri:0, instance:testCases.TC042_VerifyAllUpdationReportTest@333dd51e]" started-at="2026-04-13T11:10:05 IST" name="verify_AllUpdationReportPageExists" finished-at="2026-04-13T11:10:35 IST" duration-ms="30749" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_AllUpdationReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC042_VerifyAllUpdationReportTest@333dd51e]" started-at="2026-04-13T11:10:35 IST" name="tearDown" finished-at="2026-04-13T11:10:36 IST" duration-ms="739" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC042_VerifyAllUpdationReportTest -->
+      <class name="testCases.TC032_VerifyReassessmentDiffTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC032_VerifyReassessmentDiffTest@3668d4]" started-at="2026-04-13T11:05:05 IST" name="setup" finished-at="2026-04-13T11:05:11 IST" duration-ms="6144" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_ReassessmentDiffReportPageExists()[pri:0, instance:testCases.TC032_VerifyReassessmentDiffTest@3668d4]" started-at="2026-04-13T11:05:11 IST" name="verify_ReassessmentDiffReportPageExists" finished-at="2026-04-13T11:05:32 IST" duration-ms="20731" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_ReassessmentDiffReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC032_VerifyReassessmentDiffTest@3668d4]" started-at="2026-04-13T11:05:32 IST" name="tearDown" finished-at="2026-04-13T11:05:33 IST" duration-ms="1244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC032_VerifyReassessmentDiffTest -->
+      <class name="testCases.TC012_VerifySearchPropertyTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC012_VerifySearchPropertyTest@366c4480]" started-at="2026-04-13T10:56:02 IST" name="setup" finished-at="2026-04-13T10:56:08 IST" duration-ms="6468" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_PropertyListPageExists()[pri:0, instance:testCases.TC012_VerifySearchPropertyTest@366c4480]" started-at="2026-04-13T10:56:08 IST" name="verify_PropertyListPageExists" finished-at="2026-04-13T10:56:26 IST" duration-ms="17791" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_PropertyListPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC012_VerifySearchPropertyTest@366c4480]" started-at="2026-04-13T10:56:26 IST" name="tearDown" finished-at="2026-04-13T10:56:27 IST" duration-ms="1314" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC012_VerifySearchPropertyTest -->
+      <class name="testCases.TC039_VerifyTCVisitSummaryTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC039_VerifyTCVisitSummaryTest@ec2cc4]" started-at="2026-04-13T11:08:28 IST" name="setup" finished-at="2026-04-13T11:08:35 IST" duration-ms="6424" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_TCVisitSummaryPageExists()[pri:0, instance:testCases.TC039_VerifyTCVisitSummaryTest@ec2cc4]" started-at="2026-04-13T11:08:35 IST" name="verify_TCVisitSummaryPageExists" finished-at="2026-04-13T11:08:54 IST" duration-ms="19057" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_TCVisitSummaryPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC039_VerifyTCVisitSummaryTest@ec2cc4]" started-at="2026-04-13T11:08:54 IST" name="tearDown" finished-at="2026-04-13T11:08:55 IST" duration-ms="886" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC039_VerifyTCVisitSummaryTest -->
+      <class name="testCases.TC040_VerifyPropertyWiseTCVisitTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC040_VerifyPropertyWiseTCVisitTest@2a5b3fee]" started-at="2026-04-13T11:08:55 IST" name="setup" finished-at="2026-04-13T11:09:01 IST" duration-ms="6617" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_PropertyWiseTCVisitPageExists()[pri:0, instance:testCases.TC040_VerifyPropertyWiseTCVisitTest@2a5b3fee]" started-at="2026-04-13T11:09:01 IST" name="verify_PropertyWiseTCVisitPageExists" finished-at="2026-04-13T11:09:31 IST" duration-ms="29471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_PropertyWiseTCVisitPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC040_VerifyPropertyWiseTCVisitTest@2a5b3fee]" started-at="2026-04-13T11:09:31 IST" name="tearDown" finished-at="2026-04-13T11:09:32 IST" duration-ms="723" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC040_VerifyPropertyWiseTCVisitTest -->
+      <class name="testCases.TC007_VerifyFeedbackTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC007_VerifyFeedbackTest@60975100]" started-at="2026-04-13T10:53:36 IST" name="setup" finished-at="2026-04-13T10:53:43 IST" duration-ms="7100" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_FeedbackPageIsExists()[pri:0, instance:testCases.TC007_VerifyFeedbackTest@60975100]" started-at="2026-04-13T10:53:43 IST" name="verify_FeedbackPageIsExists" finished-at="2026-04-13T10:53:48 IST" duration-ms="4516" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_FeedbackPageIsExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC007_VerifyFeedbackTest@60975100]" started-at="2026-04-13T10:53:48 IST" name="tearDown" finished-at="2026-04-13T10:53:48 IST" duration-ms="608" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC007_VerifyFeedbackTest -->
+      <class name="testCases.TC003_ApplySelfAssessmentTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC003_ApplySelfAssessmentTest@784c3487]" started-at="2026-04-13T10:51:22 IST" name="setup" finished-at="2026-04-13T10:51:29 IST" duration-ms="6907" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_applySelfAssessmentPage()[pri:0, instance:testCases.TC003_ApplySelfAssessmentTest@784c3487]" started-at="2026-04-13T10:51:29 IST" name="verify_applySelfAssessmentPage" finished-at="2026-04-13T10:53:01 IST" duration-ms="91834" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_applySelfAssessmentPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC003_ApplySelfAssessmentTest@784c3487]" started-at="2026-04-13T10:53:01 IST" name="tearDown" finished-at="2026-04-13T10:53:02 IST" duration-ms="754" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC003_ApplySelfAssessmentTest -->
+      <class name="testCases.TC015_VerifyLastPaymentUpdateTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC015_VerifyLastPaymentUpdateTest@5cdd09b1]" started-at="2026-04-13T10:57:19 IST" name="setup" finished-at="2026-04-13T10:57:28 IST" duration-ms="9095" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_PropertyListPageExists()[pri:0, instance:testCases.TC015_VerifyLastPaymentUpdateTest@5cdd09b1]" started-at="2026-04-13T10:57:28 IST" name="verify_PropertyListPageExists" finished-at="2026-04-13T10:57:45 IST" duration-ms="17064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_PropertyListPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC015_VerifyLastPaymentUpdateTest@5cdd09b1]" started-at="2026-04-13T10:57:45 IST" name="tearDown" finished-at="2026-04-13T10:57:46 IST" duration-ms="841" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC015_VerifyLastPaymentUpdateTest -->
+      <class name="testCases.TC025_VerifyPaymentModeWiseCollectionTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC025_VerifyPaymentModeWiseCollectionTest@4bff64c2]" started-at="2026-04-13T11:01:40 IST" name="setup" finished-at="2026-04-13T11:01:48 IST" duration-ms="7786" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_PaymentModeWiseCollectionPageExists()[pri:0, instance:testCases.TC025_VerifyPaymentModeWiseCollectionTest@4bff64c2]" started-at="2026-04-13T11:01:48 IST" name="verify_PaymentModeWiseCollectionPageExists" finished-at="2026-04-13T11:02:15 IST" duration-ms="26559" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_PaymentModeWiseCollectionPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC025_VerifyPaymentModeWiseCollectionTest@4bff64c2]" started-at="2026-04-13T11:02:15 IST" name="tearDown" finished-at="2026-04-13T11:02:16 IST" duration-ms="779" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC025_VerifyPaymentModeWiseCollectionTest -->
+      <class name="testCases.TC044_VerifySurveySummaryReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC044_VerifySurveySummaryReportTest@2101b44a]" started-at="2026-04-13T11:11:06 IST" name="setup" finished-at="2026-04-13T11:11:12 IST" duration-ms="6424" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_SurveySummaryReportPageExists()[pri:0, instance:testCases.TC044_VerifySurveySummaryReportTest@2101b44a]" started-at="2026-04-13T11:11:12 IST" name="verify_SurveySummaryReportPageExists" finished-at="2026-04-13T11:11:44 IST" duration-ms="31411" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_SurveySummaryReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC044_VerifySurveySummaryReportTest@2101b44a]" started-at="2026-04-13T11:11:44 IST" name="tearDown" finished-at="2026-04-13T11:11:44 IST" duration-ms="678" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC044_VerifySurveySummaryReportTest -->
+      <class name="testCases.TC022_VerifyDCBReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC022_VerifyDCBReportTest@708400f6]" started-at="2026-04-13T11:00:29 IST" name="setup" finished-at="2026-04-13T11:00:35 IST" duration-ms="6009" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_DCBULBWisePageExists()[pri:0, instance:testCases.TC022_VerifyDCBReportTest@708400f6]" started-at="2026-04-13T11:00:35 IST" name="verify_DCBULBWisePageExists" finished-at="2026-04-13T11:00:47 IST" duration-ms="12027" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_DCBULBWisePageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC022_VerifyDCBReportTest@708400f6]" started-at="2026-04-13T11:00:47 IST" name="tearDown" finished-at="2026-04-13T11:00:48 IST" duration-ms="914" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC022_VerifyDCBReportTest -->
+      <class name="testCases.TC036_VerifyAppttiPendingReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC036_VerifyAppttiPendingReportTest@4c2cc639]" started-at="2026-04-13T11:06:57 IST" name="setup" finished-at="2026-04-13T11:07:04 IST" duration-ms="6706" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_AppttiPendingReportPageExists()[pri:0, instance:testCases.TC036_VerifyAppttiPendingReportTest@4c2cc639]" started-at="2026-04-13T11:07:04 IST" name="verify_AppttiPendingReportPageExists" finished-at="2026-04-13T11:07:34 IST" duration-ms="30239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_AppttiPendingReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC036_VerifyAppttiPendingReportTest@4c2cc639]" started-at="2026-04-13T11:07:34 IST" name="tearDown" finished-at="2026-04-13T11:07:35 IST" duration-ms="871" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC036_VerifyAppttiPendingReportTest -->
+      <class name="testCases.TC041_VerifyTLVisitReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC041_VerifyTLVisitReportTest@7c1e2a2d]" started-at="2026-04-13T11:09:32 IST" name="setup" finished-at="2026-04-13T11:09:38 IST" duration-ms="6780" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_TLVisitReportPageExists()[pri:0, instance:testCases.TC041_VerifyTLVisitReportTest@7c1e2a2d]" started-at="2026-04-13T11:09:38 IST" name="verify_TLVisitReportPageExists" finished-at="2026-04-13T11:09:58 IST" duration-ms="19410" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_TLVisitReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC041_VerifyTLVisitReportTest@7c1e2a2d]" started-at="2026-04-13T11:09:58 IST" name="tearDown" finished-at="2026-04-13T11:09:59 IST" duration-ms="1116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC041_VerifyTLVisitReportTest -->
+      <class name="testCases.TC031_VerifyPrintAllDemandReceiptTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC031_VerifyPrintAllDemandReceiptTest@61ce23ac]" started-at="2026-04-13T11:04:36 IST" name="setup" finished-at="2026-04-13T11:04:42 IST" duration-ms="6475" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_PrintAllDemandReceiptPageExists()[pri:0, instance:testCases.TC031_VerifyPrintAllDemandReceiptTest@61ce23ac]" started-at="2026-04-13T11:04:42 IST" name="verify_PrintAllDemandReceiptPageExists" finished-at="2026-04-13T11:05:04 IST" duration-ms="22230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_PrintAllDemandReceiptPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC031_VerifyPrintAllDemandReceiptTest@61ce23ac]" started-at="2026-04-13T11:05:04 IST" name="tearDown" finished-at="2026-04-13T11:05:05 IST" duration-ms="772" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC031_VerifyPrintAllDemandReceiptTest -->
+      <class name="testCases.TC055_VerifyExPartySurveyNoticeTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC055_VerifyExPartySurveyNoticeTest@7e276594]" started-at="2026-04-13T11:17:40 IST" name="setup" finished-at="2026-04-13T11:17:47 IST" duration-ms="6200" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_ExPartySurveyNoticePageExists()[pri:0, instance:testCases.TC055_VerifyExPartySurveyNoticeTest@7e276594]" started-at="2026-04-13T11:17:47 IST" name="verify_ExPartySurveyNoticePageExists" finished-at="2026-04-13T11:18:07 IST" duration-ms="20717" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_ExPartySurveyNoticePageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC055_VerifyExPartySurveyNoticeTest@7e276594]" started-at="2026-04-13T11:18:07 IST" name="tearDown" finished-at="2026-04-13T11:18:08 IST" duration-ms="768" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC055_VerifyExPartySurveyNoticeTest -->
+      <class name="testCases.TC021_VerifyTCCollectionSummaryTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC021_VerifyTCCollectionSummaryTest@4cf8b2dc]" started-at="2026-04-13T10:59:56 IST" name="setup" finished-at="2026-04-13T11:00:03 IST" duration-ms="6529" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_TCCollectionSummaryPageExists()[pri:0, instance:testCases.TC021_VerifyTCCollectionSummaryTest@4cf8b2dc]" started-at="2026-04-13T11:00:03 IST" name="verify_TCCollectionSummaryPageExists" finished-at="2026-04-13T11:00:28 IST" duration-ms="25222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_TCCollectionSummaryPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC021_VerifyTCCollectionSummaryTest@4cf8b2dc]" started-at="2026-04-13T11:00:28 IST" name="tearDown" finished-at="2026-04-13T11:00:29 IST" duration-ms="806" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC021_VerifyTCCollectionSummaryTest -->
+      <class name="testCases.TC017_VerifyWardUpdateTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC017_VerifyWardUpdateTest@7e8dcdaa]" started-at="2026-04-13T10:58:11 IST" name="setup" finished-at="2026-04-13T10:58:17 IST" duration-ms="6050" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_PropertyListPageExists()[pri:0, instance:testCases.TC017_VerifyWardUpdateTest@7e8dcdaa]" started-at="2026-04-13T10:58:17 IST" name="verify_PropertyListPageExists" finished-at="2026-04-13T10:58:32 IST" duration-ms="14958" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_PropertyListPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC017_VerifyWardUpdateTest@7e8dcdaa]" started-at="2026-04-13T10:58:32 IST" name="tearDown" finished-at="2026-04-13T10:58:33 IST" duration-ms="1068" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC017_VerifyWardUpdateTest -->
+      <class name="testCases.TC034_VerifyTaxCollectionReportTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC034_VerifyTaxCollectionReportTest@6f2cfcc2]" started-at="2026-04-13T11:06:10 IST" name="setup" finished-at="2026-04-13T11:06:16 IST" duration-ms="6127" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_TaxCollectionReportPageExists()[pri:0, instance:testCases.TC034_VerifyTaxCollectionReportTest@6f2cfcc2]" started-at="2026-04-13T11:06:16 IST" name="verify_TaxCollectionReportPageExists" finished-at="2026-04-13T11:06:33 IST" duration-ms="17103" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_TaxCollectionReportPageExists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC034_VerifyTaxCollectionReportTest@6f2cfcc2]" started-at="2026-04-13T11:06:33 IST" name="tearDown" finished-at="2026-04-13T11:06:34 IST" duration-ms="728" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC034_VerifyTaxCollectionReportTest -->
     </test> <!-- Test -->
   </suite> <!-- Master Suite -->
 </testng-results>

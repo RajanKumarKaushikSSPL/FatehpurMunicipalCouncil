@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="26.981" tests="1" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="1744.693" tests="61" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
     <property name="sun.jnu.encoding" value="Cp1252"/>
     <property name="sun.awt.enableExtraMouseButtons" value="true"/>
     <property name="java.class.path" value="D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\target\test-classes;D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\target\classes;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-java\4.40.0\selenium-java-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-api\4.40.0\selenium-api-4.40.0.jar;C:\Users\welcome\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.40.0\selenium-chrome-driver-4.40.0.jar;C:\Users\welcome\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.40.0\selenium-chromium-driver-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-json\4.40.0\selenium-json-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.40.0\selenium-manager-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v142\4.40.0\selenium-devtools-v142-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v143\4.40.0\selenium-devtools-v143-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v144\4.40.0\selenium-devtools-v144-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.40.0\selenium-edge-driver-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.40.0\selenium-firefox-driver-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-http\4.40.0\selenium-http-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.40.0\selenium-ie-driver-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.40.0\selenium-remote-driver-4.40.0.jar;C:\Users\welcome\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\welcome\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\welcome\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\welcome\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\welcome\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-api\1.58.0\opentelemetry-api-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-context\1.58.0\opentelemetry-context-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-common\1.58.0\opentelemetry-common-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.58.0\opentelemetry-exporter-logging-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.58.0\opentelemetry-sdk-common-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.58.0\opentelemetry-sdk-extension-autoconfigure-spi-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.58.0\opentelemetry-sdk-extension-autoconfigure-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.58.0\opentelemetry-sdk-trace-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.58.0\opentelemetry-sdk-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.58.0\opentelemetry-sdk-metrics-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.58.0\opentelemetry-sdk-logs-1.58.0.jar;C:\Users\welcome\.m2\repository\net\bytebuddy\byte-buddy\1.18.4\byte-buddy-1.18.4.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-os\4.40.0\selenium-os-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.40.0\selenium-safari-driver-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-support\4.40.0\selenium-support-4.40.0.jar;C:\Users\welcome\.m2\repository\org\apache\poi\poi\5.5.1\poi-5.5.1.jar;C:\Users\welcome\.m2\repository\commons-codec\commons-codec\1.20.0\commons-codec-1.20.0.jar;C:\Users\welcome\.m2\repository\org\apache\commons\commons-collections4\4.5.0\commons-collections4-4.5.0.jar;C:\Users\welcome\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\welcome\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\welcome\.m2\repository\org\apache\poi\poi-ooxml\5.5.1\poi-ooxml-5.5.1.jar;C:\Users\welcome\.m2\repository\org\apache\poi\poi-ooxml-lite\5.5.1\poi-ooxml-lite-5.5.1.jar;C:\Users\welcome\.m2\repository\org\apache\xmlbeans\xmlbeans\5.3.0\xmlbeans-5.3.0.jar;C:\Users\welcome\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\welcome\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\welcome\.m2\repository\org\apache\logging\log4j\log4j-core\2.23.1\log4j-core-2.23.1.jar;C:\Users\welcome\.m2\repository\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar;C:\Users\welcome\.m2\repository\org\apache\logging\log4j\log4j-slf4j-impl\2.23.1\log4j-slf4j-impl-2.23.1.jar;C:\Users\welcome\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\welcome\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\welcome\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\welcome\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\welcome\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\welcome\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\welcome\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\welcome\.m2\repository\org\testng\testng\7.12.0\testng-7.12.0.jar;C:\Users\welcome\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\welcome\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\welcome\.m2\repository\commons-io\commons-io\2.21.0\commons-io-2.21.0.jar;C:\Users\welcome\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\welcome\.m2\repository\org\apache\commons\commons-email\1.6.0\commons-email-1.6.0.jar;C:\Users\welcome\.m2\repository\com\sun\mail\jakarta.mail\1.6.7\jakarta.mail-1.6.7.jar;C:\Users\welcome\.m2\repository\com\sun\activation\jakarta.activation\1.2.1\jakarta.activation-1.2.1.jar;"/>
-    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
     <property name="sun.arch.data.model" value="64"/>
     <property name="user.variant" value=""/>
-    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
     <property name="user.timezone" value="Asia/Calcutta"/>
     <property name="os.name" value="Windows 10"/>
     <property name="java.vm.specification.version" value="21"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="IN"/>
-    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
-    <property name="sun.java.command" value="C:\Users\welcome\AppData\Local\Temp\surefire17313505097877137312\surefirebooter-20260404161525862_3.jar C:\Users\welcome\AppData\Local\Temp\surefire17313505097877137312 2026-04-04T16-15-25_553-jvmRun1 surefire-20260404161525862_1tmp surefire_0-20260404161525862_2tmp"/>
+    <property name="sun.boot.library.path" value="C:\Users\welcome\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529\jre\bin"/>
+    <property name="sun.java.command" value="C:\Users\welcome\AppData\Local\Temp\surefire10011499860040721719\surefirebooter-20260413104856568_3.jar C:\Users\welcome\AppData\Local\Temp\surefire10011499860040721719 2026-04-13T10-48-55_609-jvmRun1 surefire-20260413104856568_1tmp surefire_0-20260413104856568_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\target\test-classes;D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil\target\classes;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-java\4.40.0\selenium-java-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-api\4.40.0\selenium-api-4.40.0.jar;C:\Users\welcome\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.40.0\selenium-chrome-driver-4.40.0.jar;C:\Users\welcome\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.40.0\selenium-chromium-driver-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-json\4.40.0\selenium-json-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.40.0\selenium-manager-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v142\4.40.0\selenium-devtools-v142-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v143\4.40.0\selenium-devtools-v143-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v144\4.40.0\selenium-devtools-v144-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.40.0\selenium-edge-driver-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.40.0\selenium-firefox-driver-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-http\4.40.0\selenium-http-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.40.0\selenium-ie-driver-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.40.0\selenium-remote-driver-4.40.0.jar;C:\Users\welcome\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\welcome\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\welcome\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\welcome\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\welcome\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-api\1.58.0\opentelemetry-api-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-context\1.58.0\opentelemetry-context-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-common\1.58.0\opentelemetry-common-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.58.0\opentelemetry-exporter-logging-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.58.0\opentelemetry-sdk-common-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.58.0\opentelemetry-sdk-extension-autoconfigure-spi-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.58.0\opentelemetry-sdk-extension-autoconfigure-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.58.0\opentelemetry-sdk-trace-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.58.0\opentelemetry-sdk-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.58.0\opentelemetry-sdk-metrics-1.58.0.jar;C:\Users\welcome\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.58.0\opentelemetry-sdk-logs-1.58.0.jar;C:\Users\welcome\.m2\repository\net\bytebuddy\byte-buddy\1.18.4\byte-buddy-1.18.4.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-os\4.40.0\selenium-os-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.40.0\selenium-safari-driver-4.40.0.jar;C:\Users\welcome\.m2\repository\org\seleniumhq\selenium\selenium-support\4.40.0\selenium-support-4.40.0.jar;C:\Users\welcome\.m2\repository\org\apache\poi\poi\5.5.1\poi-5.5.1.jar;C:\Users\welcome\.m2\repository\commons-codec\commons-codec\1.20.0\commons-codec-1.20.0.jar;C:\Users\welcome\.m2\repository\org\apache\commons\commons-collections4\4.5.0\commons-collections4-4.5.0.jar;C:\Users\welcome\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\welcome\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\welcome\.m2\repository\org\apache\poi\poi-ooxml\5.5.1\poi-ooxml-5.5.1.jar;C:\Users\welcome\.m2\repository\org\apache\poi\poi-ooxml-lite\5.5.1\poi-ooxml-lite-5.5.1.jar;C:\Users\welcome\.m2\repository\org\apache\xmlbeans\xmlbeans\5.3.0\xmlbeans-5.3.0.jar;C:\Users\welcome\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\welcome\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\welcome\.m2\repository\org\apache\logging\log4j\log4j-core\2.23.1\log4j-core-2.23.1.jar;C:\Users\welcome\.m2\repository\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar;C:\Users\welcome\.m2\repository\org\apache\logging\log4j\log4j-slf4j-impl\2.23.1\log4j-slf4j-impl-2.23.1.jar;C:\Users\welcome\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\welcome\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\welcome\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\welcome\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\welcome\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\welcome\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\welcome\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\welcome\.m2\repository\org\testng\testng\7.12.0\testng-7.12.0.jar;C:\Users\welcome\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\welcome\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\welcome\.m2\repository\commons-io\commons-io\2.21.0\commons-io-2.21.0.jar;C:\Users\welcome\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\welcome\.m2\repository\org\apache\commons\commons-email\1.6.0\commons-email-1.6.0.jar;C:\Users\welcome\.m2\repository\com\sun\mail\jakarta.mail\1.6.7\jakarta.mail-1.6.7.jar;C:\Users\welcome\.m2\repository\com\sun\activation\jakarta.activation\1.2.1\jakarta.activation-1.2.1.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -24,26 +24,28 @@
     <property name="user.language" value="en"/>
     <property name="java.specification.vendor" value="Oracle Corporation"/>
     <property name="java.version.date" value="2025-01-21"/>
-    <property name="java.home" value="C:\Program Files\Java\jdk-21"/>
+    <property name="java.home" value="C:\Users\welcome\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529\jre"/>
     <property name="file.separator" value="\"/>
     <property name="basedir" value="D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil"/>
+    <property name="style.color" value="always"/>
     <property name="java.vm.compressedOopsMode" value="32-bit"/>
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\welcome\AppData\Local\Temp\surefire17313505097877137312\surefirebooter-20260404161525862_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\welcome\AppData\Local\Temp\surefire10011499860040721719\surefirebooter-20260413104856568_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
-    <property name="java.runtime.version" value="21.0.6+8-LTS-188"/>
+    <property name="java.runtime.version" value="21.0.6+7-LTS"/>
     <property name="user.name" value="welcome"/>
     <property name="stdout.encoding" value="Cp1252"/>
     <property name="path.separator" value=";"/>
     <property name="os.version" value="10.0"/>
-    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
     <property name="file.encoding" value="UTF-8"/>
-    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.6+7"/>
     <property name="localRepository" value="C:\Users\welcome\.m2\repository"/>
-    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
     <property name="java.io.tmpdir" value="C:\Users\welcome\AppData\Local\Temp\"/>
     <property name="java.version" value="21.0.6"/>
     <property name="user.dir" value="D:\SeleniumWebDriver Workspace\FatehpurMunicipalCouncil"/>
@@ -51,29 +53,1163 @@
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
     <property name="sun.os.patch.level" value=""/>
     <property name="native.encoding" value="Cp1252"/>
-    <property name="java.library.path" value="C:\Program Files\Java\jdk-21\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Java\jdk-21/bin;C:\Program Files\Java\jdk-21/bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Maven\apache-maven-3.9.9-bin\apache-maven-3.9.9\bin;C:\Program Files\nodejs\;C:\Program Files\nodejs\node_modules;%JAVA_HOME%\bin;C:\Program Files\Git\cmd;C:\Users\welcome\AppData\Local\Microsoft\WindowsApps;C:\Users\welcome\AppData\Roaming\npm;C:\Program Files\Java\jdk-21\bin;."/>
+    <property name="java.library.path" value="C:\Users\welcome\.p2\pool\plugins\org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529\jre\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:/Users/welcome/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529/jre/bin/server;C:/Users/welcome/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.6.v20250130-0529/jre/bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Maven\apache-maven-3.9.9-bin\apache-maven-3.9.9\bin;C:\Program Files\nodejs\;C:\Program Files\nodejs\node_modules;%JAVA_HOME%\bin;C:\Program Files\Git\cmd;C:\Users\welcome\AppData\Local\Microsoft\WindowsApps;C:\Users\welcome\AppData\Roaming\npm;C:\Program Files\Java\jdk-21\bin;;C:\Users\welcome\eclipse\java-2025-03\eclipse;;."/>
     <property name="java.vm.info" value="mixed mode, sharing"/>
     <property name="stderr.encoding" value="Cp1252"/>
-    <property name="java.vendor" value="Oracle Corporation"/>
-    <property name="java.vm.version" value="21.0.6+8-LTS-188"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.6+7-LTS"/>
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="verify_TCVisitReportPageExists" classname="testCases.TC038_VerifyTCVisitReportTest" time="17.887">
-    <system-out><![CDATA[16:15:33.888 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - *****Starting TC038_VerifyTCVisitReportTest*****
-16:15:34.298 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Clicked on Official Login Button..
-16:15:34.881 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Entered Valid username..
-16:15:34.991 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Entered Valid Password..
-16:15:35.106 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Clicked on Login Button..
-16:15:38.298 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Clicked on UD Tax report menu..
-16:15:40.372 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Scrolled till TC visit report submenu..
-16:15:45.274 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Clicked on TC visit report submenu..
-16:15:47.298 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Scrolled till upper most of web page..
-16:15:49.383 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Validating TC visit report page..
-16:15:49.690 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Clicked on search button..
-16:15:51.702 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - *****Finished TC038_VerifyTCVisitReportTest*****
+  <testcase name="verify_login" classname="testCases.TC001_LoginTest" time="7.802">
+    <system-out><![CDATA[10:49:34.825 [main] INFO  testCases.TC001_LoginTest - *****Starting TC001_LoginTest*****
+10:49:37.233 [main] INFO  testCases.TC001_LoginTest - Clicked on Official Login Button..
+10:49:38.081 [main] INFO  testCases.TC001_LoginTest - Entered Valid username..
+10:49:38.710 [main] INFO  testCases.TC001_LoginTest - Entered Valid Password..
+10:49:41.982 [main] INFO  testCases.TC001_LoginTest - Clicked on Login Button..
+10:49:42.511 [main] INFO  testCases.TC001_LoginTest - Validating Dashboard Page..
+10:49:42.522 [main] INFO  testCases.TC001_LoginTest - *****Finished TC001_LoginTest*****
 ]]></system-out>
-    <system-err><![CDATA[Apr 04, 2026 4:15:30 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+    <system-err><![CDATA[Apr 13, 2026 10:49:27 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_loginDDT[super_admin, 12345, Valid](1)" classname="testCases.TC002_LoginDDTTest" time="7.139">
+    <system-out><![CDATA[10:49:57.904 [main] INFO  testCases.TC002_LoginDDTTest - *****Starting TC002_LoginDDT*****
+10:49:58.680 [main] INFO  testCases.TC002_LoginDDTTest - Clicked on Official Login Button..
+10:49:59.521 [main] INFO  testCases.TC002_LoginDDTTest - Cleared Username..
+10:49:59.924 [main] INFO  testCases.TC002_LoginDDTTest - Entered Username..
+10:50:00.292 [main] INFO  testCases.TC002_LoginDDTTest - Cleared Password..
+10:50:00.653 [main] INFO  testCases.TC002_LoginDDTTest - Entered Password..
+10:50:03.171 [main] INFO  testCases.TC002_LoginDDTTest - Clicked on Login Button..
+10:50:03.825 [main] INFO  testCases.TC002_LoginDDTTest - Clicked on super admin profile..
+10:50:04.895 [main] INFO  testCases.TC002_LoginDDTTest - Clicked on Logout Button..
+10:50:05.008 [main] INFO  testCases.TC002_LoginDDTTest - *****Finished TC002_LoginDDT*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:49:48 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_loginDDT[admin, 12345, Invalid](2)" classname="testCases.TC002_LoginDDTTest" time="15.76">
+    <system-out><![CDATA[10:50:05.039 [main] INFO  testCases.TC002_LoginDDTTest - *****Starting TC002_LoginDDT*****
+10:50:07.632 [main] INFO  testCases.TC002_LoginDDTTest - Clicked on Official Login Button..
+10:50:08.185 [main] INFO  testCases.TC002_LoginDDTTest - Cleared Username..
+10:50:08.686 [main] INFO  testCases.TC002_LoginDDTTest - Entered Username..
+10:50:08.869 [main] INFO  testCases.TC002_LoginDDTTest - Cleared Password..
+10:50:09.244 [main] INFO  testCases.TC002_LoginDDTTest - Entered Password..
+10:50:10.129 [main] INFO  testCases.TC002_LoginDDTTest - Clicked on Login Button..
+10:50:20.789 [main] INFO  testCases.TC002_LoginDDTTest - *****Finished TC002_LoginDDT*****
+]]></system-out>
+  </testcase>
+  <testcase name="verify_loginDDT[, 12345, Invalid](3)" classname="testCases.TC002_LoginDDTTest" time="12.161">
+    <system-out><![CDATA[10:50:20.805 [main] INFO  testCases.TC002_LoginDDTTest - *****Starting TC002_LoginDDT*****
+10:50:21.220 [main] INFO  testCases.TC002_LoginDDTTest - Clicked on Official Login Button..
+10:50:21.755 [main] INFO  testCases.TC002_LoginDDTTest - Cleared Username..
+10:50:22.026 [main] INFO  testCases.TC002_LoginDDTTest - Entered Username..
+10:50:22.198 [main] INFO  testCases.TC002_LoginDDTTest - Cleared Password..
+10:50:22.447 [main] INFO  testCases.TC002_LoginDDTTest - Entered Password..
+10:50:22.760 [main] INFO  testCases.TC002_LoginDDTTest - Clicked on Login Button..
+10:50:32.961 [main] INFO  testCases.TC002_LoginDDTTest - *****Finished TC002_LoginDDT*****
+]]></system-out>
+  </testcase>
+  <testcase name="verify_loginDDT[, , Invalid](4)" classname="testCases.TC002_LoginDDTTest" time="12.57">
+    <system-out><![CDATA[10:50:32.969 [main] INFO  testCases.TC002_LoginDDTTest - *****Starting TC002_LoginDDT*****
+10:50:33.523 [main] INFO  testCases.TC002_LoginDDTTest - Clicked on Official Login Button..
+10:50:34.429 [main] INFO  testCases.TC002_LoginDDTTest - Cleared Username..
+10:50:34.643 [main] INFO  testCases.TC002_LoginDDTTest - Entered Username..
+10:50:34.841 [main] INFO  testCases.TC002_LoginDDTTest - Cleared Password..
+10:50:35.091 [main] INFO  testCases.TC002_LoginDDTTest - Entered Password..
+10:50:35.411 [main] INFO  testCases.TC002_LoginDDTTest - Clicked on Login Button..
+10:50:45.523 [main] INFO  testCases.TC002_LoginDDTTest - *****Finished TC002_LoginDDT*****
+]]></system-out>
+  </testcase>
+  <testcase name="verify_loginDDT[super_admin, 1234, Invalid](5)" classname="testCases.TC002_LoginDDTTest" time="12.151">
+    <system-out><![CDATA[10:50:45.538 [main] INFO  testCases.TC002_LoginDDTTest - *****Starting TC002_LoginDDT*****
+10:50:45.918 [main] INFO  testCases.TC002_LoginDDTTest - Clicked on Official Login Button..
+10:50:46.537 [main] INFO  testCases.TC002_LoginDDTTest - Cleared Username..
+10:50:46.776 [main] INFO  testCases.TC002_LoginDDTTest - Entered Username..
+10:50:46.944 [main] INFO  testCases.TC002_LoginDDTTest - Cleared Password..
+10:50:47.208 [main] INFO  testCases.TC002_LoginDDTTest - Entered Password..
+10:50:47.567 [main] INFO  testCases.TC002_LoginDDTTest - Clicked on Login Button..
+10:50:57.668 [main] INFO  testCases.TC002_LoginDDTTest - *****Finished TC002_LoginDDT*****
+]]></system-out>
+  </testcase>
+  <testcase name="verify_loginDDT[admin, 1234, Invalid](6)" classname="testCases.TC002_LoginDDTTest" time="12.074">
+    <system-out><![CDATA[10:50:57.675 [main] INFO  testCases.TC002_LoginDDTTest - *****Starting TC002_LoginDDT*****
+10:50:58.125 [main] INFO  testCases.TC002_LoginDDTTest - Clicked on Official Login Button..
+10:50:58.654 [main] INFO  testCases.TC002_LoginDDTTest - Cleared Username..
+10:50:58.877 [main] INFO  testCases.TC002_LoginDDTTest - Entered Username..
+10:50:59.042 [main] INFO  testCases.TC002_LoginDDTTest - Cleared Password..
+10:50:59.292 [main] INFO  testCases.TC002_LoginDDTTest - Entered Password..
+10:50:59.600 [main] INFO  testCases.TC002_LoginDDTTest - Clicked on Login Button..
+10:51:09.759 [main] INFO  testCases.TC002_LoginDDTTest - *****Finished TC002_LoginDDT*****
+]]></system-out>
+  </testcase>
+  <testcase name="verify_loginDDT[, 1234, Invalid](7)" classname="testCases.TC002_LoginDDTTest" time="11.928">
+    <system-out><![CDATA[10:51:09.767 [main] INFO  testCases.TC002_LoginDDTTest - *****Starting TC002_LoginDDT*****
+10:51:10.146 [main] INFO  testCases.TC002_LoginDDTTest - Clicked on Official Login Button..
+10:51:10.691 [main] INFO  testCases.TC002_LoginDDTTest - Cleared Username..
+10:51:10.873 [main] INFO  testCases.TC002_LoginDDTTest - Entered Username..
+10:51:11.038 [main] INFO  testCases.TC002_LoginDDTTest - Cleared Password..
+10:51:11.265 [main] INFO  testCases.TC002_LoginDDTTest - Entered Password..
+10:51:11.534 [main] INFO  testCases.TC002_LoginDDTTest - Clicked on Login Button..
+10:51:21.686 [main] INFO  testCases.TC002_LoginDDTTest - *****Finished TC002_LoginDDT*****
+]]></system-out>
+  </testcase>
+  <testcase name="verify_applySelfAssessmentPage" classname="testCases.TC003_ApplySelfAssessmentTest" time="91.834">
+    <system-out><![CDATA[10:51:29.486 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - *****Starting TC003_ApplySelfAssessment*****
+10:51:32.914 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clicked on UDT Apply Self Assessment option..
+10:51:33.859 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clicked on Search Button..
+10:51:34.187 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered Mobile No. ..
+10:51:34.466 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clicked on Verify Button..
+10:51:36.199 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered OTP..
+10:51:37.401 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clicked on verify OTP button..
+10:51:38.828 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Selecting Ward no. ..
+10:51:39.832 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Selecting area name..
+10:51:40.504 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Selecting road type..
+10:51:40.768 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clearing plot area..
+10:51:41.039 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered Plot Area ..
+10:51:41.183 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clearing plinth area..
+10:51:41.457 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered Plinth Area ..
+10:51:42.062 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clicked in vacant Area ..
+10:51:43.167 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Selecting multi storage complex..
+10:51:44.202 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Selecting is ex party..
+10:51:44.292 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Scrolling new assessment page till current address city..
+10:51:44.959 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered permanent house no. ..
+10:51:45.583 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered permanent address colony..
+10:51:46.030 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered permanent address street..
+10:51:46.377 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered permanent address landmark..
+10:51:47.037 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered permanent address pin code..
+10:51:47.568 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered permanent address city..
+10:51:48.041 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered Current house no. ..
+10:51:48.563 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered Current address colony..
+10:51:48.824 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered Current address street..
+10:51:49.152 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered Current address landmark..
+10:51:49.458 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered Current address pin code..
+10:51:49.752 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered Current address contact no. ..
+10:51:50.030 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered Current address city..
+10:51:50.099 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Scrolling new assessment page till owner details plain text..
+10:51:50.455 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered Owner name..
+10:51:51.016 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Selected Gender..
+10:51:51.222 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered age..
+10:51:51.769 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Selected relation..
+10:51:52.041 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered guardian name..
+10:51:52.609 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Selected occupation..
+10:51:52.653 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Scrolling new assessment page till occupation dropdown..
+10:51:53.370 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Selected floor name..
+10:51:54.106 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Selected usage type..
+10:51:54.625 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Selected usage category..
+10:51:55.093 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Selected from year..
+10:51:55.588 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Selected upto year..
+10:51:55.792 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Entered built up area..
+10:51:55.848 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Set lattitude
+10:51:55.902 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Set longitude
+10:51:56.628 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clicked on view button..
+10:51:59.660 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Scrolling till bottom of new assessment page..
+10:52:03.320 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clicked on save button
+Sevice no. is:211001586
+10:52:06.412 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Get service no. ..
+10:52:09.511 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Scrolling till bottom of document upload plain text..
+10:52:12.757 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clicked on upload button1..
+10:52:16.067 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Selected electricity bill radio button..
+10:52:16.288 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Uploaded file1..
+10:52:17.902 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clicked on upload button on modal1..
+10:52:18.001 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Scrolling till bottom of document upload plain text..
+10:52:21.235 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clicked on upload button2..
+10:52:24.448 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Selected voter card radio button..
+10:52:24.552 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Uploaded file2..
+10:52:25.478 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clicked on upload button on modal2..
+10:52:25.551 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Scrolling till bottom of document upload plain text..
+10:52:28.783 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clicked on upload button3..
+10:52:31.997 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Selected khata copy radio button..
+10:52:32.095 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Uploaded file3..
+10:52:33.068 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clicked on upload button on modal3..
+10:52:33.135 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Scrolling till bottom of document upload plain text..
+10:52:37.033 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clicked on submit button..
+10:52:40.103 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Scrolling till property details plain text..
+10:52:44.159 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clicked on view ledger button..
+10:52:47.498 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clicked on back button..
+10:52:51.386 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clicked on pay UD tax button..
+10:52:58.315 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - Clicked on house tax button..
+10:53:01.318 [main] INFO  testCases.TC003_ApplySelfAssessmentTest - *****Finished TC003_ApplySelfAssessment*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:51:24 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_ActPageIsExists" classname="testCases.TC004_VerifyActTest" time="4.256">
+    <system-out><![CDATA[10:53:08.384 [main] INFO  testCases.TC004_VerifyActTest - *****Starting TC004_ActTest*****
+10:53:09.520 [main] INFO  testCases.TC004_VerifyActTest - Clicked on Act link..
+10:53:12.636 [main] INFO  testCases.TC004_VerifyActTest - Validating acts & circular list page..
+10:53:12.636 [main] INFO  testCases.TC004_VerifyActTest - *****Finished TC004_ActTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:53:04 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_GalleryPageIsExists" classname="testCases.TC005_VerifyGalleryTest" time="4.189">
+    <system-out><![CDATA[10:53:19.945 [main] INFO  testCases.TC005_VerifyGalleryTest - *****Starting TC005_GalleryTest*****
+10:53:21.037 [main] INFO  testCases.TC005_VerifyGalleryTest - Clicked on Gallery link..
+10:53:24.131 [main] INFO  testCases.TC005_VerifyGalleryTest - Validating gallery page..
+10:53:24.131 [main] INFO  testCases.TC005_VerifyGalleryTest - *****Finished TC005_GalleryTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:53:15 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_ContactPageIsExists" classname="testCases.TC006_VerifyContactTest" time="5.158">
+    <system-out><![CDATA[10:53:30.715 [main] INFO  testCases.TC006_VerifyContactTest - *****Starting TC006_ContactTest*****
+10:53:32.707 [main] INFO  testCases.TC006_VerifyContactTest - Clicked on Contact link..
+10:53:35.871 [main] INFO  testCases.TC006_VerifyContactTest - Validating contact page..
+10:53:35.871 [main] INFO  testCases.TC006_VerifyContactTest - *****Finished TC006_ContactTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:53:27 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_FeedbackPageIsExists" classname="testCases.TC007_VerifyFeedbackTest" time="4.515">
+    <system-out><![CDATA[10:53:43.610 [main] INFO  testCases.TC007_VerifyFeedbackTest - *****Starting TC007_FeedbackTest*****
+10:53:44.996 [main] INFO  testCases.TC007_VerifyFeedbackTest - Clicked on Feedback link..
+10:53:48.121 [main] INFO  testCases.TC007_VerifyFeedbackTest - Validating feedback page..
+10:53:48.121 [main] INFO  testCases.TC007_VerifyFeedbackTest - *****Finished TC007_FeedbackTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:53:38 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_HouseTaxEntryPageIsExists" classname="testCases.TC008_VerifyHouseTaxEntryTest" time="15.947">
+    <system-out><![CDATA[10:53:55.307 [main] INFO  testCases.TC008_VerifyHouseTaxEntryTest - *****Starting TC008_VerifyHouseTaxEntryPage*****
+10:53:56.033 [main] INFO  testCases.TC008_VerifyHouseTaxEntryTest - Clicked on Official Login Button..
+10:53:58.252 [main] INFO  testCases.TC008_VerifyHouseTaxEntryTest - Entered Valid username..
+10:53:58.762 [main] INFO  testCases.TC008_VerifyHouseTaxEntryTest - Entered Valid Password..
+10:54:00.562 [main] INFO  testCases.TC008_VerifyHouseTaxEntryTest - Clicked on Login Button..
+10:54:03.794 [main] INFO  testCases.TC008_VerifyHouseTaxEntryTest - Clicked on assessment menu..
+10:54:08.087 [main] INFO  testCases.TC008_VerifyHouseTaxEntryTest - Clicked on house tax entry sub menu..
+10:54:11.246 [main] INFO  testCases.TC008_VerifyHouseTaxEntryTest - Validating house tax entry page..
+10:54:11.248 [main] INFO  testCases.TC008_VerifyHouseTaxEntryTest - *****Finished TC008_VerifyHouseTaxEntryPage*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:53:51 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_HouseTaxEntryPage" classname="testCases.TC009_HouseTaxEntryTest" time="42.194">
+    <system-out><![CDATA[10:54:19.090 [main] INFO  testCases.TC009_HouseTaxEntryTest - *****Starting TC009_HouseTaxEntryTest*****
+10:54:19.857 [main] INFO  testCases.TC009_HouseTaxEntryTest - Clicked on Official Login Button..
+10:54:20.807 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered Valid username..
+10:54:20.996 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered Valid Password..
+10:54:21.405 [main] INFO  testCases.TC009_HouseTaxEntryTest - Clicked on Login Button..
+10:54:24.693 [main] INFO  testCases.TC009_HouseTaxEntryTest - Clicked on assessment menu..
+10:54:29.013 [main] INFO  testCases.TC009_HouseTaxEntryTest - Clicked on house tax entry sub menu..
+10:54:32.429 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered service no. ..
+10:54:32.892 [main] INFO  testCases.TC009_HouseTaxEntryTest - Clicked old service no. ..
+10:54:37.022 [main] INFO  testCases.TC009_HouseTaxEntryTest - Selected ward no. ..
+10:54:37.663 [main] INFO  testCases.TC009_HouseTaxEntryTest - Clicked on area name arrow..
+10:54:40.013 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered area name ..
+10:54:40.499 [main] INFO  testCases.TC009_HouseTaxEntryTest - Selected road type..
+10:54:40.708 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered plot area..
+10:54:40.945 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered plinth area..
+10:54:41.171 [main] INFO  testCases.TC009_HouseTaxEntryTest - Clicked on vaccant area..
+10:54:41.632 [main] INFO  testCases.TC009_HouseTaxEntryTest - Selected multi storage complex..
+10:54:41.892 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered permanent address house no. ..
+10:54:42.134 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered permanent address colony..
+10:54:42.360 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered permanent address street..
+10:54:42.628 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered permanent address landmark..
+10:54:42.864 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered permanent address pincode..
+10:54:43.212 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered permanent address contact no. ..
+10:54:43.416 [main] INFO  testCases.TC009_HouseTaxEntryTest - Scrolled till permanent address city textbox..
+10:54:43.767 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered permanent address city..
+10:54:44.071 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered Current address house no. ..
+10:54:44.312 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered Current address colony..
+10:54:44.556 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered Current address street..
+10:54:44.798 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered Current address landmark..
+10:54:45.021 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered Current address pincode..
+10:54:45.288 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered Current address contact no. ..
+10:54:45.556 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered Current address city..
+10:54:45.804 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered owner name..
+10:54:46.275 [main] INFO  testCases.TC009_HouseTaxEntryTest - Selected gender..
+10:54:46.497 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered age..
+10:54:46.759 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered mobile no. ..
+10:54:47.569 [main] INFO  testCases.TC009_HouseTaxEntryTest - Selected relation..
+10:54:47.843 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered guardian name..
+10:54:48.369 [main] INFO  testCases.TC009_HouseTaxEntryTest - Selected occupation..
+10:54:48.427 [main] INFO  testCases.TC009_HouseTaxEntryTest - Scrolled till view button..
+10:54:48.935 [main] INFO  testCases.TC009_HouseTaxEntryTest - Selected floor name..
+10:54:49.409 [main] INFO  testCases.TC009_HouseTaxEntryTest - Selected usage type..
+10:54:49.867 [main] INFO  testCases.TC009_HouseTaxEntryTest - Selected usage category..
+10:54:50.308 [main] INFO  testCases.TC009_HouseTaxEntryTest - Selected from year..
+10:54:50.820 [main] INFO  testCases.TC009_HouseTaxEntryTest - Selected up to year..
+10:54:51.023 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered built up area..
+10:54:51.498 [main] INFO  testCases.TC009_HouseTaxEntryTest - Selected demand year..
+10:54:51.711 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered amount..
+10:54:52.347 [main] INFO  testCases.TC009_HouseTaxEntryTest - Clicked on view button..
+10:54:52.506 [main] INFO  testCases.TC009_HouseTaxEntryTest - Scrolled till save button..
+10:54:53.018 [main] INFO  testCases.TC009_HouseTaxEntryTest - Clicked on save button..
+10:54:56.441 [main] INFO  testCases.TC009_HouseTaxEntryTest - Selected payment mode..
+10:54:56.632 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered ref. no. ..
+10:54:59.172 [main] INFO  testCases.TC009_HouseTaxEntryTest - Selected date..
+10:54:59.390 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered bank name..
+10:54:59.581 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered branch name..
+10:54:59.676 [main] INFO  testCases.TC009_HouseTaxEntryTest - Uploaded file..
+10:54:59.924 [main] INFO  testCases.TC009_HouseTaxEntryTest - Entered remarks..
+10:55:01.279 [main] INFO  testCases.TC009_HouseTaxEntryTest - Clicked on pay now button..
+10:55:01.279 [main] INFO  testCases.TC009_HouseTaxEntryTest - *****Finished TC009_HouseTaxEntryTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:54:14 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_LegacyEntryPageIsExists" classname="testCases.TC010_VerifyLegacyEntryTest" time="14.619">
+    <system-out><![CDATA[10:55:09.530 [main] INFO  testCases.TC010_VerifyLegacyEntryTest - *****Starting TC0010_VerifyLegacyEntry*****
+10:55:10.662 [main] INFO  testCases.TC010_VerifyLegacyEntryTest - Clicked on Official Login Button..
+10:55:11.582 [main] INFO  testCases.TC010_VerifyLegacyEntryTest - Entered Valid username..
+10:55:11.812 [main] INFO  testCases.TC010_VerifyLegacyEntryTest - Entered Valid Password..
+10:55:13.309 [main] INFO  testCases.TC010_VerifyLegacyEntryTest - Clicked on Login Button..
+10:55:16.628 [main] INFO  testCases.TC010_VerifyLegacyEntryTest - Clicked on assessment menu..
+10:55:20.922 [main] INFO  testCases.TC010_VerifyLegacyEntryTest - Clicked on legacy entry sub menu..
+10:55:24.145 [main] INFO  testCases.TC010_VerifyLegacyEntryTest - Validating legacy entry page..
+10:55:24.146 [main] INFO  testCases.TC010_VerifyLegacyEntryTest - *****Finished TC0010_VerifyLegacyEntry*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:55:04 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_LegacyEntryPage" classname="testCases.TC011_LegacyEntryTest" time="29.64">
+    <system-out><![CDATA[10:55:31.581 [main] INFO  testCases.TC011_LegacyEntryTest - *****Starting TC011_LegacyEntryTest*****
+10:55:32.310 [main] INFO  testCases.TC011_LegacyEntryTest - Clicked on Official Login Button..
+10:55:33.389 [main] INFO  testCases.TC011_LegacyEntryTest - Entered Valid username..
+10:55:33.576 [main] INFO  testCases.TC011_LegacyEntryTest - Entered Valid Password..
+10:55:34.019 [main] INFO  testCases.TC011_LegacyEntryTest - Clicked on Login Button..
+10:55:37.269 [main] INFO  testCases.TC011_LegacyEntryTest - Clicked on assessment menu..
+10:55:41.433 [main] INFO  testCases.TC011_LegacyEntryTest - Clicked on legacy entry sub menu..
+10:55:44.882 [main] INFO  testCases.TC011_LegacyEntryTest - Entered service no. ..
+10:55:46.226 [main] INFO  testCases.TC011_LegacyEntryTest - Selected ward no. ..
+10:55:46.830 [main] INFO  testCases.TC011_LegacyEntryTest - Clicked on area name arrow..
+10:55:49.355 [main] INFO  testCases.TC011_LegacyEntryTest - Entered area name ..
+10:55:50.003 [main] INFO  testCases.TC011_LegacyEntryTest - Selected road type..
+10:55:50.318 [main] INFO  testCases.TC011_LegacyEntryTest - Entered plot area..
+10:55:50.782 [main] INFO  testCases.TC011_LegacyEntryTest - Entered plinth area..
+10:55:51.109 [main] INFO  testCases.TC011_LegacyEntryTest - Entered vaccant area..
+10:55:51.925 [main] INFO  testCases.TC011_LegacyEntryTest - Selected multi storage complex..
+10:55:52.335 [main] INFO  testCases.TC011_LegacyEntryTest - Entered permanent address house no. ..
+10:55:52.603 [main] INFO  testCases.TC011_LegacyEntryTest - Entered permanent address city..
+10:55:52.899 [main] INFO  testCases.TC011_LegacyEntryTest - Entered permanent address mohalla..
+10:55:53.185 [main] INFO  testCases.TC011_LegacyEntryTest - Entered permanent address landmark..
+10:55:53.512 [main] INFO  testCases.TC011_LegacyEntryTest - Entered permanent address pincode..
+10:55:53.810 [main] INFO  testCases.TC011_LegacyEntryTest - Entered permanent address contact no. ..
+10:55:54.053 [main] INFO  testCases.TC011_LegacyEntryTest - Entered permanent address..
+10:55:54.124 [main] INFO  testCases.TC011_LegacyEntryTest - Scrolled till current address plain text..
+10:55:54.410 [main] INFO  testCases.TC011_LegacyEntryTest - Entered Current address house no. ..
+10:55:54.648 [main] INFO  testCases.TC011_LegacyEntryTest - Entered Current address city..
+10:55:54.894 [main] INFO  testCases.TC011_LegacyEntryTest - Entered Current address mohalla..
+10:55:55.119 [main] INFO  testCases.TC011_LegacyEntryTest - Entered Current address landmark..
+10:55:55.358 [main] INFO  testCases.TC011_LegacyEntryTest - Entered Current address pincode..
+10:55:55.624 [main] INFO  testCases.TC011_LegacyEntryTest - Entered Current address contact no. ..
+10:55:55.940 [main] INFO  testCases.TC011_LegacyEntryTest - Entered Current address..
+10:55:56.456 [main] INFO  testCases.TC011_LegacyEntryTest - Entered owner name..
+10:55:57.071 [main] INFO  testCases.TC011_LegacyEntryTest - Selected gender dropdown..
+10:55:57.298 [main] INFO  testCases.TC011_LegacyEntryTest - Entered age..
+10:55:57.558 [main] INFO  testCases.TC011_LegacyEntryTest - Entered mobile no. ..
+10:55:58.073 [main] INFO  testCases.TC011_LegacyEntryTest - Selected relation dropdown..
+10:55:58.341 [main] INFO  testCases.TC011_LegacyEntryTest - Entered guardian name..
+10:55:58.858 [main] INFO  testCases.TC011_LegacyEntryTest - Selected occupation dropdown..
+10:55:58.918 [main] INFO  testCases.TC011_LegacyEntryTest - Scrolled till save button..
+10:55:59.433 [main] INFO  testCases.TC011_LegacyEntryTest - Selected financial year..
+10:55:59.643 [main] INFO  testCases.TC011_LegacyEntryTest - Entered yearly tax..
+10:55:59.742 [main] INFO  testCases.TC011_LegacyEntryTest - uploaded document..
+10:55:59.956 [main] INFO  testCases.TC011_LegacyEntryTest - Entered remarks..
+10:56:01.060 [main] INFO  testCases.TC011_LegacyEntryTest - Clicked on save button
+10:56:01.206 [main] INFO  testCases.TC011_LegacyEntryTest - Validating confirmation msg..
+10:56:01.207 [main] INFO  testCases.TC011_LegacyEntryTest - *****Finished TC011_LegacyEntryTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:55:27 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_PropertyListPageExists" classname="testCases.TC012_VerifySearchPropertyTest" time="17.795">
+    <system-out><![CDATA[10:56:08.695 [main] INFO  testCases.TC012_VerifySearchPropertyTest - *****Starting TC012_VerifySearchPropertyTest*****
+10:56:09.823 [main] INFO  testCases.TC012_VerifySearchPropertyTest - Clicked on Official Login Button..
+10:56:10.924 [main] INFO  testCases.TC012_VerifySearchPropertyTest - Entered Valid username..
+10:56:11.141 [main] INFO  testCases.TC012_VerifySearchPropertyTest - Entered Valid Password..
+10:56:12.651 [main] INFO  testCases.TC012_VerifySearchPropertyTest - Clicked on Login Button..
+10:56:16.098 [main] INFO  testCases.TC012_VerifySearchPropertyTest - Clicked on UD Tax menu..
+10:56:18.880 [main] INFO  testCases.TC012_VerifySearchPropertyTest - Clicked on search property submenu..
+10:56:22.001 [main] INFO  testCases.TC012_VerifySearchPropertyTest - Selected ward no. ..
+10:56:22.091 [main] INFO  testCases.TC012_VerifySearchPropertyTest - Scrolled till search button..
+10:56:23.314 [main] INFO  testCases.TC012_VerifySearchPropertyTest - clicked on search button..
+10:56:26.483 [main] INFO  testCases.TC012_VerifySearchPropertyTest - Validating property list page..
+10:56:26.484 [main] INFO  testCases.TC012_VerifySearchPropertyTest - *****Finished TC012_VerifySearchPropertyTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:56:04 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_PropertyListPageExists" classname="testCases.TC013_VerifyDocUploadTest" time="17.431">
+    <system-out><![CDATA[10:56:35.580 [main] INFO  testCases.TC013_VerifyDocUploadTest - *****Starting TC013_VerifyDocUploadTest*****
+10:56:36.074 [main] INFO  testCases.TC013_VerifyDocUploadTest - Clicked on Official Login Button..
+10:56:37.411 [main] INFO  testCases.TC013_VerifyDocUploadTest - Entered Valid username..
+10:56:37.628 [main] INFO  testCases.TC013_VerifyDocUploadTest - Entered Valid Password..
+10:56:39.324 [main] INFO  testCases.TC013_VerifyDocUploadTest - Clicked on Login Button..
+10:56:42.679 [main] INFO  testCases.TC013_VerifyDocUploadTest - Clicked on UD Tax menu..
+10:56:45.480 [main] INFO  testCases.TC013_VerifyDocUploadTest - Clicked on doc upload submenu..
+10:56:48.247 [main] INFO  testCases.TC013_VerifyDocUploadTest - Selected ward no. ..
+10:56:48.419 [main] INFO  testCases.TC013_VerifyDocUploadTest - Scrolled till search button..
+10:56:49.896 [main] INFO  testCases.TC013_VerifyDocUploadTest - clicked on search button..
+10:56:53.012 [main] INFO  testCases.TC013_VerifyDocUploadTest - Validating property list page..
+10:56:53.014 [main] INFO  testCases.TC013_VerifyDocUploadTest - *****Finished TC013_VerifyDocUploadTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:56:30 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_PropertyListPageExists" classname="testCases.TC014_VerifyUpdatePropertyDetailsTest" time="15.85">
+    <system-out><![CDATA[10:57:02.176 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest - *****Starting TC014_VerifyUpdatePropertyDetailsTest*****
+10:57:02.906 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest - Clicked on Official Login Button..
+10:57:03.903 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest - Entered Valid username..
+10:57:04.117 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest - Entered Valid Password..
+10:57:04.633 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest - Clicked on Login Button..
+10:57:07.889 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest - Clicked on UD Tax menu..
+10:57:10.573 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest - Clicked on update property details submenu..
+10:57:13.406 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest - Selected ward no. ..
+10:57:13.501 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest - Scrolled till search button..
+10:57:14.852 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest - clicked on search button..
+10:57:18.023 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest - Validating property list page..
+10:57:18.024 [main] INFO  testCases.TC014_VerifyUpdatePropertyDetailsTest - *****Finished TC014_VerifyUpdatePropertyDetailsTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:56:58 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_PropertyListPageExists" classname="testCases.TC015_VerifyLastPaymentUpdateTest" time="17.057">
+    <system-out><![CDATA[10:57:28.659 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest - *****Starting TC015_VerifyLastPaymentUpdateTest*****
+10:57:30.045 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest - Clicked on Official Login Button..
+10:57:30.968 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest - Entered Valid username..
+10:57:31.148 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest - Entered Valid Password..
+10:57:32.621 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest - Clicked on Login Button..
+10:57:35.930 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest - Clicked on UD Tax menu..
+10:57:39.008 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest - Clicked on last payment update submenu..
+10:57:41.890 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest - Selected ward no. ..
+10:57:41.993 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest - Scrolled till search button..
+10:57:42.632 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest - clicked on search button..
+10:57:45.720 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest - Validating property list page..
+10:57:45.721 [main] INFO  testCases.TC015_VerifyLastPaymentUpdateTest - *****Finished TC015_VerifyLastPaymentUpdateTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:57:21 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_PropertyListPageExists" classname="testCases.TC016_VerifyUpdateOwnerDetailsTest" time="16.881">
+    <system-out><![CDATA[10:57:54.170 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest - *****Starting TC016_VerifyUpdateOwnerDetailsTest*****
+10:57:54.775 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest - Clicked on Official Login Button..
+10:57:55.858 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest - Entered Valid username..
+10:57:56.052 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest - Entered Valid Password..
+10:57:57.556 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest - Clicked on Login Button..
+10:58:00.834 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest - Clicked on UD Tax menu..
+10:58:04.004 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest - Clicked on update owner details submenu..
+10:58:06.772 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest - Selected ward no. ..
+10:58:06.853 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest - Scrolled till search button..
+10:58:07.958 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest - clicked on search button..
+10:58:11.050 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest - Validating property list page..
+10:58:11.050 [main] INFO  testCases.TC016_VerifyUpdateOwnerDetailsTest - *****Finished TC016_VerifyUpdateOwnerDetailsTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:57:49 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_PropertyListPageExists" classname="testCases.TC017_VerifyWardUpdateTest" time="14.948">
+    <system-out><![CDATA[10:58:17.885 [main] INFO  testCases.TC017_VerifyWardUpdateTest - *****Starting TC017_VerifyWardUpdateTest*****
+10:58:18.729 [main] INFO  testCases.TC017_VerifyWardUpdateTest - Clicked on Official Login Button..
+10:58:19.906 [main] INFO  testCases.TC017_VerifyWardUpdateTest - Entered Valid username..
+10:58:20.091 [main] INFO  testCases.TC017_VerifyWardUpdateTest - Entered Valid Password..
+10:58:20.583 [main] INFO  testCases.TC017_VerifyWardUpdateTest - Clicked on Login Button..
+10:58:23.921 [main] INFO  testCases.TC017_VerifyWardUpdateTest - Clicked on UD Tax menu..
+10:58:26.651 [main] INFO  testCases.TC017_VerifyWardUpdateTest - Clicked on ward update submenu..
+10:58:29.237 [main] INFO  testCases.TC017_VerifyWardUpdateTest - Selected ward no. ..
+10:58:29.294 [main] INFO  testCases.TC017_VerifyWardUpdateTest - Scrolled till search button..
+10:58:29.739 [main] INFO  testCases.TC017_VerifyWardUpdateTest - clicked on search button..
+10:58:32.832 [main] INFO  testCases.TC017_VerifyWardUpdateTest - Validating property list page..
+10:58:32.833 [main] INFO  testCases.TC017_VerifyWardUpdateTest - *****Finished TC017_VerifyWardUpdateTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:58:14 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_PropertyListPageExists" classname="testCases.TC018_VerifyAdjustmentTest" time="16.493">
+    <system-out><![CDATA[10:58:40.607 [main] INFO  testCases.TC018_VerifyAdjustmentTest - *****Starting TC018_VerifyAdjustmentTest*****
+10:58:41.167 [main] INFO  testCases.TC018_VerifyAdjustmentTest - Clicked on Official Login Button..
+10:58:42.378 [main] INFO  testCases.TC018_VerifyAdjustmentTest - Entered Valid username..
+10:58:42.590 [main] INFO  testCases.TC018_VerifyAdjustmentTest - Entered Valid Password..
+10:58:44.436 [main] INFO  testCases.TC018_VerifyAdjustmentTest - Clicked on Login Button..
+10:58:47.768 [main] INFO  testCases.TC018_VerifyAdjustmentTest - Clicked on UD Tax menu..
+10:58:50.724 [main] INFO  testCases.TC018_VerifyAdjustmentTest - Clicked on adjustment submenu..
+10:58:53.401 [main] INFO  testCases.TC018_VerifyAdjustmentTest - Selected ward no. ..
+10:58:53.472 [main] INFO  testCases.TC018_VerifyAdjustmentTest - Scrolled till search button..
+10:58:53.984 [main] INFO  testCases.TC018_VerifyAdjustmentTest - clicked on search button..
+10:58:57.096 [main] INFO  testCases.TC018_VerifyAdjustmentTest - Validating property list page..
+10:58:57.097 [main] INFO  testCases.TC018_VerifyAdjustmentTest - *****Finished TC018_VerifyAdjustmentTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:58:36 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_PropertyListPageExists" classname="testCases.TC019_VerifyHTaxLastPaymentUpdateTest" time="17.374">
+    <system-out><![CDATA[10:59:04.540 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest - *****Starting TC019_VerifyHTaxLastPaymentUpdateTest*****
+10:59:05.201 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest - Clicked on Official Login Button..
+10:59:06.249 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest - Entered Valid username..
+10:59:06.431 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest - Entered Valid Password..
+10:59:08.254 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest - Clicked on Login Button..
+10:59:11.484 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest - Clicked on UD Tax menu..
+10:59:14.688 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest - Clicked on HTax last payment update submenu..
+10:59:17.830 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest - Selected ward no. ..
+10:59:17.945 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest - Scrolled till search button..
+10:59:18.832 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest - clicked on search button..
+10:59:21.927 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest - Validating property list page..
+10:59:21.928 [main] INFO  testCases.TC019_VerifyHTaxLastPaymentUpdateTest - *****Finished TC019_VerifyHTaxLastPaymentUpdateTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:59:00 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_CounterReportPageExists" classname="testCases.TC020_VerifyCounterReportTest" time="25.442">
+    <system-out><![CDATA[10:59:30.471 [main] INFO  testCases.TC020_VerifyCounterReportTest - *****Starting TC020_VerifyCounterReportTest*****
+10:59:30.982 [main] INFO  testCases.TC020_VerifyCounterReportTest - Clicked on Official Login Button..
+10:59:32.210 [main] INFO  testCases.TC020_VerifyCounterReportTest - Entered Valid username..
+10:59:32.394 [main] INFO  testCases.TC020_VerifyCounterReportTest - Entered Valid Password..
+10:59:34.571 [main] INFO  testCases.TC020_VerifyCounterReportTest - Clicked on Login Button..
+10:59:37.961 [main] INFO  testCases.TC020_VerifyCounterReportTest - Clicked on UD Tax report menu..
+10:59:40.687 [main] INFO  testCases.TC020_VerifyCounterReportTest - Clicked on counter report submenu..
+10:59:42.872 [main] INFO  testCases.TC020_VerifyCounterReportTest - Validating counter report page..
+10:59:43.884 [main] INFO  testCases.TC020_VerifyCounterReportTest - Clicked on search button..
+10:59:55.913 [main] INFO  testCases.TC020_VerifyCounterReportTest - Validating counter report..
+10:59:55.914 [main] INFO  testCases.TC020_VerifyCounterReportTest - *****Finished TC020_VerifyCounterReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:59:25 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_TCCollectionSummaryPageExists" classname="testCases.TC021_VerifyTCCollectionSummaryTest" time="25.222">
+    <system-out><![CDATA[11:00:03.211 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest - *****Starting TC021_VerifyTCCollectionSummaryTest*****
+11:00:03.724 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest - Clicked on Official Login Button..
+11:00:04.877 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest - Entered Valid username..
+11:00:05.063 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest - Entered Valid Password..
+11:00:06.373 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest - Clicked on Login Button..
+11:00:09.650 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest - Clicked on UD Tax report menu..
+11:00:12.695 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest - Clicked on TC collection summary submenu..
+11:00:14.845 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest - Validating TC collection summary page..
+11:00:15.335 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest - Clicked on search button..
+11:00:28.431 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest - Validating TC collection summary report..
+11:00:28.432 [main] INFO  testCases.TC021_VerifyTCCollectionSummaryTest - *****Finished TC021_VerifyTCCollectionSummaryTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 10:59:59 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_DCBULBWisePageExists" classname="testCases.TC022_VerifyDCBReportTest" time="12.028">
+    <system-out><![CDATA[11:00:35.267 [main] INFO  testCases.TC022_VerifyDCBReportTest - *****Starting TC022_VerifyDCBReportTest*****
+11:00:36.129 [main] INFO  testCases.TC022_VerifyDCBReportTest - Clicked on Official Login Button..
+11:00:37.325 [main] INFO  testCases.TC022_VerifyDCBReportTest - Entered Valid username..
+11:00:37.511 [main] INFO  testCases.TC022_VerifyDCBReportTest - Entered Valid Password..
+11:00:38.765 [main] INFO  testCases.TC022_VerifyDCBReportTest - Clicked on Login Button..
+11:00:42.116 [main] INFO  testCases.TC022_VerifyDCBReportTest - Clicked on UD Tax report menu..
+11:00:45.167 [main] INFO  testCases.TC022_VerifyDCBReportTest - Clicked on DCB Report submenu..
+11:00:47.290 [main] INFO  testCases.TC022_VerifyDCBReportTest - Validating DCB ULB Wise page..
+11:00:47.292 [main] INFO  testCases.TC022_VerifyDCBReportTest - *****Finished TC022_VerifyDCBReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:00:32 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_SAFReportPageExists" classname="testCases.TC023_VerifySAFReportTest" time="11.851">
+    <system-out><![CDATA[11:00:54.795 [main] INFO  testCases.TC023_VerifySAFReportTest - *****Starting TC023_VerifySAFReportTest*****
+11:00:55.348 [main] INFO  testCases.TC023_VerifySAFReportTest - Clicked on Official Login Button..
+11:00:56.482 [main] INFO  testCases.TC023_VerifySAFReportTest - Entered Valid username..
+11:00:56.717 [main] INFO  testCases.TC023_VerifySAFReportTest - Entered Valid Password..
+11:00:58.298 [main] INFO  testCases.TC023_VerifySAFReportTest - Clicked on Login Button..
+11:01:01.667 [main] INFO  testCases.TC023_VerifySAFReportTest - Clicked on UD Tax report menu..
+11:01:04.462 [main] INFO  testCases.TC023_VerifySAFReportTest - Clicked on SAF Report submenu..
+11:01:06.633 [main] INFO  testCases.TC023_VerifySAFReportTest - Validating SAF report page..
+11:01:06.634 [main] INFO  testCases.TC023_VerifySAFReportTest - *****Finished TC023_VerifySAFReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:00:50 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_WardWiseCollectionReportPageExists" classname="testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest" time="25.47">
+    <system-out><![CDATA[11:01:14.682 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest - *****Starting TC024_VerifyZoneAndWardWiseCollectionTest*****
+11:01:15.367 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest - Clicked on Official Login Button..
+11:01:16.306 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest - Entered Valid username..
+11:01:16.491 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest - Entered Valid Password..
+11:01:17.800 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest - Clicked on Login Button..
+11:01:21.148 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest - Clicked on UD Tax report menu..
+11:01:24.047 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest - Clicked on zone and ward wise collection report submenu..
+11:01:26.215 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest - Validating ward wise collection report page..
+11:01:27.123 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest - Clicked on search button..
+11:01:40.149 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest - Validating ward wise collection report..
+11:01:40.150 [main] INFO  testCases.TC024_VerifyZoneAndWardWiseCollectionReportTest - *****Finished TC024_VerifyZoneAndWardWiseCollectionTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:01:10 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_PaymentModeWiseCollectionPageExists" classname="testCases.TC025_VerifyPaymentModeWiseCollectionTest" time="26.551">
+    <system-out><![CDATA[11:01:48.682 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest - *****Starting TC025_VerifyPaymentModeWiseCollectionTest*****
+11:01:49.595 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest - Clicked on Official Login Button..
+11:01:50.748 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest - Entered Valid username..
+11:01:50.940 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest - Entered Valid Password..
+11:01:52.244 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest - Clicked on Login Button..
+11:01:55.534 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest - Clicked on UD Tax report menu..
+11:01:58.931 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest - Clicked on payment mode wise collection submenu..
+11:02:01.161 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest - Validating payment mode wise coll page..
+11:02:02.177 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest - Clicked on search button..
+11:02:15.239 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest - Validating payment mode wise coll report..
+11:02:15.240 [main] INFO  testCases.TC025_VerifyPaymentModeWiseCollectionTest - *****Finished TC025_VerifyPaymentModeWiseCollectionTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:01:43 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_AllModuleReportPageExists" classname="testCases.TC026_VerifyULBReportTest" time="11.878">
+    <system-out><![CDATA[11:02:22.919 [main] INFO  testCases.TC026_VerifyULBReportTest - *****Starting TC026_VerifyULBReportTest*****
+11:02:23.509 [main] INFO  testCases.TC026_VerifyULBReportTest - Clicked on Official Login Button..
+11:02:24.462 [main] INFO  testCases.TC026_VerifyULBReportTest - Entered Valid username..
+11:02:24.651 [main] INFO  testCases.TC026_VerifyULBReportTest - Entered Valid Password..
+11:02:25.996 [main] INFO  testCases.TC026_VerifyULBReportTest - Clicked on Login Button..
+11:02:29.249 [main] INFO  testCases.TC026_VerifyULBReportTest - Clicked on UD Tax report menu..
+11:02:32.277 [main] INFO  testCases.TC026_VerifyULBReportTest - Clicked on ULB report submenu..
+11:02:34.398 [main] INFO  testCases.TC026_VerifyULBReportTest - Validating all module report page..
+11:02:34.789 [main] INFO  testCases.TC026_VerifyULBReportTest - Clicked on search button..
+11:02:34.790 [main] INFO  testCases.TC026_VerifyULBReportTest - *****Finished TC026_VerifyULBReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:02:18 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_TransactionDeactivateReportPageExists" classname="testCases.TC027_VerifyTransactionDeactivateReportTest" time="25.992">
+    <system-out><![CDATA[11:02:42.093 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest - *****Starting TC027_VerifyTransactionDeactivateReportTest*****
+11:02:42.707 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest - Clicked on Official Login Button..
+11:02:43.800 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest - Entered Valid username..
+11:02:43.996 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest - Entered Valid Password..
+11:02:45.327 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest - Clicked on Login Button..
+11:02:48.598 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest - Clicked on UD Tax report menu..
+11:02:51.842 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest - Clicked on transaction deactivate report submenu..
+11:02:54.001 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest - Validating transaction deactivate report page..
+11:02:54.986 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest - Clicked on search button..
+11:03:08.083 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest - Validating transaction deactivate report..
+11:03:08.083 [main] INFO  testCases.TC027_VerifyTransactionDeactivateReportTest - *****Finished TC027_VerifyTransactionDeactivateReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:02:37 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_AllModuleOperatorWiseCollectionPageExists" classname="testCases.TC028_VerifyAllModuleTCSummaryTest" time="25.632">
+    <system-out><![CDATA[11:03:17.224 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest - *****Starting TC028_VerifyAllModuleTCSummaryTest*****
+11:03:17.725 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest - Clicked on Official Login Button..
+11:03:18.923 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest - Entered Valid username..
+11:03:19.118 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest - Entered Valid Password..
+11:03:20.455 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest - Clicked on Login Button..
+11:03:23.895 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest - Clicked on UD Tax report menu..
+11:03:26.783 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest - Clicked on all module TC summary submenu..
+11:03:28.963 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest - Validating all module operator wise collection page..
+11:03:29.791 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest - Clicked on search button..
+11:03:42.855 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest - Validating all module operator wise collection report..
+11:03:42.856 [main] INFO  testCases.TC028_VerifyAllModuleTCSummaryTest - *****Finished TC028_VerifyAllModuleTCSummaryTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:03:10 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_PrintAllPaymentReceiptPageExists" classname="testCases.TC029_VerifyPrintAllPaymentReceiptTest" time="15.375">
+    <system-out><![CDATA[11:03:50.258 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest - *****Starting TC029_VerifyPrintAllPaymentReceiptTest*****
+11:03:50.881 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest - Clicked on Official Login Button..
+11:03:51.819 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest - Entered Valid username..
+11:03:52.052 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest - Entered Valid Password..
+11:03:53.461 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest - Clicked on Login Button..
+11:03:56.753 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest - Clicked on UD Tax report menu..
+11:03:59.864 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest - Clicked on print all payment receipt submenu..
+11:04:01.984 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest - Validating print all payment receipt page..
+11:04:02.625 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest - Clicked on search button..
+11:04:05.631 [main] INFO  testCases.TC029_VerifyPrintAllPaymentReceiptTest - *****Finished TC029_VerifyPrintAllPaymentReceiptTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:03:46 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_DCBReportPageExists" classname="testCases.TC030_VerifyPropertyWiseDCBTest" time="20.646">
+    <system-out><![CDATA[11:04:14.557 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest - *****Starting TC030_VerifyPropertyWiseDCBTest*****
+11:04:15.048 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest - Clicked on Official Login Button..
+11:04:16.295 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest - Entered Valid username..
+11:04:16.519 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest - Entered Valid Password..
+11:04:18.032 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest - Clicked on Login Button..
+11:04:21.279 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest - Clicked on UD Tax report menu..
+11:04:23.367 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest - Scrolled till property wise DCB submenu..
+11:04:27.420 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest - Clicked on property wise DCB submenu..
+11:04:29.453 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest - Scrolled till upper most of web page..
+11:04:31.548 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest - Validating DCB report page..
+11:04:32.193 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest - Clicked on search button..
+11:04:35.202 [main] INFO  testCases.TC030_VerifyPropertyWiseDCBTest - *****Finished TC030_VerifyPropertyWiseDCBTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:04:08 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_PrintAllDemandReceiptPageExists" classname="testCases.TC031_VerifyPrintAllDemandReceiptTest" time="22.229">
+    <system-out><![CDATA[11:04:42.503 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest - *****Starting TC031_VerifyPrintAllDemandReceiptTest*****
+11:04:43.006 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest - Clicked on Official Login Button..
+11:04:44.082 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest - Entered Valid username..
+11:04:44.274 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest - Entered Valid Password..
+11:04:44.674 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest - Clicked on Login Button..
+11:04:47.905 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest - Clicked on UD Tax report menu..
+11:04:49.989 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest - Scrolled till print all demand receipt submenu..
+11:04:53.862 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest - Clicked on print all demand receipt submenu..
+11:04:55.892 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest - Scrolled till upper most of web page..
+11:04:58.007 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest - Validating print all deman receipt page..
+11:04:58.726 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest - Selected ward no. ..
+11:04:58.921 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest - Entered amount from..
+11:04:59.131 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest - Entered amount upto..
+11:04:59.716 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest - Clicked on search button..
+11:05:04.731 [main] INFO  testCases.TC031_VerifyPrintAllDemandReceiptTest - *****Finished TC031_VerifyPrintAllDemandReceiptTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:04:38 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_ReassessmentDiffReportPageExists" classname="testCases.TC032_VerifyReassessmentDiffTest" time="20.731">
+    <system-out><![CDATA[11:05:11.652 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest - *****Starting TC032_VerifyReassessmentDiffTest*****
+11:05:12.718 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest - Clicked on Official Login Button..
+11:05:13.703 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest - Entered Valid username..
+11:05:13.896 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest - Entered Valid Password..
+11:05:15.283 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest - Clicked on Login Button..
+11:05:18.537 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest - Clicked on UD Tax report menu..
+11:05:20.614 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest - Scrolled till reassessment diff submenu..
+11:05:24.603 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest - Clicked on reassessment diff submenu..
+11:05:26.628 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest - Scrolled till upper most of web page..
+11:05:28.868 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest - Validating reassessment diff. report page..
+11:05:29.368 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest - Clicked on search button..
+11:05:32.382 [main] INFO  testCases.TC032_VerifyReassessmentDiffTest - *****Finished TC032_VerifyReassessmentDiffTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:05:07 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_ChequeBouncedCollectionReportPageExists" classname="testCases.TC033_VerifyChequeBouncedCollectionReportTest" time="22.647">
+    <system-out><![CDATA[11:05:46.553 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest - *****Starting TC033_VerifyChequeBouncedCollectionReportTest*****
+11:05:48.479 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest - Clicked on Official Login Button..
+11:05:49.139 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest - Entered Valid username..
+11:05:49.449 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest - Entered Valid Password..
+11:05:51.947 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest - Clicked on Login Button..
+11:05:55.393 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest - Clicked on UD Tax report menu..
+11:05:57.500 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest - Scrolled till cheque bounced collection report submenu..
+11:06:01.651 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest - Clicked on cheque bounced collection report submenu..
+11:06:03.670 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest - Scrolled till upper most of web page..
+11:06:05.800 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest - Validating cheque bounced collection report page..
+11:06:06.187 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest - Clicked on search button..
+11:06:09.199 [main] INFO  testCases.TC033_VerifyChequeBouncedCollectionReportTest - *****Finished TC033_VerifyChequeBouncedCollectionReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:05:35 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_TaxCollectionReportPageExists" classname="testCases.TC034_VerifyTaxCollectionReportTest" time="17.101">
+    <system-out><![CDATA[11:06:16.203 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest - *****Starting TC034_VerifyTaxCollectionReportTest*****
+11:06:17.110 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest - Clicked on Official Login Button..
+11:06:18.226 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest - Entered Valid username..
+11:06:18.412 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest - Entered Valid Password..
+11:06:19.818 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest - Clicked on Login Button..
+11:06:23.064 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest - Clicked on UD Tax report menu..
+11:06:25.159 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest - Scrolled till tax collection report submenu..
+11:06:29.116 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest - Clicked on tax collection report submenu..
+11:06:31.140 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest - Scrolled till upper most of web page..
+11:06:33.303 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest - Validating tax collection report page..
+11:06:33.303 [main] INFO  testCases.TC034_VerifyTaxCollectionReportTest - *****Finished TC034_VerifyTaxCollectionReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:06:12 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_ApptiFormListPageExists" classname="testCases.TC035_VerifyApptiListTest" time="16.908">
+    <system-out><![CDATA[11:06:40.284 [main] INFO  testCases.TC035_VerifyApptiListTest - *****Starting TC035_VerifyApptiListTest*****
+11:06:41.233 [main] INFO  testCases.TC035_VerifyApptiListTest - Clicked on Official Login Button..
+11:06:42.147 [main] INFO  testCases.TC035_VerifyApptiListTest - Entered Valid username..
+11:06:42.332 [main] INFO  testCases.TC035_VerifyApptiListTest - Entered Valid Password..
+11:06:43.660 [main] INFO  testCases.TC035_VerifyApptiListTest - Clicked on Login Button..
+11:06:46.909 [main] INFO  testCases.TC035_VerifyApptiListTest - Clicked on UD Tax report menu..
+11:06:48.985 [main] INFO  testCases.TC035_VerifyApptiListTest - Scrolled till appti list submenu..
+11:06:52.949 [main] INFO  testCases.TC035_VerifyApptiListTest - Clicked on appti list submenu..
+11:06:55.079 [main] INFO  testCases.TC035_VerifyApptiListTest - Scrolled till upper most of web page..
+11:06:57.189 [main] INFO  testCases.TC035_VerifyApptiListTest - Validating appti from list page..
+11:06:57.189 [main] INFO  testCases.TC035_VerifyApptiListTest - *****Finished TC035_VerifyApptiListTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:06:36 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_AppttiPendingReportPageExists" classname="testCases.TC036_VerifyAppttiPendingReportTest" time="30.24">
+    <system-out><![CDATA[11:07:04.636 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest - *****Starting TC036_VerifyAppttiPendingReportTest*****
+11:07:05.223 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest - Clicked on Official Login Button..
+11:07:06.160 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest - Entered Valid username..
+11:07:06.430 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest - Entered Valid Password..
+11:07:08.126 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest - Clicked on Login Button..
+11:07:11.376 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest - Clicked on UD Tax report menu..
+11:07:13.491 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest - Scrolled till apptti pending report submenu..
+11:07:18.166 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest - Clicked on apptti pending report submenu..
+11:07:20.185 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest - Scrolled till upper most of web page..
+11:07:22.297 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest - Validating apptti pending report page..
+11:07:22.774 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest - Clicked on search button..
+11:07:34.874 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest - Validating apptti pending report..
+11:07:34.874 [main] INFO  testCases.TC036_VerifyAppttiPendingReportTest - *****Finished TC036_VerifyAppttiPendingReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:07:00 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_ApptiRejectListPageExists" classname="testCases.TC037_VerifyApptiRejectListTest" time="19.426">
+    <system-out><![CDATA[11:07:42.313 [main] INFO  testCases.TC037_VerifyApptiRejectListTest - *****Starting TC037_VerifyApptiRejectListTest*****
+11:07:43.424 [main] INFO  testCases.TC037_VerifyApptiRejectListTest - Clicked on Official Login Button..
+11:07:44.326 [main] INFO  testCases.TC037_VerifyApptiRejectListTest - Entered Valid username..
+11:07:44.519 [main] INFO  testCases.TC037_VerifyApptiRejectListTest - Entered Valid Password..
+11:07:45.826 [main] INFO  testCases.TC037_VerifyApptiRejectListTest - Clicked on Login Button..
+11:07:49.079 [main] INFO  testCases.TC037_VerifyApptiRejectListTest - Clicked on UD Tax report menu..
+11:07:51.194 [main] INFO  testCases.TC037_VerifyApptiRejectListTest - Scrolled till appti reject list submenu..
+11:07:55.131 [main] INFO  testCases.TC037_VerifyApptiRejectListTest - Clicked on appti reject list submenu..
+11:07:57.183 [main] INFO  testCases.TC037_VerifyApptiRejectListTest - Scrolled till upper most of web page..
+11:07:59.299 [main] INFO  testCases.TC037_VerifyApptiRejectListTest - Validating appti reject list page..
+11:07:59.727 [main] INFO  testCases.TC037_VerifyApptiRejectListTest - Clicked on search button..
+11:08:01.738 [main] INFO  testCases.TC037_VerifyApptiRejectListTest - *****Finished TC037_VerifyApptiRejectListTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:07:38 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_TCVisitReportPageExists" classname="testCases.TC038_VerifyTCVisitReportTest" time="19.757">
+    <system-out><![CDATA[11:08:08.422 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - *****Starting TC038_VerifyTCVisitReportTest*****
+11:08:09.543 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Clicked on Official Login Button..
+11:08:10.521 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Entered Valid username..
+11:08:10.705 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Entered Valid Password..
+11:08:12.256 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Clicked on Login Button..
+11:08:15.522 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Clicked on UD Tax report menu..
+11:08:17.622 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Scrolled till TC visit report submenu..
+11:08:21.599 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Clicked on TC visit report submenu..
+11:08:23.633 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Scrolled till upper most of web page..
+11:08:25.739 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Validating TC visit report page..
+11:08:26.175 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - Clicked on search button..
+11:08:28.177 [main] INFO  testCases.TC038_VerifyTCVisitReportTest - *****Finished TC038_VerifyTCVisitReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:08:04 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_TCVisitSummaryPageExists" classname="testCases.TC039_VerifyTCVisitSummaryTest" time="19.057">
+    <system-out><![CDATA[11:08:35.358 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest - *****Starting TC039_VerifyTCVisitSummaryTest*****
+11:08:36.091 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest - Clicked on Official Login Button..
+11:08:37.006 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest - Entered Valid username..
+11:08:37.210 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest - Entered Valid Password..
+11:08:38.506 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest - Clicked on Login Button..
+11:08:41.753 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest - Clicked on UD Tax report menu..
+11:08:43.837 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest - Scrolled till TC visit summary submenu..
+11:08:47.845 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest - Clicked on TC visit summary submenu..
+11:08:49.877 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest - Scrolled till upper most of web page..
+11:08:51.998 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest - Validating TC visit summary page..
+11:08:52.407 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest - Clicked on search button..
+11:08:54.413 [main] INFO  testCases.TC039_VerifyTCVisitSummaryTest - *****Finished TC039_VerifyTCVisitSummaryTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:08:31 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_PropertyWiseTCVisitPageExists" classname="testCases.TC040_VerifyPropertyWiseTCVisitTest" time="29.47">
+    <system-out><![CDATA[11:09:01.921 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest - *****Starting TC040_VerifyPropertyWiseTCVisitTest*****
+11:09:02.609 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest - Clicked on Official Login Button..
+11:09:03.556 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest - Entered Valid username..
+11:09:03.766 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest - Entered Valid Password..
+11:09:04.174 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest - Clicked on Login Button..
+11:09:07.421 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest - Clicked on UD Tax report menu..
+11:09:09.508 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest - Scrolled till property wise TC visit submenu..
+11:09:13.559 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest - Clicked on property wise TC visit submenu..
+11:09:15.615 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest - Scrolled till upper most of web page..
+11:09:17.738 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest - Validating property wise TC visit page..
+11:09:18.290 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest - Clicked on search button..
+11:09:31.390 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest - Validating None to None report..
+11:09:31.391 [main] INFO  testCases.TC040_VerifyPropertyWiseTCVisitTest - *****Finished TC040_VerifyPropertyWiseTCVisitTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:08:57 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_TLVisitReportPageExists" classname="testCases.TC041_VerifyTLVisitReportTest" time="19.417">
+    <system-out><![CDATA[11:09:38.899 [main] INFO  testCases.TC041_VerifyTLVisitReportTest - *****Starting TC041_VerifyTLVisitReportTest*****
+11:09:39.578 [main] INFO  testCases.TC041_VerifyTLVisitReportTest - Clicked on Official Login Button..
+11:09:40.519 [main] INFO  testCases.TC041_VerifyTLVisitReportTest - Entered Valid username..
+11:09:40.707 [main] INFO  testCases.TC041_VerifyTLVisitReportTest - Entered Valid Password..
+11:09:42.088 [main] INFO  testCases.TC041_VerifyTLVisitReportTest - Clicked on Login Button..
+11:09:45.330 [main] INFO  testCases.TC041_VerifyTLVisitReportTest - Clicked on UD Tax report menu..
+11:09:47.401 [main] INFO  testCases.TC041_VerifyTLVisitReportTest - Scrolled till TL visit report submenu..
+11:09:51.723 [main] INFO  testCases.TC041_VerifyTLVisitReportTest - Clicked on TL visit report submenu..
+11:09:53.742 [main] INFO  testCases.TC041_VerifyTLVisitReportTest - Scrolled till upper most of web page..
+11:09:55.832 [main] INFO  testCases.TC041_VerifyTLVisitReportTest - Validating TL visit report page..
+11:09:56.299 [main] INFO  testCases.TC041_VerifyTLVisitReportTest - Clicked on search button..
+11:09:58.307 [main] INFO  testCases.TC041_VerifyTLVisitReportTest - *****Finished TC041_VerifyTLVisitReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:09:34 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_AllUpdationReportPageExists" classname="testCases.TC042_VerifyAllUpdationReportTest" time="30.743">
+    <system-out><![CDATA[11:10:05.175 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest - *****Starting TC042_VerifyAllUpdationReportTest*****
+11:10:06.235 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest - Clicked on Official Login Button..
+11:10:07.242 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest - Entered Valid username..
+11:10:07.431 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest - Entered Valid Password..
+11:10:08.871 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest - Clicked on Login Button..
+11:10:12.101 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest - Clicked on UD Tax report menu..
+11:10:14.175 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest - Scrolled till all updation report submenu..
+11:10:18.105 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest - Clicked on all updation report submenu..
+11:10:20.273 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest - Scrolled till upper most of web page..
+11:10:22.420 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest - Validating property update report page..
+11:10:22.859 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest - Clicked on search button..
+11:10:35.922 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest - Validating None to None report..
+11:10:35.923 [main] INFO  testCases.TC042_VerifyAllUpdationReportTest - *****Finished TC042_VerifyAllUpdationReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:10:01 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_SurveyReportPageExists" classname="testCases.TC043_VerifySurveyReportTest" time="22.164">
+    <system-out><![CDATA[11:10:43.365 [main] INFO  testCases.TC043_VerifySurveyReportTest - *****Starting TC043_VerifySurveyReportTest*****
+11:10:43.983 [main] INFO  testCases.TC043_VerifySurveyReportTest - Clicked on Official Login Button..
+11:10:45.245 [main] INFO  testCases.TC043_VerifySurveyReportTest - Entered Valid username..
+11:10:45.481 [main] INFO  testCases.TC043_VerifySurveyReportTest - Entered Valid Password..
+11:10:46.986 [main] INFO  testCases.TC043_VerifySurveyReportTest - Clicked on Login Button..
+11:10:50.902 [main] INFO  testCases.TC043_VerifySurveyReportTest - Clicked on property survey menu..
+11:10:52.986 [main] INFO  testCases.TC043_VerifySurveyReportTest - Scrolled till survey report submenu..
+11:10:57.038 [main] INFO  testCases.TC043_VerifySurveyReportTest - Clicked on survey report submenu..
+11:10:59.119 [main] INFO  testCases.TC043_VerifySurveyReportTest - Scrolled till upper most of web page..
+11:11:01.272 [main] INFO  testCases.TC043_VerifySurveyReportTest - Validating survey report page..
+11:11:02.512 [main] INFO  testCases.TC043_VerifySurveyReportTest - Clicked on search button..
+11:11:05.527 [main] INFO  testCases.TC043_VerifySurveyReportTest - *****Finished TC043_VerifySurveyReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:10:38 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_SurveySummaryReportPageExists" classname="testCases.TC044_VerifySurveySummaryReportTest" time="31.411">
+    <system-out><![CDATA[11:11:12.749 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest - *****Starting TC044_VerifySurveySummaryReportTest*****
+11:11:14.174 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest - Clicked on Official Login Button..
+11:11:14.972 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest - Entered Valid username..
+11:11:15.152 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest - Entered Valid Password..
+11:11:16.519 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest - Clicked on Login Button..
+11:11:19.799 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest - Clicked on property survey menu..
+11:11:21.902 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest - Scrolled till survey summary report submenu..
+11:11:25.817 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest - Clicked on survey summary report submenu..
+11:11:27.903 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest - Scrolled till upper most of web page..
+11:11:30.022 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest - Validating survey summary report page..
+11:11:31.116 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest - Clicked on search button..
+11:11:44.158 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest - Validating None to None report..
+11:11:44.159 [main] INFO  testCases.TC044_VerifySurveySummaryReportTest - *****Finished TC044_VerifySurveySummaryReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:11:09 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_SurveyTeamSummaryPageExists" classname="testCases.TC045_VerifySurveyTeamSummaryTest" time="30.54">
+    <system-out><![CDATA[11:11:53.233 [main] INFO  testCases.TC045_VerifySurveyTeamSummaryTest - *****Starting TC045_VerifySurveyTeamSummaryTest*****
+11:11:53.876 [main] INFO  testCases.TC045_VerifySurveyTeamSummaryTest - Clicked on Official Login Button..
+11:11:54.812 [main] INFO  testCases.TC045_VerifySurveyTeamSummaryTest - Entered Valid username..
+11:11:54.996 [main] INFO  testCases.TC045_VerifySurveyTeamSummaryTest - Entered Valid Password..
+11:11:56.471 [main] INFO  testCases.TC045_VerifySurveyTeamSummaryTest - Clicked on Login Button..
+11:11:59.772 [main] INFO  testCases.TC045_VerifySurveyTeamSummaryTest - Clicked on property survey menu..
+11:12:01.870 [main] INFO  testCases.TC045_VerifySurveyTeamSummaryTest - Scrolled till survey team summary submenu..
+11:12:06.005 [main] INFO  testCases.TC045_VerifySurveyTeamSummaryTest - Clicked on survey team summary submenu..
+11:12:08.032 [main] INFO  testCases.TC045_VerifySurveyTeamSummaryTest - Scrolled till upper most of web page..
+11:12:10.152 [main] INFO  testCases.TC045_VerifySurveyTeamSummaryTest - Validating survey team summary page..
+11:12:10.695 [main] INFO  testCases.TC045_VerifySurveyTeamSummaryTest - Clicked on search button..
+11:12:23.774 [main] INFO  testCases.TC045_VerifySurveyTeamSummaryTest - Validating None to None report..
+11:12:23.774 [main] INFO  testCases.TC045_VerifySurveyTeamSummaryTest - *****Finished TC045_VerifySurveyTeamSummaryTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:11:47 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_SurveyAssessedListPageExists" classname="testCases.TC046_VerifySurveyAssessedListTest" time="19.474">
+    <system-out><![CDATA[11:12:31.067 [main] INFO  testCases.TC046_VerifySurveyAssessedListTest - *****Starting TC046_VerifySurveyAssessedListTest*****
+11:12:31.624 [main] INFO  testCases.TC046_VerifySurveyAssessedListTest - Clicked on Official Login Button..
+11:12:32.685 [main] INFO  testCases.TC046_VerifySurveyAssessedListTest - Entered Valid username..
+11:12:32.882 [main] INFO  testCases.TC046_VerifySurveyAssessedListTest - Entered Valid Password..
+11:12:34.345 [main] INFO  testCases.TC046_VerifySurveyAssessedListTest - Clicked on Login Button..
+11:12:37.577 [main] INFO  testCases.TC046_VerifySurveyAssessedListTest - Clicked on property survey menu..
+11:12:39.667 [main] INFO  testCases.TC046_VerifySurveyAssessedListTest - Scrolled till survey assessed list submenu..
+11:12:43.609 [main] INFO  testCases.TC046_VerifySurveyAssessedListTest - Clicked on survey assessed list submenu..
+11:12:45.707 [main] INFO  testCases.TC046_VerifySurveyAssessedListTest - Scrolled till upper most of web page..
+11:12:47.838 [main] INFO  testCases.TC046_VerifySurveyAssessedListTest - Validating survey assessed list page..
+11:12:48.518 [main] INFO  testCases.TC046_VerifySurveyAssessedListTest - Clicked on search button..
+11:12:50.537 [main] INFO  testCases.TC046_VerifySurveyAssessedListTest - *****Finished TC046_VerifySurveyAssessedListTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:12:26 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_SurveyAssessedReportPageExists" classname="testCases.TC047_VerifySurveyAssessedReportTest" time="19.13">
+    <system-out><![CDATA[11:13:01.799 [main] INFO  testCases.TC047_VerifySurveyAssessedReportTest - *****Starting TC047_VerifySurveyAssessedReportTest*****
+11:13:02.406 [main] INFO  testCases.TC047_VerifySurveyAssessedReportTest - Clicked on Official Login Button..
+11:13:03.330 [main] INFO  testCases.TC047_VerifySurveyAssessedReportTest - Entered Valid username..
+11:13:03.517 [main] INFO  testCases.TC047_VerifySurveyAssessedReportTest - Entered Valid Password..
+11:13:04.809 [main] INFO  testCases.TC047_VerifySurveyAssessedReportTest - Clicked on Login Button..
+11:13:08.146 [main] INFO  testCases.TC047_VerifySurveyAssessedReportTest - Clicked on property survey menu..
+11:13:10.247 [main] INFO  testCases.TC047_VerifySurveyAssessedReportTest - Scrolled till survey assessed report submenu..
+11:13:14.275 [main] INFO  testCases.TC047_VerifySurveyAssessedReportTest - Clicked on survey assessed report submenu..
+11:13:16.315 [main] INFO  testCases.TC047_VerifySurveyAssessedReportTest - Scrolled till upper most of web page..
+11:13:18.450 [main] INFO  testCases.TC047_VerifySurveyAssessedReportTest - Validating survey assessed report page..
+11:13:18.926 [main] INFO  testCases.TC047_VerifySurveyAssessedReportTest - Clicked on search button..
+11:13:20.928 [main] INFO  testCases.TC047_VerifySurveyAssessedReportTest - *****Finished TC047_VerifySurveyAssessedReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:12:54 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_WardWiseSurveyReportPageExists" classname="testCases.TC048_VerifyWardWiseSurveyReportTest" time="29.982">
+    <system-out><![CDATA[11:13:28.470 [main] INFO  testCases.TC048_VerifyWardWiseSurveyReportTest - *****Starting TC048_VerifyWardWiseSurveyReportTest*****
+11:13:29.067 [main] INFO  testCases.TC048_VerifyWardWiseSurveyReportTest - Clicked on Official Login Button..
+11:13:30.007 [main] INFO  testCases.TC048_VerifyWardWiseSurveyReportTest - Entered Valid username..
+11:13:30.191 [main] INFO  testCases.TC048_VerifyWardWiseSurveyReportTest - Entered Valid Password..
+11:13:31.426 [main] INFO  testCases.TC048_VerifyWardWiseSurveyReportTest - Clicked on Login Button..
+11:13:34.668 [main] INFO  testCases.TC048_VerifyWardWiseSurveyReportTest - Clicked on property survey menu..
+11:13:36.754 [main] INFO  testCases.TC048_VerifyWardWiseSurveyReportTest - Scrolled till ward wise survey report submenu..
+11:13:40.703 [main] INFO  testCases.TC048_VerifyWardWiseSurveyReportTest - Clicked on ward wise survey report submenu..
+11:13:42.728 [main] INFO  testCases.TC048_VerifyWardWiseSurveyReportTest - Scrolled till upper most of web page..
+11:13:44.840 [main] INFO  testCases.TC048_VerifyWardWiseSurveyReportTest - Validating ward wise survey report page..
+11:13:45.363 [main] INFO  testCases.TC048_VerifyWardWiseSurveyReportTest - Clicked on search button..
+11:13:58.449 [main] INFO  testCases.TC048_VerifyWardWiseSurveyReportTest - Validating None to None report..
+11:13:58.450 [main] INFO  testCases.TC048_VerifyWardWiseSurveyReportTest - *****Finished TC048_VerifyWardWiseSurveyReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:13:24 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_SurveyPendingReportPageExists" classname="testCases.TC049_VerifySurveyPendingReportTest" time="30.555">
+    <system-out><![CDATA[11:14:05.790 [main] INFO  testCases.TC049_VerifySurveyPendingReportTest - *****Starting TC049_VerifySurveyPendingReportTest*****
+11:14:06.804 [main] INFO  testCases.TC049_VerifySurveyPendingReportTest - Clicked on Official Login Button..
+11:14:07.758 [main] INFO  testCases.TC049_VerifySurveyPendingReportTest - Entered Valid username..
+11:14:07.941 [main] INFO  testCases.TC049_VerifySurveyPendingReportTest - Entered Valid Password..
+11:14:09.172 [main] INFO  testCases.TC049_VerifySurveyPendingReportTest - Clicked on Login Button..
+11:14:12.415 [main] INFO  testCases.TC049_VerifySurveyPendingReportTest - Clicked on property survey menu..
+11:14:14.489 [main] INFO  testCases.TC049_VerifySurveyPendingReportTest - Scrolled till survey pending report submenu..
+11:14:18.579 [main] INFO  testCases.TC049_VerifySurveyPendingReportTest - Clicked on survey pending report submenu..
+11:14:20.644 [main] INFO  testCases.TC049_VerifySurveyPendingReportTest - Scrolled till upper most of web page..
+11:14:22.778 [main] INFO  testCases.TC049_VerifySurveyPendingReportTest - Validating survey pending report page..
+11:14:23.273 [main] INFO  testCases.TC049_VerifySurveyPendingReportTest - Clicked on search button..
+11:14:36.343 [main] INFO  testCases.TC049_VerifySurveyPendingReportTest - Validating None to None report..
+11:14:36.343 [main] INFO  testCases.TC049_VerifySurveyPendingReportTest - *****Finished TC049_VerifySurveyPendingReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:14:01 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_SurveyLevelSummaryReportPageExists" classname="testCases.TC050_VerifySurveyLevelSummaryReportTest" time="32.486">
+    <system-out><![CDATA[11:14:43.519 [main] INFO  testCases.TC050_VerifySurveyLevelSummaryReportTest - *****Starting TC050_VerifySurveyLevelSummaryReportTest*****
+11:14:43.987 [main] INFO  testCases.TC050_VerifySurveyLevelSummaryReportTest - Clicked on Official Login Button..
+11:14:45.137 [main] INFO  testCases.TC050_VerifySurveyLevelSummaryReportTest - Entered Valid username..
+11:14:45.326 [main] INFO  testCases.TC050_VerifySurveyLevelSummaryReportTest - Entered Valid Password..
+11:14:45.735 [main] INFO  testCases.TC050_VerifySurveyLevelSummaryReportTest - Clicked on Login Button..
+11:14:51.834 [main] INFO  testCases.TC050_VerifySurveyLevelSummaryReportTest - Clicked on property survey menu..
+11:14:53.911 [main] INFO  testCases.TC050_VerifySurveyLevelSummaryReportTest - Scrolled till survey level summary report submenu..
+11:14:57.958 [main] INFO  testCases.TC050_VerifySurveyLevelSummaryReportTest - Clicked on survey level summary report submenu..
+11:14:59.989 [main] INFO  testCases.TC050_VerifySurveyLevelSummaryReportTest - Scrolled till upper most of web page..
+11:15:02.143 [main] INFO  testCases.TC050_VerifySurveyLevelSummaryReportTest - Validating survey level summary report page..
+11:15:02.958 [main] INFO  testCases.TC050_VerifySurveyLevelSummaryReportTest - Clicked on search button..
+11:15:16.003 [main] INFO  testCases.TC050_VerifySurveyLevelSummaryReportTest - Validating None to None report..
+11:15:16.004 [main] INFO  testCases.TC050_VerifySurveyLevelSummaryReportTest - *****Finished TC050_VerifySurveyLevelSummaryReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:14:39 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_UserWiseForwardSummaryPageExists" classname="testCases.TC051_VerifyUserWiseForwardSummaryTest" time="30.901">
+    <system-out><![CDATA[11:15:23.171 [main] INFO  testCases.TC051_VerifyUserWiseForwardSummaryTest - *****Starting TC051_VerifyUserWiseForwardSummaryTest*****
+11:15:23.866 [main] INFO  testCases.TC051_VerifyUserWiseForwardSummaryTest - Clicked on Official Login Button..
+11:15:24.825 [main] INFO  testCases.TC051_VerifyUserWiseForwardSummaryTest - Entered Valid username..
+11:15:25.007 [main] INFO  testCases.TC051_VerifyUserWiseForwardSummaryTest - Entered Valid Password..
+11:15:26.336 [main] INFO  testCases.TC051_VerifyUserWiseForwardSummaryTest - Clicked on Login Button..
+11:15:29.589 [main] INFO  testCases.TC051_VerifyUserWiseForwardSummaryTest - Clicked on property survey menu..
+11:15:31.669 [main] INFO  testCases.TC051_VerifyUserWiseForwardSummaryTest - Scrolled till user wise forward summary submenu..
+11:15:35.807 [main] INFO  testCases.TC051_VerifyUserWiseForwardSummaryTest - Clicked on user wise forward summary submenu..
+11:15:37.885 [main] INFO  testCases.TC051_VerifyUserWiseForwardSummaryTest - Scrolled till upper most of web page..
+11:15:40.012 [main] INFO  testCases.TC051_VerifyUserWiseForwardSummaryTest - Validating user wise forward summary page..
+11:15:41.039 [main] INFO  testCases.TC051_VerifyUserWiseForwardSummaryTest - Clicked on search button..
+11:15:54.070 [main] INFO  testCases.TC051_VerifyUserWiseForwardSummaryTest - Validating None to None report..
+11:15:54.070 [main] INFO  testCases.TC051_VerifyUserWiseForwardSummaryTest - *****Finished TC051_VerifyUserWiseForwardSummaryTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:15:19 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_UserWiseSurveyEditReportPageExists" classname="testCases.TC052_VerifyUserWiseSurveyEditReportTest" time="30.962">
+    <system-out><![CDATA[11:16:01.275 [main] INFO  testCases.TC052_VerifyUserWiseSurveyEditReportTest - *****Starting TC052_VerifyUserWiseSurveyEditReportTest*****
+11:16:02.248 [main] INFO  testCases.TC052_VerifyUserWiseSurveyEditReportTest - Clicked on Official Login Button..
+11:16:03.190 [main] INFO  testCases.TC052_VerifyUserWiseSurveyEditReportTest - Entered Valid username..
+11:16:03.366 [main] INFO  testCases.TC052_VerifyUserWiseSurveyEditReportTest - Entered Valid Password..
+11:16:04.752 [main] INFO  testCases.TC052_VerifyUserWiseSurveyEditReportTest - Clicked on Login Button..
+11:16:07.983 [main] INFO  testCases.TC052_VerifyUserWiseSurveyEditReportTest - Clicked on property survey menu..
+11:16:10.059 [main] INFO  testCases.TC052_VerifyUserWiseSurveyEditReportTest - Scrolled till user wise survey edit report submenu..
+11:16:14.340 [main] INFO  testCases.TC052_VerifyUserWiseSurveyEditReportTest - Clicked on user wise survey edit report submenu..
+11:16:16.518 [main] INFO  testCases.TC052_VerifyUserWiseSurveyEditReportTest - Scrolled till upper most of web page..
+11:16:18.648 [main] INFO  testCases.TC052_VerifyUserWiseSurveyEditReportTest - Validating user wise survey edit report page..
+11:16:19.140 [main] INFO  testCases.TC052_VerifyUserWiseSurveyEditReportTest - Clicked on search button..
+11:16:32.236 [main] INFO  testCases.TC052_VerifyUserWiseSurveyEditReportTest - Validating None to None report..
+11:16:32.236 [main] INFO  testCases.TC052_VerifyUserWiseSurveyEditReportTest - *****Finished TC052_VerifyUserWiseSurveyEditReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:15:57 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_SurveyModificationReportPageExists" classname="testCases.TC053_VerifySurveyModificationReportTest" time="30.767">
+    <system-out><![CDATA[11:16:39.733 [main] INFO  testCases.TC053_VerifySurveyModificationReportTest - *****Starting TC053_VerifySurveyModificationReportTest*****
+11:16:40.264 [main] INFO  testCases.TC053_VerifySurveyModificationReportTest - Clicked on Official Login Button..
+11:16:41.350 [main] INFO  testCases.TC053_VerifySurveyModificationReportTest - Entered Valid username..
+11:16:41.529 [main] INFO  testCases.TC053_VerifySurveyModificationReportTest - Entered Valid Password..
+11:16:42.823 [main] INFO  testCases.TC053_VerifySurveyModificationReportTest - Clicked on Login Button..
+11:16:46.216 [main] INFO  testCases.TC053_VerifySurveyModificationReportTest - Clicked on property survey menu..
+11:16:48.317 [main] INFO  testCases.TC053_VerifySurveyModificationReportTest - Scrolled till survey modification report submenu..
+11:16:52.319 [main] INFO  testCases.TC053_VerifySurveyModificationReportTest - Clicked on survey modification report submenu..
+11:16:54.386 [main] INFO  testCases.TC053_VerifySurveyModificationReportTest - Scrolled till upper most of web page..
+11:16:56.495 [main] INFO  testCases.TC053_VerifySurveyModificationReportTest - Validating survey modification report page..
+11:16:57.457 [main] INFO  testCases.TC053_VerifySurveyModificationReportTest - Clicked on search button..
+11:17:10.499 [main] INFO  testCases.TC053_VerifySurveyModificationReportTest - Validating None to None report..
+11:17:10.499 [main] INFO  testCases.TC053_VerifySurveyModificationReportTest - *****Finished TC053_VerifySurveyModificationReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:16:35 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_SurveyGeotaggingReportPageExists" classname="testCases.TC054_VerifySurveyGeotaggingReportTest" time="21.499">
+    <system-out><![CDATA[11:17:18.532 [main] INFO  testCases.TC054_VerifySurveyGeotaggingReportTest - *****Starting TC054_VerifySurveyGeotaggingReportTest*****
+11:17:19.666 [main] INFO  testCases.TC054_VerifySurveyGeotaggingReportTest - Clicked on Official Login Button..
+11:17:20.748 [main] INFO  testCases.TC054_VerifySurveyGeotaggingReportTest - Entered Valid username..
+11:17:20.981 [main] INFO  testCases.TC054_VerifySurveyGeotaggingReportTest - Entered Valid Password..
+11:17:22.629 [main] INFO  testCases.TC054_VerifySurveyGeotaggingReportTest - Clicked on Login Button..
+11:17:26.067 [main] INFO  testCases.TC054_VerifySurveyGeotaggingReportTest - Clicked on property survey menu..
+11:17:28.237 [main] INFO  testCases.TC054_VerifySurveyGeotaggingReportTest - Scrolled till survey geotagging report submenu..
+11:17:32.477 [main] INFO  testCases.TC054_VerifySurveyGeotaggingReportTest - Clicked on survey geotagging report submenu..
+11:17:34.508 [main] INFO  testCases.TC054_VerifySurveyGeotaggingReportTest - Scrolled till upper most of web page..
+11:17:36.617 [main] INFO  testCases.TC054_VerifySurveyGeotaggingReportTest - Validating survey geotagging report page..
+11:17:37.017 [main] INFO  testCases.TC054_VerifySurveyGeotaggingReportTest - Clicked on search button..
+11:17:40.031 [main] INFO  testCases.TC054_VerifySurveyGeotaggingReportTest - *****Finished TC054_VerifySurveyGeotaggingReportTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:17:13 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
+]]></system-err>
+  </testcase>
+  <testcase name="verify_ExPartySurveyNoticePageExists" classname="testCases.TC055_VerifyExPartySurveyNoticeTest" time="20.718">
+    <system-out><![CDATA[11:17:47.195 [main] INFO  testCases.TC055_VerifyExPartySurveyNoticeTest - *****Starting TC055_VerifyExPartySurveyNoticeTest*****
+11:17:47.936 [main] INFO  testCases.TC055_VerifyExPartySurveyNoticeTest - Clicked on Official Login Button..
+11:17:48.870 [main] INFO  testCases.TC055_VerifyExPartySurveyNoticeTest - Entered Valid username..
+11:17:49.053 [main] INFO  testCases.TC055_VerifyExPartySurveyNoticeTest - Entered Valid Password..
+11:17:50.462 [main] INFO  testCases.TC055_VerifyExPartySurveyNoticeTest - Clicked on Login Button..
+11:17:53.699 [main] INFO  testCases.TC055_VerifyExPartySurveyNoticeTest - Clicked on property survey menu..
+11:17:55.773 [main] INFO  testCases.TC055_VerifyExPartySurveyNoticeTest - Scrolled till ex-party survey notice submenu..
+11:17:59.779 [main] INFO  testCases.TC055_VerifyExPartySurveyNoticeTest - Clicked on ex-party survey notice submenu..
+11:18:01.812 [main] INFO  testCases.TC055_VerifyExPartySurveyNoticeTest - Scrolled till upper most of web page..
+11:18:03.978 [main] INFO  testCases.TC055_VerifyExPartySurveyNoticeTest - Validating ex-party survey notice page..
+11:18:04.900 [main] INFO  testCases.TC055_VerifyExPartySurveyNoticeTest - Clicked on search button..
+11:18:07.911 [main] INFO  testCases.TC055_VerifyExPartySurveyNoticeTest - *****Finished TC055_VerifyExPartySurveyNoticeTest*****
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 11:17:43 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
 WARNING: Unable to find an exact match for CDP version 146, returning the closest version; found: 144; Please update to a Selenium version that supports CDP version 146
 ]]></system-err>
   </testcase>

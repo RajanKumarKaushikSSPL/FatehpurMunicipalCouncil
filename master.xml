@@ -71,7 +71,10 @@
       <class name="testCases.TC053_VerifySurveyModificationReportTest"/>
       <class name="testCases.TC054_VerifySurveyGeotaggingReportTest"/>
       <class name="testCases.TC055_VerifyExPartySurveyNoticeTest"/>
-      
+      <class name="testCases.TC056_VerifySurveyNoticeListTest"/>
+      <class name="testCases.TC057_VerifyBulkSurveyNoticePrintTest"/>
+      <class name="testCases.TC058_VeirfySurveyNoticeReceviedListTest"/>
+      <class name="testCases.TC059_VerifySurveyNoticeReceivedReportTest"/>
       
     </classes>
   </test> <!-- Test -->
