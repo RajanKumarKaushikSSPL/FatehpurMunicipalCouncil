@@ -75,6 +75,10 @@
       <class name="testCases.TC057_VerifyBulkSurveyNoticePrintTest"/>
       <class name="testCases.TC058_VeirfySurveyNoticeReceviedListTest"/>
       <class name="testCases.TC059_VerifySurveyNoticeReceivedReportTest"/>
+      <class name="testCases.TC060_VerifySurveyNoticeDistributedReportTest"/>
+      <class name="testCases.TC061_VerifySurveyDemandReportTest"/>
+      <class name="testCases.TC062_VerifySurveyGISUpdateTest"/>
+      
       
     </classes>
   </test> <!-- Test -->

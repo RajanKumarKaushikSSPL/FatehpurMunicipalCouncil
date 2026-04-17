@@ -183,6 +183,15 @@ public class DashBoardPage extends BasePage {
 	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey Notice Received Report']")
 	WebElement subMenuSurveyNoticeReceivedReport;
 	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey Notice Distributed Report']")
+	WebElement subMenuSurveyNoticeDistributedReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey Demand Report']")
+	WebElement subMenuSurveyDemandReport;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey GIS Update']")
+	WebElement subMenuSurveyGISUpdate;
+	
     JavascriptExecutor js;
 	
 	public boolean isDashBoardPageExists() {
@@ -570,6 +579,33 @@ public class DashBoardPage extends BasePage {
 	
 	public void clickSurveyNoticeRecivedReportSubMenu() {
 		subMenuSurveyNoticeReceivedReport.click();
+	}
+	
+	public void scrollTillSurveyNoticeDistributedReportSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuSurveyNoticeDistributedReport);
+	}
+	
+	public void clickSurveyNoticeDistributedReportSubMenu() {
+		subMenuSurveyNoticeDistributedReport.click();
+	}
+	
+	public void scrollTillSurveyDemandReportSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuSurveyDemandReport);
+	}
+	
+	public void clickSurveyDemandReportSubMenu() {
+		subMenuSurveyDemandReport.click();
+	}
+	
+	public void scrollTillSurveyGISUpdateSubmenu() {
+		js = (JavascriptExecutor) driver;
+		js.executeScript("arguments[0].scrollIntoView(true);", subMenuSurveyGISUpdate);
+	}
+	
+	public void clickSurveyGISUpdateSubMenu() {
+		subMenuSurveyGISUpdate.click();
 	}
 	
 	

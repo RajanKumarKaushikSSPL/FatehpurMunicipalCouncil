@@ -131,7 +131,7 @@ public class ExtentReportManager implements ITestListener {
 			email.setFrom("rajankr.kaushik@sparrowsoftech.net"); //Sender
 			email.setSubject("Test Results");
 			email.setMsg("Please find Attached Report....");
-			email.addTo("rajankr.kaushik@sparrowsoftech.net"); //Receiver
+			email.addTo("aszad.khan@sparrowsoftech.com"); //Receiver
 			email.attach(url,"extent report","please check report...");
 			email.send(); //send the email
 			}catch(Exception e) {
