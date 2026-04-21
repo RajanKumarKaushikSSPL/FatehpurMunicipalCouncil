@@ -16,7 +16,7 @@ public class TC002_LoginDDTTest extends BaseClass {
 	@Test(dataProvider="LoginData",dataProviderClass=DataProviders.class,groups="Datadriven") //getting data provider from different class
 	public void verify_loginDDT(String username,String pwd,String exp) {
         
-		logger.info("*****Starting TC002_LoginDDT*****");
+		logger.info("*****Starting TC002_LoginDDTTest*****");
 		
 		try {
 		//Citizen Page
@@ -98,7 +98,7 @@ public class TC002_LoginDDTTest extends BaseClass {
 			logger.debug("Debug logs..");
 			Assert.fail();
 		}
-		logger.info("*****Finished TC002_LoginDDT*****");
+		logger.info("*****Finished TC002_LoginDDTTest*****");
 		
 	}
 

@@ -35,7 +35,7 @@ public static WebDriver driver;
 public Logger logger; //Log4j
 public Properties p;
 	
-	@BeforeClass(groups={"Sanity","Regression","Master","Datadriven"})
+	@BeforeClass(groups={"Smoke","Sanity","Regression","Master","Datadriven"})
 	@Parameters({"os","browser"})
 	public void setup(String os,String br) throws IOException {
 		
@@ -110,7 +110,7 @@ public Properties p;
 	}
 	
 	
-	@AfterClass(groups={"Sanity","Regression","Master","Datadriven"})
+	@AfterClass(groups={"Smoke","Sanity","Regression","Master","Datadriven"})
 	public void tearDown() {
 		driver.quit();
 	}

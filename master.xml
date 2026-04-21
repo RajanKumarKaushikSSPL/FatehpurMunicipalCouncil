@@ -78,6 +78,14 @@
       <class name="testCases.TC060_VerifySurveyNoticeDistributedReportTest"/>
       <class name="testCases.TC061_VerifySurveyDemandReportTest"/>
       <class name="testCases.TC062_VerifySurveyGISUpdateTest"/>
+      <class name="testCases.TC063_VerifyUDTaxSetUpMenuTest"/>
+      <class name="testCases.TC064_VerifyAssessmentMenuTest"/>
+      <class name="testCases.TC065_VerifyUDTaxMenuTest"/>
+      <class name="testCases.TC066_VerifyUDTaxReportMenuTest"/>
+      <class name="testCases.TC067_VerifyPropertySurveyMenuTest"/>
+      <class name="testCases.TC068_VerifyUDTaxMailMenuTest"/>
+      <class name="testCases.TC069_VerifyAccountsMenuTest"/>
+      <class name="testCases.TC070_VerifySurveyMailMenuTest"/>
       
       
     </classes>

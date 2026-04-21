@@ -21,6 +21,9 @@ public class DashBoardPage extends BasePage {
 	@FindBy(how=How.XPATH,using="//span[@class='sign_out_btn']")
 	WebElement btnLogOut;
 	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[contains(text(),'UD Tax Set Up')]")
+	WebElement menuUDTaxSetUp;
+	
 	@FindBy(how=How.XPATH,using="(//a[text()='Assessment  '])[2]")
 	WebElement menuAssessment;
 	
@@ -192,6 +195,15 @@ public class DashBoardPage extends BasePage {
 	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[normalize-space()='Survey GIS Update']")
 	WebElement subMenuSurveyGISUpdate;
 	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[contains(text(),'UD Tax Mail')]")
+	WebElement menuUDTaxMail;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[contains(text(),'Accounts')]")
+	WebElement menuAccounts;
+	
+	@FindBy(how=How.XPATH,using="//div[@id='resize01']//a[contains(text(),'Survey Mail')]")
+	WebElement menuSurveyMail;
+	
     JavascriptExecutor js;
 	
 	public boolean isDashBoardPageExists() {
@@ -208,6 +220,10 @@ public class DashBoardPage extends BasePage {
 	
 	public void clickBtnLogOut() {
 		btnLogOut.click();	
+	}
+	
+	public void clickUDTaxSetUpMenu() {
+		menuUDTaxSetUp.click();
 	}
 	
 	public void clickAssessmentMenu() {
@@ -606,6 +622,18 @@ public class DashBoardPage extends BasePage {
 	
 	public void clickSurveyGISUpdateSubMenu() {
 		subMenuSurveyGISUpdate.click();
+	}
+	
+	public void clickUDTaxMailMenu() {
+		menuUDTaxMail.click();
+	}
+	
+	public void clickAccountsMenu() {
+		menuAccounts.click();
+	}
+	
+	public void clickSurveyMailMenu() {
+		menuSurveyMail.click();
 	}
 	
 	

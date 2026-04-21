@@ -12,7 +12,7 @@ import testBase.BaseClass;
 
 public class TC001_LoginTest extends BaseClass {
     
-	@Test(groups={"Sanity","Master","Regression"})
+	@Test(groups={"Smoke","Sanity","Master","Regression"})
 	public void verify_login() {
 		logger.info("*****Starting TC001_LoginTest*****");
 		

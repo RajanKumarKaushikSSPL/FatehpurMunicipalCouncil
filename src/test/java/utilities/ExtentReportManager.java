@@ -132,6 +132,7 @@ public class ExtentReportManager implements ITestListener {
 			email.setSubject("Test Results");
 			email.setMsg("Please find Attached Report....");
 			email.addTo("aszad.khan@sparrowsoftech.com"); //Receiver
+			email.addTo("businessanalysis@sparrowsoftech.net"); //Receiver
 			email.attach(url,"extent report","please check report...");
 			email.send(); //send the email
 			}catch(Exception e) {
@@ -140,7 +141,7 @@ public class ExtentReportManager implements ITestListener {
 		    
 		   */
 		
-	     
+		
 	
 	}
 	
